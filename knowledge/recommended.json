@@ -88,5 +88,17 @@
     "title": "aaif-goose/goose",
     "tier": "C",
     "recommended_at": "2026-11-07T21:19:42+00:00"
+  },
+  {
+    "file": "2026-11-28-github-alesha-prollmasm.json",
+    "title": "alesha-pro/llm.asm",
+    "tier": "A",
+    "recommended_at": "2026-11-28T23:13:55+00:00"
+  },
+  {
+    "file": "2026-11-26-rss_lobsters_ai-matrix-multiplication-is-n225.json",
+    "title": "Matrix Multiplication is Θ(n^2.25)",
+    "tier": "A",
+    "recommended_at": "2026-11-28T23:13:55+00:00"
   }
 ]
