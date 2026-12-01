@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261201-011",
+  "title": "An Introduction to Probabilistic Programming (2021)",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://arxiv.org/abs/1809.10756",
+  "description": "Comments",
+  "summary": "概率编程是一种将概率建模与通用编程语言结合的范式，可简化复杂贝叶斯模型的构建与自动推理。该项目为2021年发布的一篇入门教程或综述，系统介绍概率编程的核心概念、概率编程语言设计、贝叶斯推理方法（如MCMC与变分推理）及典型应用场景。内容涵盖随机变量、条件依赖、后验推断等关键主题，帮助读者理解概率编程如何降低贝叶斯建模门槛。适合希望快速入门概率编程的开发者与研究人员。",
+  "tags": [
+    "probabilistic-programming",
+    "bayesian-inference",
+    "ai",
+    "machine-learning",
+    "tutorial"
+  ],
+  "category": "Probabilistic Programming",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 4,
+  "key_points": [
+    "系统介绍概率编程核心思想与语言",
+    "覆盖贝叶斯推理与自动推断方法",
+    "降低复杂概率建模的入门门槛"
+  ],
+  "risks": [
+    "内容可能偏理论化，缺少工程实践细节",
+    "2021年综述可能未覆盖概率编程最新进展"
+  ]
+}

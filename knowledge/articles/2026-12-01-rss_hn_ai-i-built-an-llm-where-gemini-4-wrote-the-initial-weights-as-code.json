@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261201-009",
+  "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+  "source": "rss/hn_ai",
+  "source_url": "https://weights-as-code.pages.dev/",
+  "description": "Article URL: https://weights-as-code.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50699217\nPoints: 508\n# Comments: 171",
+  "summary": "该项目尝试让 Gemini 4 为一个语言模型编写初始权重代码，而非采用传统的随机初始化或预训练权重。作者将生成的权重以代码形式存储，构建一个小型 LLM，探索“权重即代码”的模型构建范式。该思路把大语言模型当作参数初始化生成器，利用其先验知识为下游模型提供起点。项目在 HN 上获得 508 分和 171 条评论，引发社区对其可行性、泛化性及与传统训练方法差异的讨论。整体更偏实验性质，展示了大模型参与模型设计环节的自动化潜力，但其实际效果仍需进一步验证。",
+  "tags": [
+    "llm",
+    "weights-as-code",
+    "model-initialization",
+    "gemini",
+    "ai-experiment"
+  ],
+  "category": "LLM",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "用 Gemini 4 为 LLM 生成初始权重代码，替代随机初始化",
+    "在 HN 获得 508 分和 171 条评论，引发对权重生成式构建的关注",
+    "探索“权重即代码”的实验性模型构建范式"
+  ],
+  "risks": [
+    "初始权重质量与泛化性未经严格验证，可能未必优于随机初始化",
+    "依赖外部大模型输出，可复现性和可解释性较差"
+  ]
+}

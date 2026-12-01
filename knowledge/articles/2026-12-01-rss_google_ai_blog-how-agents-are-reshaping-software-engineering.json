@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261201-016",
+  "title": "How agents are reshaping software engineering",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+  "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+  "summary": "Google Antigravity 负责人 Varun Mohan 分享了自主代理与 Gemini 4 如何重塑日常软件工程。Antigravity 让开发者以自然语言描述需求，代理自动完成代码生成、测试、调试与部署等任务。Gemini 4 具备更强的多模态理解、长上下文推理与工具调用能力，使代理能跨文件理解大型代码库并执行复杂修改。实践中，工程师从逐行编写代码转向审查代理产出、设计任务与约束，开发效率显著提升。该模式显著减少样板代码和重复劳动，但也带来代码质量、安全性与可维护性等新挑战。",
+  "tags": [
+    "ai agents",
+    "software engineering",
+    "gemini",
+    "autonomous coding",
+    "google"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "自然语言驱动的自主编码流程",
+    "Gemini 4 多模态长上下文代码理解",
+    "工程师转向审查与任务设计"
+  ],
+  "risks": [
+    "生成代码的安全与质量审查",
+    "开发者过度依赖代理导致技能退化"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261201-008",
+  "title": "CrowdGPT – A Collaboratively Trained AI",
+  "source": "rss/hn_ai",
+  "source_url": "https://www.crowdgpt.net/",
+  "description": "Article URL: https://www.crowdgpt.net/\nComments URL: https://news.ycombinator.com/item?id=50705136\nPoints: 426\n# Comments: 158",
+  "summary": "CrowdGPT 是一个以众包协作为核心的 AI 训练平台，旨在让多个用户共同参与语言模型的训练过程，例如提交对话数据、进行偏好标注或给予反馈，从而降低高质量人类反馈数据的获取门槛，并提升模型对多样化意图的理解与响应能力。该项目将传统上封闭的模型对齐工作开放给社区，利用集体智慧持续优化模型行为。在 Hacker News 上，该项目获得 426 点、158 条评论，显示出社区对协作式 AI 训练模式的高度关注。其核心价值在于探索一种更透明、更具参与感的大模型训练与迭代方式。",
+  "tags": [
+    "ai",
+    "llm",
+    "crowdsourcing",
+    "rlhf",
+    "human-feedback"
+  ],
+  "category": "AI Training Platform",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "众包协作式训练",
+    "用户反馈驱动模型优化",
+    "开放社区参与模型迭代"
+  ],
+  "risks": [
+    "贡献质量与数据污染风险",
+    "可能放大群体偏见"
+  ]
+}

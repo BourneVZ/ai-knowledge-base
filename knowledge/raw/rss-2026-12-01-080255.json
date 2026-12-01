@@ -1,0 +1,98 @@
+[
+  {
+    "source": "rss/hn_ai",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "url": "https://www.crowdgpt.net/",
+    "description": "Article URL: https://www.crowdgpt.net/\nComments URL: https://news.ycombinator.com/item?id=50705136\nPoints: 426\n# Comments: 158",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/hn_ai",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "url": "https://weights-as-code.pages.dev/",
+    "description": "Article URL: https://weights-as-code.pages.dev/\nComments URL: https://news.ycombinator.com/item?id=50699217\nPoints: 508\n# Comments: 171",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/hn_ai",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "description": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\nComments URL: https://news.ycombinator.com/item?id=50686688\nPoints: 663\n# Comments: 321",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "url": "https://arxiv.org/abs/1809.10756",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "url": "https://arxiv.org/html/2605.10754",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "The need for a formally verifiable mainstream programming language",
+    "url": "https://blainehansen.me/post/mainstream-verifiable-language/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "description": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+    "stars": null,
+    "collected_at": "2026-12-01T08:02:41.720618+00:00"
+  }
+]

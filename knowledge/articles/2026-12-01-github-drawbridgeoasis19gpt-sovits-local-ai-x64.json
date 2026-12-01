@@ -1,0 +1,33 @@
+{
+  "id": "github-20261201-007",
+  "title": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+  "source": "github",
+  "source_url": "https://github.com/drawbridgeoasis19/gpt-sovits-local-ai-x64",
+  "description": "GPT-SoVITS, GPT-SoVITS Download Free Windows x64, GPT-SoVITS Pro Portable Setup Studio Edition, Gpt Sovits Local AI",
+  "summary": "该项目是 GitHub 上针对开源语音克隆框架 GPT-SoVITS 的第三方 Windows x64 便携打包版，提供免费下载及 Pro 工作室版式安装体验，旨在让用户在本地 AI 环境快速运行 GPT-SoVITS。GPT-SoVITS 结合 GPT 语义建模与 SoVITS 声学合成，仅需少量目标说话人音频即可完成高质量语音克隆与文本转语音，支持多语言和情感风格迁移。此仓库通过预配置、便携化与 Studio Edition 界面封装，简化环境配置、模型下载与依赖安装流程，适合希望离线、低成本部署个性化语音合成或数字人语音的用户。需注意第三方打包可能涉及许可证、安全性及版本更新滞后等风险。",
+  "tags": [
+    "text-to-speech",
+    "voice-cloning",
+    "gpt-sovits",
+    "windows-x64",
+    "local-ai"
+  ],
+  "category": "Voice Generation",
+  "status": "draft",
+  "stars": 300,
+  "collected_at": "2026-12-01T08:02:41.720600+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "少样本语音克隆与多语言合成",
+    "Windows x64 便携免安装与 Studio 版界面",
+    "整合 GPT 语义建模与 SoVITS 声学合成"
+  ],
+  "risks": [
+    "第三方打包版存在安全与合规风险",
+    "语音克隆技术可能被滥用"
+  ]
+}

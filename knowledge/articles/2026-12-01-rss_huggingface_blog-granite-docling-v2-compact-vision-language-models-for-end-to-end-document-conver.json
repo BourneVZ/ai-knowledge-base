@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261201-015",
+  "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+  "description": "",
+  "summary": "Granite Docling V2 是 IBM 推出的紧凑型视觉语言模型，用于端到端文档转换。它基于 Granite 多模态小模型，将版面分析、OCR、表格结构识别和阅读顺序排序等传统多阶段流程整合为单一模型，可直接将 PDF 和扫描件转换为结构化 Markdown/JSON。该模型参数量小，支持本地及 CPU 推理，降低企业文档解析门槛。相比传统管线，它减少错误传播，显著提升复杂版面、表格和扫描文档的处理效果。该项目开源，适合 RAG、知识库构建和文档数字化等场景。",
+  "tags": [
+    "document-ai",
+    "vision-language-model",
+    "ocr",
+    "layout-analysis",
+    "table-extraction"
+  ],
+  "category": "Document AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "端到端整合文档解析多级流程",
+    "紧凑模型支持本地高效推理",
+    "提升复杂版面与表格识别准确性"
+  ],
+  "risks": [
+    "小模型在极端复杂或罕见版面上精度可能受限",
+    "非拉丁语言和手写文档泛化仍需验证"
+  ]
+}

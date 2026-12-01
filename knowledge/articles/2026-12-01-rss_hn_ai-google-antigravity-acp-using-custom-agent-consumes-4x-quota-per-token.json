@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261201-010",
+  "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+  "source": "rss/hn_ai",
+  "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+  "description": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890\nComments URL: https://news.ycombinator.com/item?id=50686688\nPoints: 663\n# Comments: 321",
+  "summary": "Google Antigravity CLI 是谷歌推出的 AI 编程代理工具，支持通过 ACP（Agent Client Protocol）接入自定义智能体。该热门 Issue 指出，在 ACP 中使用 custom-agent 时，每个 token 的配额消耗被放大 4 倍，导致用户 API 配额迅速耗尽。HN 讨论量达 663 点、321 条评论，开发者普遍关注自定义代理接入后的成本计量透明度与账单归因问题。该缺陷暴露了 Antigravity 在自定义智能体配额核算上的不成熟，可能抑制第三方生态扩展。若官方不及时修复，使用自定义代理的用户将面临不可预测的用量成本，并可能质疑官方配额策略的公平性。",
+  "tags": [
+    "google",
+    "antigravity",
+    "ai-agent",
+    "quota",
+    "acp"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "发现 ACP custom-agent 每 token 配额消耗放大 4 倍",
+    "引发社区对自定义智能体计费透明度的集中讨论",
+    "暴露 Google Antigravity 在第三方接入配额核算上的缺陷"
+  ],
+  "risks": [
+    "自定义代理用户面临配额快速耗尽与成本不可控",
+    "官方修复前可能削弱第三方开发生态信任"
+  ]
+}

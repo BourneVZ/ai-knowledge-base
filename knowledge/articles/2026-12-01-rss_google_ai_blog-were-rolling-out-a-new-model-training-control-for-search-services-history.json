@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261201-017",
+  "title": "We're rolling out a new model training control for Search Services History.",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+  "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+  "summary": "谷歌推出了一项新的模型训练控制设置，适用于搜索服务历史。用户现在可以在保留搜索、地图和购物历史记录的同时，选择退出将这些数据用于AI模型训练。该设置将个人历史数据的正常使用与AI训练用途解耦，提供更细粒度的隐私控制。用户可在设置中更新偏好，避免个人搜索、位置和购物行为被纳入训练语料，同时不影响历史记录功能的个性化体验。这一举措回应了公众对AI训练数据来源的关切，也反映谷歌在数据治理和隐私合规方面的调整，赋予用户更多主导权，有助于在AI发展与个人信息保护之间取得平衡。",
+  "tags": [
+    "privacy",
+    "ai-training",
+    "data-control",
+    "google",
+    "opt-out"
+  ],
+  "category": "AI Governance",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "细粒度隐私控制：保留历史但可退出AI训练",
+    "将数据使用与AI训练用途分离",
+    "增强用户对个人数据的掌控"
+  ],
+  "risks": [
+    "可能降低AI训练数据的多样性与覆盖度",
+    "用户若不主动了解设置，退出率可能有限"
+  ]
+}

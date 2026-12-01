@@ -1,0 +1,33 @@
+{
+  "id": "github-20261201-001",
+  "title": "chunkbuffer/gemma-3-local-ai-win64",
+  "source": "github",
+  "source_url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+  "description": "Gemma 3, Gemma 3 Download Free Windows x64, Gemma 3 Pro Portable Setup Studio Edition, Gemma 3 Local AI",
+  "summary": "chunkbuffer/gemma-3-local-ai-win64 是一个面向 Windows x64 的 Gemma 3 本地化运行项目，主打免费下载、便携安装与 Studio Edition 图形化体验。它将 Gemma 3 和 Gemma 3 Pro 模型与本地推理引擎打包，用户无需云端或复杂配置即可在个人电脑上离线进行文本生成、对话等任务。便携式设计降低了部署门槛，适合普通用户快速体验开源大语言模型，也为开发者提供本地测试环境。项目整合了 Windows 平台优化与启动器，简化了模型获取和运行流程。但需注意非官方分发可能带来的安全与许可证问题，以及本地推理对内存、CPU/GPU 的较高要求。",
+  "tags": [
+    "gemma-3",
+    "local-ai",
+    "windows-x64",
+    "llm",
+    "portable"
+  ],
+  "category": "AI 工具",
+  "status": "draft",
+  "stars": 620,
+  "collected_at": "2026-12-01T08:02:41.720588+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 2,
+  "difficulty_score": 3,
+  "key_points": [
+    "Windows x64 便携免安装体验",
+    "内置 Gemma 3 / Gemma 3 Pro 本地推理",
+    "Studio Edition 图形化一键启动"
+  ],
+  "risks": [
+    "第三方非官方打包，存在安全与许可风险",
+    "仅支持 Windows x64，低配设备性能受限"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261201-005",
+  "title": "closure5573/facefusion-fp8",
+  "source": "github",
+  "source_url": "https://github.com/closure5573/facefusion-fp8",
+  "description": "Facefusion Fp8, Facefusion Fp8 Windows, Facefusion Fp8, FaceFusion",
+  "summary": "该项目是 FaceFusion 的 FP8 优化分支，主要面向 Windows 与新一代 NVIDIA GPU，利用 FP8 低精度计算加速人脸融合推理。FaceFusion 本身集成了 InsightFace、GFPGAN 等模型，可完成图像和视频中的人脸检测、身份交换与画质增强。该分支通过 FP8 量化降低显存占用并提升处理吞吐量，适合在支持 FP8 的显卡上运行。项目描述较简洁，核心工作集中在量化推理加速与 Windows 兼容性改进。",
+  "tags": [
+    "face-swap",
+    "fp8",
+    "deepfake",
+    "video-processing",
+    "gpu-optimization"
+  ],
+  "category": "AI Image/Video Processing",
+  "status": "draft",
+  "stars": 326,
+  "collected_at": "2026-12-01T08:02:41.720597+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "基于 FP8 量化加速人脸融合推理",
+    "优化 Windows 平台兼容性",
+    "继承 FaceFusion 换脸与画质增强能力"
+  ],
+  "risks": [
+    "FP8 精度损失可能影响换脸细节质量",
+    "需较新 NVIDIA GPU 支持且存在肖像权滥用风险"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261201-013",
+  "title": "State of Open Source on Hugging Face: Fall 2026",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+  "description": "",
+  "summary": "《State of Open Source on Hugging Face: Fall 2026》是Hugging Face发布的2026年秋季开源AI生态报告，系统梳理平台上模型、数据集、Demo Space与社区贡献的最新趋势。报告指出开源模型发布数量和下载量持续攀升，小参数高效模型与混合专家架构成为主流，多模态与Agent能力显著增强；社区在合成数据、指令微调、安全对齐和评测基准方面贡献突出。同时，报告关注开源许可证选择、模型安全与合规、以及不同地区开发者生态差异。整体来看，报告认为开源AI与闭源模型的差距进一步缩小，开源生态正加速推动AI民主化与产业落地，但也面临算力门槛、数据版权和模型治理等挑战。",
+  "tags": [
+    "open-source",
+    "hugging-face",
+    "ai-ecosystem",
+    "llm",
+    "multimodal"
+  ],
+  "category": "AI Ecosystem",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 2,
+  "key_points": [
+    "开源模型发布量与下载量持续增长",
+    "小模型与MoE架构成为主流",
+    "多模态与Agent能力显著增强"
+  ],
+  "risks": [
+    "数据来源局限于Hugging Face平台，可能高估开源整体趋势",
+    "2026年秋季时效性较强，部分结论可能快速过时"
+  ]
+}

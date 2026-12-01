@@ -1,0 +1,32 @@
+{
+  "id": "lobsters_ai-20261201-012",
+  "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://arxiv.org/html/2605.10754",
+  "description": "Comments",
+  "summary": "本文提出基础智能体（Foundation Agents）研究缺少一门控制论科学，即“Agent Cybernetics”。作者将智能体视为具有自主性的“Agent Beings”，探讨智能体之间相互调用、编排与治理的反馈机制。文章可能从控制论视角分析智能体目标设定、环境适应与多智能体协作，强调需要建立关于智能体使用智能体的理论框架，以应对复杂智能体生态中的稳定性、可预测性和可控性问题。该观点为当前以工程实践为主的智能体开发提供了理论补充，有望推动智能体系统的科学化设计与治理。",
+  "tags": [
+    "ai agents",
+    "cybernetics",
+    "foundation models",
+    "multi-agent"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "提出智能体控制论作为基础智能体研究的缺失科学",
+    "将智能体视为可相互使用的自主实体，强调反馈治理",
+    "为多智能体协作与生态稳定性提供理论框架"
+  ],
+  "risks": [
+    "概念较为抽象，缺乏具体实现路径",
+    "可能与传统控制论及现有智能体工程实践存在脱节"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261201-014",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/allenai/olmicro",
+  "description": "",
+  "summary": "Olmicro 是 AI2 等团队通过 Hugging Face 博客发布的小型高效混合模型系列，强调以开放方式完成数据、训练、权重与评估的全流程构建。该模型采用混合架构设计，在较小参数规模下追求推理效率与语言能力的平衡，适合端侧部署、资源受限环境及开放研究场景。项目延续 OLMo 系列的开放科学理念，公开关键资产与复现路径，降低高质量小模型的使用与验证门槛，推动小型语言模型在效率、透明度和可访问性方面的进一步发展。",
+  "tags": [
+    "ai",
+    "llm",
+    "open-source",
+    "efficient-models",
+    "hybrid-architecture"
+  ],
+  "category": "LLM",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-01T08:02:41.720618+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "小型高效混合架构设计",
+    "全流程开放构建与可复现",
+    "面向端侧与低资源场景"
+  ],
+  "risks": [
+    "小模型在复杂推理任务上能力受限",
+    "混合架构的生态适配与部署工具链可能不成熟"
+  ]
+}

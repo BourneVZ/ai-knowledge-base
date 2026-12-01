@@ -1,5 +1,276 @@
 [
   {
+    "id": "hn_ai-20261201-008",
+    "file": "2026-12-01-rss_hn_ai-crowdgpt-a-collaboratively-trained-ai.json",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "category": "AI Training Platform",
+    "tags": [
+      "ai",
+      "llm",
+      "crowdsourcing",
+      "rlhf",
+      "human-feedback"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261201-009",
+    "file": "2026-12-01-rss_hn_ai-i-built-an-llm-where-gemini-4-wrote-the-initial-weights-as-code.json",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "category": "LLM",
+    "tags": [
+      "llm",
+      "weights-as-code",
+      "model-initialization",
+      "gemini",
+      "ai-experiment"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261201-010",
+    "file": "2026-12-01-rss_hn_ai-google-antigravity-acp-using-custom-agent-consumes-4x-quota-per-token.json",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "category": "AI Agent",
+    "tags": [
+      "google",
+      "antigravity",
+      "ai-agent",
+      "quota",
+      "acp"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261201-011",
+    "file": "2026-12-01-rss_lobsters_ai-an-introduction-to-probabilistic-programming-2021.json",
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "category": "Probabilistic Programming",
+    "tags": [
+      "probabilistic-programming",
+      "bayesian-inference",
+      "ai",
+      "machine-learning",
+      "tutorial"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261201-012",
+    "file": "2026-12-01-rss_lobsters_ai-the-agent-use-of-agent-beings-agent-cybernetics-is-the-missing-science-of-founda.json",
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "category": "AI Agent",
+    "tags": [
+      "ai agents",
+      "cybernetics",
+      "foundation models",
+      "multi-agent"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261201-013",
+    "file": "2026-12-01-rss_huggingface_blog-state-of-open-source-on-hugging-face-fall-2026.json",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "category": "AI Ecosystem",
+    "tags": [
+      "open-source",
+      "hugging-face",
+      "ai-ecosystem",
+      "llm",
+      "multimodal"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261201-014",
+    "file": "2026-12-01-rss_huggingface_blog-introducing-olmicro-small-efficient-hybrid-models-built-in-the-open.json",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "category": "LLM",
+    "tags": [
+      "ai",
+      "llm",
+      "open-source",
+      "efficient-models",
+      "hybrid-architecture"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261201-015",
+    "file": "2026-12-01-rss_huggingface_blog-granite-docling-v2-compact-vision-language-models-for-end-to-end-document-conver.json",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "category": "Document AI",
+    "tags": [
+      "document-ai",
+      "vision-language-model",
+      "ocr",
+      "layout-analysis",
+      "table-extraction"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261201-016",
+    "file": "2026-12-01-rss_google_ai_blog-how-agents-are-reshaping-software-engineering.json",
+    "title": "How agents are reshaping software engineering",
+    "category": "AI Agent",
+    "tags": [
+      "ai agents",
+      "software engineering",
+      "gemini",
+      "autonomous coding",
+      "google"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261201-017",
+    "file": "2026-12-01-rss_google_ai_blog-were-rolling-out-a-new-model-training-control-for-search-services-history.json",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "category": "AI Governance",
+    "tags": [
+      "privacy",
+      "ai-training",
+      "data-control",
+      "google",
+      "opt-out"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720618+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "github-20261201-007",
+    "file": "2026-12-01-github-drawbridgeoasis19gpt-sovits-local-ai-x64.json",
+    "title": "drawbridgeoasis19/gpt-sovits-local-ai-x64",
+    "category": "Voice Generation",
+    "tags": [
+      "text-to-speech",
+      "voice-cloning",
+      "gpt-sovits",
+      "windows-x64",
+      "local-ai"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720600+00:00",
+    "innovation_score": 4,
+    "stars": 300
+  },
+  {
+    "id": "github-20261201-006",
+    "file": "2026-12-01-github-haruhi764omnicad-skill.json",
+    "title": "Haruhi764/OmniCAD-Skill",
+    "category": "AI Agent",
+    "tags": [
+      "cad",
+      "dxf",
+      "dwg",
+      "qa",
+      "evidence-driven"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720598+00:00",
+    "innovation_score": 4,
+    "stars": 305
+  },
+  {
+    "id": "github-20261201-005",
+    "file": "2026-12-01-github-closure5573facefusion-fp8.json",
+    "title": "closure5573/facefusion-fp8",
+    "category": "AI Image/Video Processing",
+    "tags": [
+      "face-swap",
+      "fp8",
+      "deepfake",
+      "video-processing",
+      "gpu-optimization"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720597+00:00",
+    "innovation_score": 3,
+    "stars": 326
+  },
+  {
+    "id": "github-20261201-004",
+    "file": "2026-12-01-github-lrahimi24applio-fp8.json",
+    "title": "lrahimi24/applio-fp8",
+    "category": "AI Audio",
+    "tags": [
+      "voice-conversion",
+      "rvc",
+      "fp8",
+      "audio-ai",
+      "windows"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720595+00:00",
+    "innovation_score": 2,
+    "stars": 331
+  },
+  {
+    "id": "github-20261201-003",
+    "file": "2026-12-01-github-brainintellibiosignal-guided-llm-reinforcement-learning.json",
+    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "category": "AI Agent",
+    "tags": [
+      "biosignal",
+      "reinforcement-learning",
+      "llm",
+      "organoid",
+      "neuroai"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720592+00:00",
+    "innovation_score": 5,
+    "stars": 378
+  },
+  {
+    "id": "github-20261201-002",
+    "file": "2026-12-01-github-mays69426oobabooga-webui.json",
+    "title": "mays69426/oobabooga-webui",
+    "category": "LLM Tool",
+    "tags": [
+      "llm",
+      "webui",
+      "text-generation",
+      "gradio",
+      "windows"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720590+00:00",
+    "innovation_score": 3,
+    "stars": 502
+  },
+  {
+    "id": "github-20261201-001",
+    "file": "2026-12-01-github-chunkbuffergemma-3-local-ai-win64.json",
+    "title": "chunkbuffer/gemma-3-local-ai-win64",
+    "category": "AI 工具",
+    "tags": [
+      "gemma-3",
+      "local-ai",
+      "windows-x64",
+      "llm",
+      "portable"
+    ],
+    "collected_at": "2026-12-01T08:02:41.720588+00:00",
+    "innovation_score": 2,
+    "stars": 620
+  },
+  {
     "id": "lobsters_ai-20261128-002",
     "file": "2026-11-28-rss_lobsters_ai-curb-impacts-of-ai-on-programming-to-maintain-eu-sovereignty.json",
     "title": "Curb impacts of AI on programming to maintain EU sovereignty",

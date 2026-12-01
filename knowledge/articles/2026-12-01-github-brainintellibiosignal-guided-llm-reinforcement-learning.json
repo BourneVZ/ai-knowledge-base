@@ -1,0 +1,33 @@
+{
+  "id": "github-20261201-003",
+  "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "source": "github",
+  "source_url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+  "summary": "项目探索将离线类器官神经记录作为策略信号，引导大语言模型智能体在Godot生存游戏中进行强化学习。系统以预记录的类器官神经活动为输入，将其与LLM策略结合，通过配对评估比较有无生物信号引导下的智能体表现，验证生物信号对策略学习的贡献。项目融合神经形态计算、LLM智能体和游戏化评测，属于生物混合智能的前沿实验。主要流程包括离线信号预处理、策略条件输入、强化学习训练与配对测试。该框架为利用生物神经信号增强AI智能体决策提供了新思路，但仍处于早期阶段，需解决信号异质性、可重复性及与LLM语义空间对齐等挑战。",
+  "tags": [
+    "biosignal",
+    "reinforcement-learning",
+    "llm",
+    "organoid",
+    "neuroai"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 378,
+  "collected_at": "2026-12-01T08:02:41.720592+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 5,
+  "difficulty_score": 4,
+  "key_points": [
+    "类器官神经信号作为LLM智能体策略输入",
+    "Godot生存游戏中实现生物信号引导强化学习",
+    "配对评估方法对比生物信号贡献"
+  ],
+  "risks": [
+    "离线信号与在线策略学习存在语义对齐难题",
+    "类器官信号噪声与可重复性影响结论可靠性"
+  ]
+}

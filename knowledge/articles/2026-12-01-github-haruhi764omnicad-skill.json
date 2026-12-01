@@ -1,0 +1,33 @@
+{
+  "id": "github-20261201-006",
+  "title": "Haruhi764/OmniCAD-Skill",
+  "source": "github",
+  "source_url": "https://github.com/Haruhi764/OmniCAD-Skill",
+  "description": "Evidence-driven 2D CAD drafting and QA for editable DXF, AutoCAD DWG, and PDF",
+  "summary": "OmniCAD-Skill 是一个面向二维 CAD 的智能绘图与质量审核项目，强调证据驱动，优先处理可编辑的 DXF、AutoCAD DWG 与 PDF 文件。它从图层、几何实体、尺寸标注、块引用等可验证对象中提取证据，再驱动生成或校验图纸，降低大模型幻觉，增强可追溯性。项目兼顾自动化绘图与QA，可嵌入AI Agent或设计流程，用于自动出图、图纸审查和规范检查。相比纯图像方案，保留可编辑对象信息更利于后续修改与版本管理。挑战在于DWG格式私有化、工程标准多样及与LLM结合时的一致性。",
+  "tags": [
+    "cad",
+    "dxf",
+    "dwg",
+    "qa",
+    "evidence-driven"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 305,
+  "collected_at": "2026-12-01T08:02:41.720598+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-01-080255.json",
+  "analyzed_at": "2026-12-01T08:22:47.786614+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "证据驱动降低CAD生成幻觉",
+    "覆盖DXF/DWG/PDF可编辑格式",
+    "融合绘图生成与质量审核"
+  ],
+  "risks": [
+    "DWG格式解析与版本兼容复杂",
+    "工程规则语义泛化能力有限"
+  ]
+}
