@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261203-014",
+  "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.02814",
+  "description": "arXiv:2612.02814v1 Announce Type: new \nAbstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is inher",
+  "summary": "该论文提出在多轮对话中引入推理时规划，让语言模型在生成回答前先想象该回答如何影响用户的后续输入，从而选择能提升整个对话质量而不仅是单轮质量的回答。传统RLHF模型通常只在训练时优化单条回复，部署后参数固定，缺乏对回答如何塑造用户后续行为的显式建模。该方法在推理阶段通过前瞻模拟与评估实现，无需重新训练或调整参数，可改善用户参与度与任务完成率。主要挑战包括额外的推理计算开销，以及模型对用户未来行为想象的可信度。",
+  "tags": [
+    "llm",
+    "multi-turn-dialogue",
+    "inference-time-planning",
+    "rlhf",
+    "dialogue-system"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "推理时前瞻规划，以多轮整体对话质量为目标",
+    "无需重新训练，部署时即可使用",
+    "通过想象用户后续行为优化回答选择"
+  ],
+  "risks": [
+    "额外推理计算开销较大",
+    "模拟的未来用户反馈可能存在偏差"
+  ]
+}

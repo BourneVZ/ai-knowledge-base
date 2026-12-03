@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261203-015",
+  "title": "Bipartite Edge Recovery in Formalized Mathematics",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.02458",
+  "description": "arXiv:2612.02458v1 Announce Type: new \nAbstract: Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem o",
+  "summary": "本文针对数学自动形式化中的开放问题，研究形式化数学库中的二分边恢复。论文将数学陈述、定义、证明步骤等构造为二分图，利用机器学习方法推断缺失依赖边，以提升机器可检查证明库的完整性和自动构建效率。相关工作显示大规模自动形式化已取得突破，但复杂数学文本翻译仍存在缺失信息。该方法有望结合数据驱动的图恢复与符号推理，为形式化数学知识图谱补全提供新思路。",
+  "tags": [
+    "autoformalization",
+    "formalized-mathematics",
+    "bipartite-graph",
+    "edge-recovery",
+    "machine-learning"
+  ],
+  "category": "AI for Mathematics",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "提出形式化数学中二分边恢复的新建模方式",
+    "融合图机器学习与符号推理以补全证明依赖",
+    "面向大规模自动形式化中的开放问题"
+  ],
+  "risks": [
+    "依赖大规模稀疏形式化数据，边恢复精度可能受限",
+    "摘要未披露具体实验验证与可扩展性"
+  ]
+}

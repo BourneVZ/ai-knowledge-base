@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261203-008",
+  "title": "Anatomy of an AI Kill Chain",
+  "source": "rss/hn_ai",
+  "source_url": "https://ai-killchain.airwars.org",
+  "description": "Article URL: https://ai-killchain.airwars.org\nComments URL: https://news.ycombinator.com/item?id=50742477\nPoints: 503\n# Comments: 358",
+  "summary": "Airwars 发布的《Anatomy of an AI Kill Chain》系统拆解了人工智能在军事打击链中的关键环节，从目标识别、决策辅助到打击执行与效果评估，结合真实冲突案例揭示 AI 如何被嵌入作战流程。文章指出，自主系统在提升效率的同时，也带来误判、平民伤亡、责任归属模糊等严重风险。该文在 Hacker News 获得 503 分和 358 条评论，引发技术社区对 AI 军事化、自主武器监管及伦理问责的广泛讨论。整体上，这是一份面向公众与决策者的重要分析，强调在 AI 加速进入战场前需建立透明、可追溯的治理框架。",
+  "tags": [
+    "ai",
+    "military",
+    "kill-chain",
+    "autonomous-weapons",
+    "ethics"
+  ],
+  "category": "AI Safety",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "拆解AI在侦查、识别、决策与打击中的完整杀伤链",
+    "基于真实冲突数据揭示自主武器误判与问责风险",
+    "推动对AI军事化伦理与监管的公共讨论"
+  ],
+  "risks": [
+    "依赖公开来源，可能缺少一线军事系统验证",
+    "分析偏重风险揭示，未给出具体技术防护方案"
+  ]
+}

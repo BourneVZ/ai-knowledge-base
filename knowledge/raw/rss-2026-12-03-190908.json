@@ -1,0 +1,146 @@
+[
+  {
+    "source": "rss/hn_ai",
+    "title": "Anatomy of an AI Kill Chain",
+    "url": "https://ai-killchain.airwars.org",
+    "description": "Article URL: https://ai-killchain.airwars.org\nComments URL: https://news.ycombinator.com/item?id=50742477\nPoints: 503\n# Comments: 358",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/hn_ai",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "description": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\nComments URL: https://news.ycombinator.com/item?id=50736464\nPoints: 973\n# Comments: 219",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/hn_ai",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "description": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap\nComments URL: https://news.ycombinator.com/item?id=50735572\nPoints: 835\n# Comments: 543",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "url": "https://8e9f.github.io/amber_eye/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "An Introduction to Probabilistic Programming (2021)",
+    "url": "https://arxiv.org/abs/1809.10756",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents",
+    "url": "https://arxiv.org/html/2605.10754",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Dissociating word retrieval from semantic control in lesioned language models",
+    "url": "https://arxiv.org/abs/2612.02466",
+    "description": "arXiv:2612.02466v1 Announce Type: new \nAbstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these mark",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+    "url": "https://arxiv.org/abs/2612.02673",
+    "description": "arXiv:2612.02673v1 Announce Type: new \nAbstract: Black-box prompt optimization is limited by both the quality of generated candidates and the reliability of candidate selection. Direct reflection-based rewriting often produces similar local variants, restricting the search space available to the opt",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+    "url": "https://arxiv.org/abs/2612.02814",
+    "description": "arXiv:2612.02814v1 Announce Type: new \nAbstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, without explicitly optimizing for how each response shapes subsequent user behavior. Yet dialogue is inher",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Bipartite Edge Recovery in Formalized Mathematics",
+    "url": "https://arxiv.org/abs/2612.02458",
+    "description": "arXiv:2612.02458v1 Announce Type: new \nAbstract: Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem o",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+    "url": "https://arxiv.org/abs/2612.02459",
+    "description": "arXiv:2612.02459v1 Announce Type: new \nAbstract: Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities ||^2 over comp",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Linked flows - accelerating flow matching using instantaneous transformations",
+    "url": "https://arxiv.org/abs/2612.02460",
+    "description": "arXiv:2612.02460v1 Announce Type: new \nAbstract: Flow matching boasts many advantages over traditional normalizing flows, but still requires expensive evaluations of differential equations for sample generation. We propose a novel framework called linked flow, which after an initial pre-training set",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "description": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+    "stars": null,
+    "collected_at": "2026-12-03T19:08:45.998594+00:00"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261203-004",
+  "title": "enwove/flyx",
+  "source": "github",
+  "source_url": "https://github.com/enwove/flyx",
+  "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+  "summary": "FLYX是一个零依赖的本地大语言模型推理引擎，以约50MB的单一二进制文件分发，无需安装额外运行库或复杂环境，部署门槛低。它原生支持长上下文处理，并针对不同型号GPU进行性能调优，可提升推理效率与硬件利用率。项目内置投机解码能力，在保持输出质量的前提下加速令牌生成，同时提供Web仪表盘，便于用户进行交互、监控和本地管理。整体设计适合本地开发、边缘计算以及数据隐私敏感等场景。不过，由于项目较新，其在模型格式兼容性、社区生态、长上下文稳定性以及跨硬件覆盖范围等方面仍需进一步观察和验证。",
+  "tags": [
+    "ai",
+    "llm",
+    "inference",
+    "gpu",
+    "local"
+  ],
+  "category": "AI Infrastructure",
+  "status": "draft",
+  "stars": 235,
+  "collected_at": "2026-12-03T19:08:45.998573+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "零依赖约50MB单二进制",
+    "原生长上下文与按GPU调优",
+    "内置投机解码和Web仪表盘"
+  ],
+  "risks": [
+    "模型格式兼容与生态支持有限",
+    "长上下文和投机解码稳定性待验证"
+  ]
+}

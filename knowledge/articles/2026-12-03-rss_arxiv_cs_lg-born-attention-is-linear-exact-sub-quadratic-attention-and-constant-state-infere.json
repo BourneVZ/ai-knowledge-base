@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261203-016",
+  "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.02459",
+  "description": "arXiv:2612.02459v1 Announce Type: new \nAbstract: Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We observe that Born-rule attention, whose weights are quantum-measurement probabilities ||^2 over comp",
+  "summary": "传统softmax注意力因指数核不存在有限特征映射，复杂度为O(T^2)，线性变体多需近似。本文发现Born规则注意力以量子测量概率为权重，利用Born规则可实现核的精确分解，从而将注意力计算降至精确的次二次/线性复杂度，并支持常数状态推理。该方法避免了softmax的近似问题，从量子测量视角为高效注意力提供了新的理论解释和实现路径，有望在长序列Transformer中显著降低计算与内存开销，同时保持表达能力。相比现有线性注意力，该范式不依赖随机特征或低秩近似，具有精确性和常数状态的双重优势。",
+  "tags": [
+    "attention",
+    "efficient-transformer",
+    "quantum-inspired",
+    "linear-attention",
+    "sub-quadratic"
+  ],
+  "category": "Efficient Attention",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "以Born规则量子测量概率替代softmax权重，实现核的精确分解",
+    "实现精确次二次复杂度和常数状态推理",
+    "从量子测量视角为高效注意力提供新理论解释"
+  ],
+  "risks": [
+    "实际精度与扩展性尚待大规模实验验证",
+    "量子测量解释可能局限于特定核形式，泛化性存疑"
+  ]
+}

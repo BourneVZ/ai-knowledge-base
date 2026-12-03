@@ -1,0 +1,33 @@
+{
+  "id": "github-20261203-005",
+  "title": "BarrierPupa58/Upscayl",
+  "source": "github",
+  "source_url": "https://github.com/BarrierPupa58/Upscayl",
+  "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
+  "summary": "Upscayl 是一款免费开源的 AI 图像超分辨率放大工具，主要面向 Windows 平台，基于 Real-ESRGAN 模型实现 4 倍甚至 16 倍高质量图像放大。它支持 GPU 加速、批量处理，完全离线运行，无需上传图片、不添加水印，提供安装版与便携版两种使用方式。项目通过图形界面封装和 Vulkan 推理框架，在本地高效运行深度学习模型，保护用户隐私，并降低使用门槛，适合摄影师、设计师及普通用户提升低分辨率图片质量。整体技术方案成熟，体验流畅，但处理速度和效果仍受本地 GPU 性能及模型泛化能力限制。",
+  "tags": [
+    "ai",
+    "image-upscaling",
+    "real-esrgan",
+    "gpu-acceleration",
+    "offline"
+  ],
+  "category": "AI Image Processing",
+  "status": "draft",
+  "stars": 214,
+  "collected_at": "2026-12-03T19:08:45.998575+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "基于 Real-ESRGAN 的 4x/16x 高质量放大",
+    "完全离线运行，无水印、无上传",
+    "GPU 加速与批量处理支持"
+  ],
+  "risks": [
+    "依赖本地 GPU 性能，低配设备速度受限",
+    "底层模型为现有 Real-ESRGAN，图像泛化能力有限"
+  ]
+}

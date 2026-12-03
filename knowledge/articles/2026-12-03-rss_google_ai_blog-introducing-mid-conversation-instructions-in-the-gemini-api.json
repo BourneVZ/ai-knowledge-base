@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261203-021",
+  "title": "Introducing mid-conversation instructions in the Gemini API",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+  "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+  "summary": "谷歌 Gemini API 新增在对话中途更新系统指令和工具的能力，开发者可在保持现有会话与提示缓存的前提下动态调整模型行为。该功能使智能体工作流更灵活，无需因修改指令或工具而重建会话，降低了延迟和成本。它适合需要分阶段注入指令、按需切换工具或逐步引导模型行为的场景，同时保留上下文与缓存收益，提升交互效率与响应一致性。",
+  "tags": [
+    "gemini",
+    "api",
+    "prompt-cache",
+    "agent",
+    "llm"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "支持对话中途动态更新系统指令与工具",
+    "保持提示缓存以降低延迟和成本",
+    "增强智能体工作流的灵活性与上下文连续性"
+  ],
+  "risks": [
+    "中途修改指令可能引发模型行为一致性问题",
+    "动态工具更新可能带来权限或安全控制风险"
+  ]
+}

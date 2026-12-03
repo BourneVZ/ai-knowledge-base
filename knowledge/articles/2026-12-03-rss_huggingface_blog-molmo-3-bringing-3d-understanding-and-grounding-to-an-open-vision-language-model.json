@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261203-018",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/allenai/molmo3",
+  "description": "",
+  "summary": "Molmo 3 是一个开源视觉语言模型，重点引入三维空间理解与视觉定位能力。与传统仅处理二维图像的模型不同，它能融合图像、点云等多模态输入，识别物体在三维空间中的位置关系，并支持指代表达、目标定位和场景理解等任务。该模型沿用开放权重与可复现训练路线，提供面向研究与应用的基础模型，降低多模态三维任务门槛。发布方强调其开源性，用户可在公开数据与代码基础上进行微调、评估和部署，适用于机器人、增强现实和三维场景分析等方向。整体上，Molmo 3 将 3D 理解与 grounding 能力带入开放视觉语言模型生态。",
+  "tags": [
+    "vision-language-model",
+    "3d-understanding",
+    "grounding",
+    "open-source",
+    "multimodal"
+  ],
+  "category": "Multimodal AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "开源视觉语言模型引入三维空间理解",
+    "支持图像与点云融合及视觉定位",
+    "覆盖指代表达与三维场景分析任务"
+  ],
+  "risks": [
+    "三维数据规模和多样性有限可能影响泛化",
+    "复杂遮挡场景下定位精度仍有挑战"
+  ]
+}

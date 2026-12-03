@@ -1,0 +1,33 @@
+{
+  "id": "github-20261203-001",
+  "title": "blanka-alt/-ai-thesis-writing-platform",
+  "source": "github",
+  "source_url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
+  "description": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
+  "summary": "该项目是一个AI论文写作平台源码，定位为面向毕业论文、AI写作和智能写作场景的一站式内容生成系统。前端采用Vue，后端融合SpringBoot与Django双技术栈，扩展性和部署灵活性较高；支持OEM白标与商户加盟模式，适合企业或服务商快速定制和商业化运营。平台可提供论文提纲生成、章节内容撰写、润色降重等辅助功能，降低用户写作门槛并提升产出效率。整体技术架构偏应用集成，创新点集中在多租户商业化和多后端协同。主要风险在于AI生成内容的学术诚信、查重通过率与质量稳定性，以及平台可能涉及的合规问题。",
+  "tags": [
+    "ai-writing",
+    "thesis-generator",
+    "vue",
+    "springboot",
+    "django"
+  ],
+  "category": "AI Content Generation",
+  "status": "draft",
+  "stars": 285,
+  "collected_at": "2026-12-03T19:08:45.998569+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "支持OEM白标与商户加盟，便于商业定制",
+    "Vue+SpringBoot+Django多技术栈融合",
+    "覆盖AI论文、毕业论文与智能写作流程"
+  ],
+  "risks": [
+    "学术诚信与内容合规风险较高",
+    "生成论文质量与查重通过率不稳定"
+  ]
+}

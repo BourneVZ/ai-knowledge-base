@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261203-020",
+  "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+  "description": "",
+  "summary": "EVA-Bench 是一个评估视觉 AI 助手在真实视觉信息寻求任务中表现的基准。其多语言扩展版将测试从英语拓展到多种语言，旨在揭示仅看英语分数无法反映的模型多语言能力差异。该基准通过文化适配和人工翻译构建多语言测试样本，覆盖图像理解、视觉问答等任务。结果显示，许多模型在非英语语言上的表现明显下降，尤其在低资源语言中更加严重，说明英语基准高估了模型的全球适用性。该工作推动多模态 AI 评估向多语言、多文化方向发展，为构建更具包容性的模型提供参考。",
+  "tags": [
+    "evaluation",
+    "multilingual",
+    "benchmark",
+    "vision-language",
+    "llm"
+  ],
+  "category": "AI Benchmark",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "多语言视觉评估基准",
+    "揭示英语分数掩盖的模型性能差异",
+    "文化适配与多任务覆盖"
+  ],
+  "risks": [
+    "低资源语言覆盖有限",
+    "翻译与文化适配可能引入偏差"
+  ]
+}

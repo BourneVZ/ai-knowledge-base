@@ -1,0 +1,33 @@
+{
+  "id": "github-20261203-002",
+  "title": "LIUFelix2004/dsh-workbuddy",
+  "source": "github",
+  "source_url": "https://github.com/LIUFelix2004/dsh-workbuddy",
+  "description": "Import WorkBuddy accounts into DeepSeek Harness as model providers: one route per account, full model list, per-account credit balance, and an automatic workaround for the gateway 11128 channel check.",
+  "summary": "本项目为 DeepSeek Harness 引入 WorkBuddy 账户导入能力，将每个 WorkBuddy 账户注册为独立模型提供者，按账户生成专属路由，避免单点依赖。集成后展示完整模型列表，并可查询各账户的信用余额，便于按额度分配请求。针对 DeepSeek 网关返回 11128 通道检查错误的问题，项目内置自动绕过机制，使请求能继续通过该通道完成推理。整体上，这是一个面向多账户 DeepSeek 服务聚合与稳定性的工程化适配层，适合需要在 Harness 中集中管理、监控和调度多个 WorkBuddy 账户的开发与运维场景，可降低第三方通道限制对业务的影响。",
+  "tags": [
+    "deepseek",
+    "workbuddy",
+    "llm-gateway",
+    "account-management",
+    "workaround"
+  ],
+  "category": "LLM Gateway",
+  "status": "draft",
+  "stars": 259,
+  "collected_at": "2026-12-03T19:08:45.998570+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "每个 WorkBuddy 账户映射为独立路由",
+    "自动绕过网关 11128 通道校验",
+    "支持完整模型列表与按账户余额监控"
+  ],
+  "risks": [
+    "依赖非官方接口与账号合规性",
+    "绕过通道检查可能导致封禁或服务不稳定"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261203-007",
+  "title": "genalyu/office-cursor",
+  "source": "github",
+  "source_url": "https://github.com/genalyu/office-cursor",
+  "description": "Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.",
+  "summary": "genalyu/office-cursor 是一款面向 macOS 的智能办公文档编辑辅助工具，将 Cursor 式代码编辑体验引入 Microsoft Word 与 PowerPoint。它通过大语言模型理解文档上下文，自动生成修改建议，并以差异预览形式呈现，用户只需按 Tab 键即可接受建议，从而提升编辑和排版效率。项目聚焦于办公场景中的文本润色、内容补全和幻灯片优化，适合需要频繁处理文档的用户。技术上涉及 Office 应用集成、LLM 调用与本地差异渲染，具有一定工程复杂度。当前主要面向 macOS 平台，且依赖外部模型服务，在隐私、兼容性和建议质量上仍需进一步验证。",
+  "tags": [
+    "ai",
+    "llm",
+    "office",
+    "document-editing",
+    "macos"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 209,
+  "collected_at": "2026-12-03T19:08:45.998577+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "Cursor 式 Tab 接受交互",
+    "Word 与 PowerPoint 智能编辑建议",
+    "差异预览与 Office 集成"
+  ],
+  "risks": [
+    "仅支持 macOS 与部分 Office 应用",
+    "依赖外部模型可能带来隐私与格式兼容风险"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261203-012",
+  "title": "Dissociating word retrieval from semantic control in lesioned language models",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.02466",
+  "description": "arXiv:2612.02466v1 Announce Type: new \nAbstract: Semantic dementia (SD) and semantic aphasia (SA) impair the same semantic tasks, yet whether their clinical markers reveal lost knowledge or inaccessible knowledge remains debated because natural lesions rarely isolate one function. We used these mark",
+  "summary": "该研究利用受损语言模型模拟语义痴呆（SD）与语义失语（SA）两类典型语义障碍。两者在相同语义任务中均表现受损，但临床标志究竟反映知识丢失还是知识不可及仍存在争论，因为自然脑损伤很少单独影响某一功能。作者通过对语言模型施加可控损伤，系统分离词汇检索过程与语义控制功能，使不同损伤模式能够对应不同临床标记。结果显示，特定损伤可复现知识存储缺陷或控制缺陷，为理解语义障碍的认知机制提供了可操控的计算证据，并有助于区分丢失与不可及两种解释，推动大脑语义网络的建模研究。",
+  "tags": [
+    "semantic-dementia",
+    "semantic-aphasia",
+    "lesioned-language-models",
+    "word-retrieval",
+    "semantic-control"
+  ],
+  "category": "AI for Neuroscience",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "利用受损语言模型分离词汇检索与语义控制",
+    "区分知识丢失与知识不可及两种障碍机制",
+    "为语义痴呆与语义失语提供可操控的计算模型"
+  ],
+  "risks": [
+    "仅基于模型模拟，缺少真实神经数据验证",
+    "语言模型损伤与人类病变的可比性存疑"
+  ]
+}

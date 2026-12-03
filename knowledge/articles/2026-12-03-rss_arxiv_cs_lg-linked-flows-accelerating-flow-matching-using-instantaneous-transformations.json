@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261203-017",
+  "title": "Linked flows - accelerating flow matching using instantaneous transformations",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.02460",
+  "description": "arXiv:2612.02460v1 Announce Type: new \nAbstract: Flow matching boasts many advantages over traditional normalizing flows, but still requires expensive evaluations of differential equations for sample generation. We propose a novel framework called linked flow, which after an initial pre-training set",
+  "summary": "该项目针对流匹配（Flow Matching）在样本生成阶段需要反复求解常微分方程、计算开销大的问题，提出了一种名为 Linked Flow 的新框架。该方法在完成初始预训练后，利用一系列瞬时变换来替代连续微分方程积分，从而避免昂贵的数值求解过程，加速样本生成。Linked Flow 旨在保留流匹配相对于传统归一化流在训练稳定性和表达能力上的优势，同时显著降低推理延迟。该思路对大规模生成建模和实时采样场景具有潜在价值，整体上为高效生成模型提供了一种新的加速思路。",
+  "tags": [
+    "flow matching",
+    "generative modeling",
+    "normalizing flows",
+    "ode",
+    "acceleration"
+  ],
+  "category": "Generative Model",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "提出 Linked Flow 框架，用瞬时变换替代连续 ODE 积分",
+    "降低 Flow Matching 样本生成的微分方程求解开销",
+    "保留流匹配优势并加速采样流程"
+  ],
+  "risks": [
+    "摘要信息有限，瞬时变换的表达能力与生成质量未充分验证",
+    "可能依赖预训练阶段质量，泛化性和稳定性待检验"
+  ]
+}

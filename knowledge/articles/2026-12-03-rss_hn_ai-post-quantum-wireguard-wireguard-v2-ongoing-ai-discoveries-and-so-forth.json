@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261203-009",
+  "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+  "source": "rss/hn_ai",
+  "source_url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+  "description": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\nComments URL: https://news.ycombinator.com/item?id=50736464\nPoints: 973\n# Comments: 219",
+  "summary": "该项目来自 WireGuard 邮件列表，讨论后量子 WireGuard 与 WireGuard v2 的发展方向，以及持续涌现的 AI 发现。核心关注 VPN 协议在后量子时代的安全迁移，探索将抗量子密钥交换与签名方案融入轻量级 WireGuard 架构，同时评估协议升级、性能与兼容性挑战。讨论还涉及利用 AI 辅助密码分析或协议设计的新思路。Hacker News 上获得 973 点、219 条评论，显示社区对该话题高度关注。整体而言，该项目聚焦下一代 VPN 安全：在量子威胁临近与 AI 加速发现的双重背景下，尝试为 WireGuard 制定前瞻性演进路线，但具体方案仍处于邮件列表探讨阶段，尚未形成正式标准。",
+  "tags": [
+    "post-quantum",
+    "wireguard",
+    "vpn",
+    "cryptography",
+    "ai-security"
+  ],
+  "category": "Network Security",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "后量子密码迁移路径",
+    "WireGuard v2 协议演进",
+    "AI 辅助密码分析与发现"
+  ],
+  "risks": [
+    "后量子算法性能与兼容性挑战",
+    "AI 发现可靠性与验证难度"
+  ]
+}

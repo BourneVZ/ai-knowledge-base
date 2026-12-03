@@ -1,0 +1,33 @@
+{
+  "id": "github-20261203-003",
+  "title": "wzc520pyfm/open-intelligent-ui",
+  "source": "github",
+  "source_url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+  "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+  "summary": "该项目探索一种不依赖预设组件目录的智能生成 UI 方案。它让大语言模型直接阅读 UI SDK 文档与 DESIGN.md 设计规范，根据需求动态构建页面结构与样式，而非从固定组件库中挑选。相比传统生成式 UI，它能突破组件目录边界，适应更灵活、定制化的前端需求，同时用设计文档保证视觉和交互的一致性。实现难点在于模型必须准确理解 SDK API、遵循设计约束并生成可运行代码，因此对提示工程、上下文组织和输出校验有较高要求。整体定位属于 AI 驱动的生成式前端或 Agent 工具，适合研究动态界面生成、低代码平台和智能设计系统等方向。",
+  "tags": [
+    "ai",
+    "llm",
+    "generative-ui",
+    "frontend",
+    "code-generation"
+  ],
+  "category": "Generative UI",
+  "status": "draft",
+  "stars": 246,
+  "collected_at": "2026-12-03T19:08:45.998572+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "无需组件目录，模型直接基于 UI SDK 与 DESIGN.md 生成页面",
+    "以设计规范文档作为约束，提升生成界面的一致性",
+    "突破预定义组件边界，支持更灵活的开放式界面构建"
+  ],
+  "risks": [
+    "缺少组件目录可能导致生成代码风格不一致或不可运行",
+    "过度依赖模型对 UI SDK 的理解，复杂交互与可访问性难保证"
+  ]
+}

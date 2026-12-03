@@ -1,0 +1,33 @@
+{
+  "id": "github-20261203-006",
+  "title": "PrivateInverter/ComfyUI",
+  "source": "github",
+  "source_url": "https://github.com/PrivateInverter/ComfyUI",
+  "description": "Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible.",
+  "summary": "PrivateInverter/ComfyUI 是一个基于节点的扩散模型图形界面、API与后端项目。它允许用户以可视化节点图构建图像、视频和音频生成管线，并在 Windows 上 100% 本地运行，保障数据隐私。系统强调快速、模块化与可复现的流程管理，适合需要精细控制生成过程的高级用户和开发者。通过节点连接，用户可以灵活组合模型、采样器、提示词编码器等组件，实现复杂工作流。同时提供 API，便于自动化集成。相比传统单按钮 UI，它更透明、可调试、可共享工作流，是本地生成式 AI 的重要工具。",
+  "tags": [
+    "comfyui",
+    "diffusion-models",
+    "generative-ai",
+    "workflow",
+    "local-first"
+  ],
+  "category": "AI Image Generation",
+  "status": "draft",
+  "stars": 214,
+  "collected_at": "2026-12-03T19:08:45.998576+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 5,
+  "difficulty_score": 4,
+  "key_points": [
+    "节点式可视化工作流，支持图像、视频、音频多模态管线",
+    "100%本地运行，保障隐私与离线可用",
+    "模块化可复现，提供API与后端集成"
+  ],
+  "risks": [
+    "依赖本地GPU性能，低配机器运行受限",
+    "节点工作流学习曲线较陡"
+  ]
+}

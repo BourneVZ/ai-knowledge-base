@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261203-019",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+  "description": "",
+  "summary": "VisionPsy2 是一个面向端侧部署的视觉语言模型，参数规模控制在 10 亿以下，目标是在手机、边缘设备等资源受限环境中实现高效多模态理解。该项目强调在 sub-1B 规模下逼近更大模型的表现，通过优化视觉编码与语言模型融合、训练数据配比和推理效率，降低内存与算力占用，同时保持图像描述、视觉问答等任务的可用性。其发布有望为端侧 VLM 提供更轻量、开放的基线，推动多模态 AI 在离线、隐私敏感场景的落地。",
+  "tags": [
+    "vision-language-model",
+    "on-device",
+    "multimodal",
+    "sub-1b",
+    "edge-ai"
+  ],
+  "category": "Multimodal AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "参数规模低于10亿，面向端侧部署",
+    "在视觉语言任务中逼近更大模型性能",
+    "优化推理效率与资源占用"
+  ],
+  "risks": [
+    "小参数模型在复杂推理、长文档OCR等任务上能力受限",
+    "端侧部署依赖硬件算子与框架兼容性"
+  ]
+}

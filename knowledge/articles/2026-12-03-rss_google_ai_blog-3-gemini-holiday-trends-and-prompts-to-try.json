@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261203-022",
+  "title": "3 Gemini holiday trends — and prompts to try",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+  "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+  "summary": "谷歌AI博客发布了一篇基于Gemini趋势分析的文章，聚焦2026年假日季的三大消费动向：礼品购物、旅行计划与厨房用品替换。文章通过Gemini对搜索和对话数据中的趋势进行总结，并给出用户可尝试的具体提示词，帮助调研礼物创意、规划假期行程以及发现厨房小家电或工具的替代方案。该内容更像是面向消费者的趋势简报与提示词示例，而非系统性技术研究，但展示了生成式AI在消费趋势洞察与个人决策辅助方面的应用潜力。整体技术难度较低，主要价值在于提供可复用的提示词思路和季节性生活场景中的AI使用方法。",
+  "tags": [
+    "gemini",
+    "google-ai",
+    "holiday-trends",
+    "prompts",
+    "generative-ai"
+  ],
+  "category": "Generative AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 2,
+  "difficulty_score": 1,
+  "key_points": [
+    "揭示2026假日季三大消费趋势",
+    "提供面向消费者可尝试的Gemini提示词",
+    "覆盖礼品购物、旅行规划与厨房替换场景"
+  ],
+  "risks": [
+    "趋势分析可能缺乏严格统计支撑",
+    "提示词效果依赖模型版本与用户表达"
+  ]
+}

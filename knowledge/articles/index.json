@@ -1,5 +1,357 @@
 [
   {
+    "id": "hn_ai-20261203-008",
+    "file": "2026-12-03-rss_hn_ai-anatomy-of-an-ai-kill-chain.json",
+    "title": "Anatomy of an AI Kill Chain",
+    "category": "AI Safety",
+    "tags": [
+      "ai",
+      "military",
+      "kill-chain",
+      "autonomous-weapons",
+      "ethics"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261203-009",
+    "file": "2026-12-03-rss_hn_ai-post-quantum-wireguard-wireguard-v2-ongoing-ai-discoveries-and-so-forth.json",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "category": "Network Security",
+    "tags": [
+      "post-quantum",
+      "wireguard",
+      "vpn",
+      "cryptography",
+      "ai-security"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261203-010",
+    "file": "2026-12-03-rss_hn_ai-anthropic-and-openai-should-release-their-secret-internal-models.json",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "category": "AI Governance",
+    "tags": [
+      "ai",
+      "llm",
+      "transparency",
+      "ai-safety",
+      "governance"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261203-011",
+    "file": "2026-12-03-rss_lobsters_ai-amber-eye-a-slay-the-spire-engine-approaching-top-level-play.json",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "game-ai",
+      "reinforcement-learning",
+      "mcts",
+      "slay-the-spire"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261203-012",
+    "file": "2026-12-03-rss_arxiv_cs_cl-dissociating-word-retrieval-from-semantic-control-in-lesioned-language-models.json",
+    "title": "Dissociating word retrieval from semantic control in lesioned language models",
+    "category": "AI for Neuroscience",
+    "tags": [
+      "semantic-dementia",
+      "semantic-aphasia",
+      "lesioned-language-models",
+      "word-retrieval",
+      "semantic-control"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261203-013",
+    "file": "2026-12-03-rss_arxiv_cs_cl-dualbo-diversity-aware-candidate-generation-and-semantics-behavior-coupled-bayes.json",
+    "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+    "category": "AI Agent",
+    "tags": [
+      "prompt-optimization",
+      "bayesian-optimization",
+      "black-box-optimization",
+      "diversity",
+      "llm"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261203-014",
+    "file": "2026-12-03-rss_arxiv_cs_cl-imagine-before-you-answer-inference-time-planning-for-multi-turn-dialogue.json",
+    "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
+    "category": "AI Agent",
+    "tags": [
+      "llm",
+      "multi-turn-dialogue",
+      "inference-time-planning",
+      "rlhf",
+      "dialogue-system"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261203-015",
+    "file": "2026-12-03-rss_arxiv_cs_lg-bipartite-edge-recovery-in-formalized-mathematics.json",
+    "title": "Bipartite Edge Recovery in Formalized Mathematics",
+    "category": "AI for Mathematics",
+    "tags": [
+      "autoformalization",
+      "formalized-mathematics",
+      "bipartite-graph",
+      "edge-recovery",
+      "machine-learning"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261203-016",
+    "file": "2026-12-03-rss_arxiv_cs_lg-born-attention-is-linear-exact-sub-quadratic-attention-and-constant-state-infere.json",
+    "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
+    "category": "Efficient Attention",
+    "tags": [
+      "attention",
+      "efficient-transformer",
+      "quantum-inspired",
+      "linear-attention",
+      "sub-quadratic"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261203-017",
+    "file": "2026-12-03-rss_arxiv_cs_lg-linked-flows-accelerating-flow-matching-using-instantaneous-transformations.json",
+    "title": "Linked flows - accelerating flow matching using instantaneous transformations",
+    "category": "Generative Model",
+    "tags": [
+      "flow matching",
+      "generative modeling",
+      "normalizing flows",
+      "ode",
+      "acceleration"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261203-018",
+    "file": "2026-12-03-rss_huggingface_blog-molmo-3-bringing-3d-understanding-and-grounding-to-an-open-vision-language-model.json",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "category": "Multimodal AI",
+    "tags": [
+      "vision-language-model",
+      "3d-understanding",
+      "grounding",
+      "open-source",
+      "multimodal"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261203-019",
+    "file": "2026-12-03-rss_huggingface_blog-visionpsy2-pushing-the-sub-1b-frontier-for-on-device-vlms.json",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "category": "Multimodal AI",
+    "tags": [
+      "vision-language-model",
+      "on-device",
+      "multimodal",
+      "sub-1b",
+      "edge-ai"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261203-020",
+    "file": "2026-12-03-rss_huggingface_blog-eva-bench-goes-multilingual-what-english-scores-dont-tell-you.json",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "category": "AI Benchmark",
+    "tags": [
+      "evaluation",
+      "multilingual",
+      "benchmark",
+      "vision-language",
+      "llm"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261203-021",
+    "file": "2026-12-03-rss_google_ai_blog-introducing-mid-conversation-instructions-in-the-gemini-api.json",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "category": "AI Agent",
+    "tags": [
+      "gemini",
+      "api",
+      "prompt-cache",
+      "agent",
+      "llm"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261203-022",
+    "file": "2026-12-03-rss_google_ai_blog-3-gemini-holiday-trends-and-prompts-to-try.json",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "category": "Generative AI",
+    "tags": [
+      "gemini",
+      "google-ai",
+      "holiday-trends",
+      "prompts",
+      "generative-ai"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998594+00:00",
+    "innovation_score": 2,
+    "stars": null
+  },
+  {
+    "id": "github-20261203-007",
+    "file": "2026-12-03-github-genalyuoffice-cursor.json",
+    "title": "genalyu/office-cursor",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "office",
+      "document-editing",
+      "macos"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998577+00:00",
+    "innovation_score": 4,
+    "stars": 209
+  },
+  {
+    "id": "github-20261203-006",
+    "file": "2026-12-03-github-privateinvertercomfyui.json",
+    "title": "PrivateInverter/ComfyUI",
+    "category": "AI Image Generation",
+    "tags": [
+      "comfyui",
+      "diffusion-models",
+      "generative-ai",
+      "workflow",
+      "local-first"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998576+00:00",
+    "innovation_score": 5,
+    "stars": 214
+  },
+  {
+    "id": "github-20261203-005",
+    "file": "2026-12-03-github-barrierpupa58upscayl.json",
+    "title": "BarrierPupa58/Upscayl",
+    "category": "AI Image Processing",
+    "tags": [
+      "ai",
+      "image-upscaling",
+      "real-esrgan",
+      "gpu-acceleration",
+      "offline"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998575+00:00",
+    "innovation_score": 3,
+    "stars": 214
+  },
+  {
+    "id": "github-20261203-004",
+    "file": "2026-12-03-github-enwoveflyx.json",
+    "title": "enwove/flyx",
+    "category": "AI Infrastructure",
+    "tags": [
+      "ai",
+      "llm",
+      "inference",
+      "gpu",
+      "local"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998573+00:00",
+    "innovation_score": 4,
+    "stars": 235
+  },
+  {
+    "id": "github-20261203-003",
+    "file": "2026-12-03-github-wzc520pyfmopen-intelligent-ui.json",
+    "title": "wzc520pyfm/open-intelligent-ui",
+    "category": "Generative UI",
+    "tags": [
+      "ai",
+      "llm",
+      "generative-ui",
+      "frontend",
+      "code-generation"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998572+00:00",
+    "innovation_score": 4,
+    "stars": 246
+  },
+  {
+    "id": "github-20261203-002",
+    "file": "2026-12-03-github-liufelix2004dsh-workbuddy.json",
+    "title": "LIUFelix2004/dsh-workbuddy",
+    "category": "LLM Gateway",
+    "tags": [
+      "deepseek",
+      "workbuddy",
+      "llm-gateway",
+      "account-management",
+      "workaround"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998570+00:00",
+    "innovation_score": 3,
+    "stars": 259
+  },
+  {
+    "id": "github-20261203-001",
+    "file": "2026-12-03-github-blanka-alt-ai-thesis-writing-platform.json",
+    "title": "blanka-alt/-ai-thesis-writing-platform",
+    "category": "AI Content Generation",
+    "tags": [
+      "ai-writing",
+      "thesis-generator",
+      "vue",
+      "springboot",
+      "django"
+    ],
+    "collected_at": "2026-12-03T19:08:45.998569+00:00",
+    "innovation_score": 3,
+    "stars": 285
+  },
+  {
     "id": "hn_ai-20261201-008",
     "file": "2026-12-01-rss_hn_ai-crowdgpt-a-collaboratively-trained-ai.json",
     "title": "CrowdGPT – A Collaboratively Trained AI",

@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261203-013",
+  "title": "DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.02673",
+  "description": "arXiv:2612.02673v1 Announce Type: new \nAbstract: Black-box prompt optimization is limited by both the quality of generated candidates and the reliability of candidate selection. Direct reflection-based rewriting often produces similar local variants, restricting the search space available to the opt",
+  "summary": "本文提出 DualBO 框架，面向黑盒提示词优化中候选生成质量不足与候选选择不可靠两大瓶颈。针对直接基于反思的重写容易产生高度相似的局部变体、限制搜索空间的问题，DualBO 引入多样性感知的候选生成策略，扩大有效搜索范围；同时提出语义与行为耦合的贝叶斯优化方法，将候选提示的语义表示与实际任务行为信号联合建模，提高对候选质量的评估与选择可靠性。该框架旨在平衡探索与利用，在有限评估预算下更稳定地搜索高质量提示词，适用于大语言模型提示工程与自动优化场景。",
+  "tags": [
+    "prompt-optimization",
+    "bayesian-optimization",
+    "black-box-optimization",
+    "diversity",
+    "llm"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "多样性感知候选生成，缓解局部相似变体问题",
+    "语义-行为耦合贝叶斯优化，提升候选选择可靠性",
+    "面向黑盒提示优化的统一 DualBO 框架"
+  ],
+  "risks": [
+    "贝叶斯优化计算开销可能较高",
+    "候选多样性增加可能引入噪声候选"
+  ]
+}

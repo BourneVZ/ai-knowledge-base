@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261203-011",
+  "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://8e9f.github.io/amber_eye/",
+  "description": "Comments",
+  "summary": "Amber Eye 是一个面向《杀戮尖塔》的 AI 引擎，目标是在卡牌爬塔与回合制战斗的高随机环境中逼近顶级玩家水平。项目需要解决卡牌评估、路线规划、遗物协同和战斗中的概率决策等复杂问题，通常依赖大规模模拟、搜索与强化学习等混合方法。其接近顶级表现表明系统具备较强的长期规划与不确定性处理能力。该项目在 Lobsters AI 社区引发讨论，被视为测试复杂决策智能的重要游戏 AI 平台，同时可能为其他 roguelike 卡牌游戏提供可复用的研究框架。",
+  "tags": [
+    "ai",
+    "game-ai",
+    "reinforcement-learning",
+    "mcts",
+    "slay-the-spire"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-03T19:08:45.998594+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-03-190908.json",
+  "analyzed_at": "2026-12-03T19:26:35.241263+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "逼近顶级玩家的策略引擎",
+    "高随机环境下的长期规划与卡牌评估",
+    "结合搜索与强化学习的混合决策架构"
+  ],
+  "risks": [
+    "状态空间巨大导致训练与搜索成本高",
+    "泛化到其他游戏或真实任务仍需验证"
+  ]
+}
