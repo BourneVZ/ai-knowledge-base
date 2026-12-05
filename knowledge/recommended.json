@@ -100,5 +100,17 @@
     "title": "Matrix Multiplication is Θ(n^2.25)",
     "tier": "A",
     "recommended_at": "2026-11-28T23:13:55+00:00"
+  },
+  {
+    "file": "2026-12-01-github-brainintellibiosignal-guided-llm-reinforcement-learning.json",
+    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "tier": "A",
+    "recommended_at": "2026-12-05T23:43:18+00:00"
+  },
+  {
+    "file": "2026-12-03-github-privateinvertercomfyui.json",
+    "title": "PrivateInverter/ComfyUI",
+    "tier": "A",
+    "recommended_at": "2026-12-05T23:43:18+00:00"
   }
 ]
