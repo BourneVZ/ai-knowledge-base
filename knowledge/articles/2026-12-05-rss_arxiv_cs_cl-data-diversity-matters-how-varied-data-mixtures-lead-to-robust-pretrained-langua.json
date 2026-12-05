@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261205-008",
+  "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.04461",
+  "description": "arXiv:2612.04461v1 Announce Type: new \nAbstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include vari",
+  "summary": "该论文探讨自然语言处理中语言变异常被当作噪声规范化的问题，认为这会损失语言多样性。作者提出针对卢森堡语，有意纳入多样化的数据来源与语言变异，构建多元数据混合，以训练更鲁棒的预训练语言模型。该方法旨在改变低资源语言建模中过度归一化的倾向，使模型能够更好适应真实语言变异，提升对卢森堡语的理解与生成能力。研究强调数据多样性本身是语言固有特性，应当被保留和利用，而非消除。",
+  "tags": [
+    "nlp",
+    "pretrained-language-models",
+    "luxembourgish",
+    "data-diversity",
+    "low-resource-languages"
+  ],
+  "category": "NLP",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "将语言变异视为特征而非噪声",
+    "构建多样化卢森堡语数据混合",
+    "提升低资源语言模型鲁棒性"
+  ],
+  "risks": [
+    "卢森堡语语料规模有限导致泛化性受限",
+    "多样化数据可能引入额外噪声影响模型稳定性"
+  ]
+}

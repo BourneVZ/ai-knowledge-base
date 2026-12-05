@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261205-007",
+  "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.04365",
+  "description": "arXiv:2612.04365v1 Announce Type: new \nAbstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of sounding as natural as possible. We ask whether data at the opposite extreme also helps, a corpus of mu",
+  "summary": "该研究关注大语言模型指令调优中合成数据的风格选择。当前合成数据通常由语言模型生成，追求自然语言表达。作者探索相反极端：使用符号化生成的演绎推理数据训练模型，检验这种结构化、非自然的数据是否同样有效。论文标题“点铅成金”暗示结果出乎意料，符号演绎数据可能显著增强模型推理能力，说明训练数据不必模仿自然语言，结构化符号推理信号也具价值。这为合成数据生成和推理能力提升提供了新视角。",
+  "tags": [
+    "synthetic-data",
+    "llm",
+    "deduction",
+    "instruction-tuning",
+    "reasoning"
+  ],
+  "category": "LLM Training",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "探索符号化生成演绎数据作为合成数据的极端形式",
+    "验证非自然语言结构化数据对指令调优的有效性",
+    "揭示符号推理数据对模型推理能力的意外增益"
+  ],
+  "risks": [
+    "符号数据覆盖领域有限，可能缺乏自然语义多样性",
+    "仅基于单一论文结论，跨任务泛化性有待验证"
+  ]
+}

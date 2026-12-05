@@ -1,0 +1,82 @@
+[
+  {
+    "source": "github",
+    "title": "alesha-pro/llm.asm",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "stars": 5833,
+    "collected_at": "2026-12-05T00:21:01.441267+00:00"
+  },
+  {
+    "source": "github",
+    "title": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+    "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
+    "stars": 561,
+    "collected_at": "2026-12-05T00:21:01.441284+00:00"
+  },
+  {
+    "source": "github",
+    "title": "l0K1ngg/how-to-train-your-gpt-zh",
+    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "stars": 374,
+    "collected_at": "2026-12-05T00:21:01.441289+00:00"
+  },
+  {
+    "source": "github",
+    "title": "wzc520pyfm/open-intelligent-ui",
+    "url": "https://github.com/wzc520pyfm/open-intelligent-ui",
+    "description": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+    "stars": 306,
+    "collected_at": "2026-12-05T00:21:01.441291+00:00"
+  },
+  {
+    "source": "github",
+    "title": "blanka-alt/-ai-thesis-writing-platform",
+    "url": "https://github.com/blanka-alt/-ai-thesis-writing-platform",
+    "description": "💥AI论文系统 / AI论文写作平台源码：AI论文、毕业论文、AI写作、智能写作、写作系统、论文系统源码。Vue+SpringBoot+Django；支持OEM白标/商户加盟。",
+    "stars": 288,
+    "collected_at": "2026-12-05T00:21:01.441294+00:00"
+  },
+  {
+    "source": "github",
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+    "stars": 260,
+    "collected_at": "2026-12-05T00:21:01.441296+00:00"
+  },
+  {
+    "source": "github",
+    "title": "rinbayconra1977/mit-institute-free-ai-api",
+    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+    "stars": 257,
+    "collected_at": "2026-12-05T00:21:01.441298+00:00"
+  },
+  {
+    "source": "github",
+    "title": "enwove/flyx",
+    "url": "https://github.com/enwove/flyx",
+    "description": "FLYX is a Zero-dependency local LLM inference engine in a ~50 MB binary — native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+    "stars": 240,
+    "collected_at": "2026-12-05T00:21:01.441300+00:00"
+  },
+  {
+    "source": "github",
+    "title": "ForceCarpenterHearth/freellmapi-hub",
+    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+    "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+    "stars": 213,
+    "collected_at": "2026-12-05T00:21:01.441303+00:00"
+  },
+  {
+    "source": "github",
+    "title": "BarrierPupa58/Upscayl",
+    "url": "https://github.com/BarrierPupa58/Upscayl",
+    "description": "Free AI image upscaler for Windows. Real-ESRGAN models, GPU acceleration and batch mode. Upscale 4× (or 16×) offline with no watermarks and no uploads. Installer and portable build.",
+    "stars": 213,
+    "collected_at": "2026-12-05T00:21:01.441305+00:00"
+  }
+]

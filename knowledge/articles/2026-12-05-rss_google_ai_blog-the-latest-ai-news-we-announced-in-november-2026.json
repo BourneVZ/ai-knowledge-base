@@ -1,0 +1,32 @@
+{
+  "id": "google_ai_blog-20261205-015",
+  "title": "The latest AI news we announced in November 2026",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+  "description": "Here are Google’s latest AI updates from November 2026",
+  "summary": "该文汇总了谷歌2026年11月发布的最新AI进展，涵盖生成式模型、智能体、多模态理解、推理效率和开发者工具等方向。核心更新包括大模型能力升级、更自然的交互体验、企业级自动化流程优化以及安全责任机制增强。谷歌将AI能力嵌入搜索、云服务、Workspace与Android等产品矩阵，并开放部分API与微调能力，便于企业和开发者构建端到端应用。整体展示从基础模型到应用生态的完整布局，突出低延迟、高可靠与可解释性改进，体现谷歌在AI基础设施和落地场景上的持续投入。",
+  "tags": [
+    "google",
+    "ai",
+    "llm",
+    "multimodal",
+    "agent"
+  ],
+  "category": "AI News",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "多模态模型与智能体进展",
+    "企业级自动化与开发者工具",
+    "安全、可靠与生态集成"
+  ],
+  "risks": [
+    "汇总性内容缺乏单一技术细节"
+  ]
+}

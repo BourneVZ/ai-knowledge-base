@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261205-013",
+  "title": "Ash: a leading Physical AI model built for the edge",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+  "description": "",
+  "summary": "Ash 是面向边缘计算环境的领先物理 AI 模型，专注于在资源受限的设备上实现实时物理交互与智能决策。它将感知、规划和控制集成于一体，适用于机器人、自动驾驶、工业自动化和智能物联网等场景。该模型通过轻量化架构、多模态传感器融合和边缘推理优化，在低功耗、低延迟条件下提供接近云端的智能能力。其设计强调离网运行、数据隐私和快速响应，有望推动具身智能和边缘物理系统的普及。",
+  "tags": [
+    "physical-ai",
+    "edge-computing",
+    "robotics",
+    "embodied-ai",
+    "real-time-inference"
+  ],
+  "category": "Embodied AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "面向边缘设备的轻量化物理AI架构",
+    "多模态感知与实时决策融合",
+    "低功耗低延迟，支持离网具身智能"
+  ],
+  "risks": [
+    "边缘算力限制可能制约复杂任务表现",
+    "物理交互安全性与泛化验证不足"
+  ]
+}

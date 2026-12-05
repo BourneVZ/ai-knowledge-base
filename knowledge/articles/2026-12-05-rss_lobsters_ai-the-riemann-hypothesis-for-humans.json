@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261205-005",
+  "title": "The Riemann Hypothesis for humans",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://arxiv.org/html/2612.03144v1",
+  "description": "Comments",
+  "summary": "该项目以“为人类解释黎曼猜想”为目标，尝试将高深数学难题转译为普通人能理解的表述。结合来源和标题推断，它可能借助大语言模型生成分层解释、类比和可视化示例，降低黎曼猜想涉及的复分析、素数分布等概念的理解门槛。项目形态可能是互动式科普文章或 AI 辅助解释工具，面向非专业读者。其价值在于弥合前沿数学与公众认知之间的鸿沟，同时鼓励对复杂理论的直觉理解。不过，相关说明中仅出现“Comments”，信息有限，具体实现和准确性仍需进一步确认。",
+  "tags": [
+    "riemann-hypothesis",
+    "math",
+    "ai",
+    "llm",
+    "explainability"
+  ],
+  "category": "AI for Science",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "将黎曼猜想转译为人类可懂语言",
+    "借助 AI 生成类比和渐进式解释",
+    "降低高阶数学认知门槛"
+  ],
+  "risks": [
+    "可能过度简化导致数学细节失真",
+    "生成式解释存在事实错误风险"
+  ]
+}

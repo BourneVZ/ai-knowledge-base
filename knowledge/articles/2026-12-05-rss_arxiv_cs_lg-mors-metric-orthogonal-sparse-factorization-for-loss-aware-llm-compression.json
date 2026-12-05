@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261205-011",
+  "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.04379",
+  "description": "arXiv:2612.04379v1 Announce Type: new \nAbstract: Sparse dictionary learning has shown advantages over SVD-based compression by providing a more flexible weight representation, yet loss-aware formulations have remained largely confined to low-rank methods. We introduce $\\mathbf{MORS}$, a loss-aware s",
+  "summary": "MORS是一种面向大语言模型压缩的损失感知稀疏分解方法。传统稀疏字典学习相比SVD分解能提供更灵活的权重表示，但现有损失感知方法多局限于低秩分解。MORS将损失感知优化扩展到稀疏字典学习，引入度量正交约束，在权重稀疏表示中保持正交性和稳定性，提升压缩后模型的精度保持能力。该方法针对LLM参数冗余问题，有望在压缩率与模型性能间取得更好平衡，为LLM高效推理和部署提供新的技术路径。",
+  "tags": [
+    "llm",
+    "compression",
+    "sparse-factorization",
+    "loss-aware",
+    "dictionary-learning"
+  ],
+  "category": "Model Compression",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "将损失感知优化从低秩扩展到稀疏字典学习",
+    "引入度量正交约束，提升稀疏权重重构稳定性",
+    "提供比SVD更灵活的LLM权重压缩表示"
+  ],
+  "risks": [
+    "稀疏分解训练与优化开销可能高于SVD/低秩方法",
+    "对超大规模LLM的可扩展性及实际精度保持尚待验证"
+  ]
+}

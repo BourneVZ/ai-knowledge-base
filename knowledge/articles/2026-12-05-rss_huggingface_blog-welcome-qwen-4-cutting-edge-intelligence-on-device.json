@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261205-014",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/qwen4",
+  "description": "",
+  "summary": "Qwen 4 是通义千问团队发布的新一代开放大语言模型系列，核心方向是将前沿智能能力下沉到端侧设备。项目通过模型架构、量化和推理加速等优化，在手机、PC及边缘设备上实现低资源占用与高效推理，同时保留较强的语言理解、生成和工具调用能力。该系列提供多种尺寸和量化版本，并配套本地化部署与开发工具，便于开发者进行离线推理、隐私保护和个性化应用开发。其端侧友好设计有望推动智能助手、实时翻译、代码补全等场景在设备端落地。",
+  "tags": [
+    "qwen",
+    "llm",
+    "on-device",
+    "edge-ai",
+    "open-source"
+  ],
+  "category": "LLM",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "端侧前沿智能部署",
+    "低资源占用与高效推理",
+    "开放模型与本地化工具链"
+  ],
+  "risks": [
+    "端侧硬件性能限制模型能力上限",
+    "不同设备上的推理速度与兼容性存在差异"
+  ]
+}

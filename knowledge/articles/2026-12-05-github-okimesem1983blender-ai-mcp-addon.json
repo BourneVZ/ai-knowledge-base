@@ -1,0 +1,33 @@
+{
+  "id": "github-20261205-002",
+  "title": "okimesem1983/blender-ai-mcp-addon",
+  "source": "github",
+  "source_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+  "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+  "summary": "该项目是一个面向 Blender 的开源 AI 助手与 MCP 服务器插件，通过集成 ChatGPT/GPT、Claude、Gemini、Ollama、OpenCode 等多种大语言模型，为 3D 创作提供视觉聊天、场景工具及多智能体工作流能力。它既可作为 Blender 内的 AI 副驾驶，辅助用户通过自然语言驱动 bpy Python 脚本完成建模、渲染、场景管理等操作，又作为 MCP 服务供外部 AI 智能体调用，打通了通用大模型与专业 3D 软件之间的自动化链路。项目采用模块化设计，支持多模型切换，适合希望将 AI 引入 Blender 工作流的开发者与数字艺术家，提升复杂场景处理和批量操作效率。",
+  "tags": [
+    "blender",
+    "mcp",
+    "ai-assistant",
+    "llm",
+    "3d-automation"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 260,
+  "collected_at": "2026-12-05T00:21:01.441296+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "多模型兼容与MCP标准化接入",
+    "自然语言驱动bpy与场景自动化",
+    "多智能体协作工作流"
+  ],
+  "risks": [
+    "依赖外部LLM服务与API稳定性",
+    "Blender版本升级兼容性风险"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261205-004",
+  "title": "ForceCarpenterHearth/freellmapi-hub",
+  "source": "github",
+  "source_url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+  "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.",
+  "summary": "Freellmapi-hub 是 FreeLLMAPI 的社区分支，将87个免费LLM供应商聚合到统一的 OpenAI 兼容 /v1 端点后，宣称每月可提供约100亿 tokens 的免费推理额度。项目以便携式 Windows 服务器和安装程序形式发布，便于本地部署与分发。它通过屏蔽不同上游的协议差异，提供统一的对话补全等接口，并引入多后端负载均衡与故障转移，降低接入门槛。用户无需分别适配各供应商即可快速切换模型。由于依赖免费或逆向接口，上游可用性、条款合规性和供应商变动是主要风险，更适合实验、测试或低预算小规模应用。",
+  "tags": [
+    "ai",
+    "llm",
+    "api",
+    "openai-compatible",
+    "free"
+  ],
+  "category": "AI API Gateway",
+  "status": "draft",
+  "stars": 213,
+  "collected_at": "2026-12-05T00:21:01.441303+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "聚合87个免费LLM供应商",
+    "OpenAI兼容统一API端点",
+    "便携式Windows服务器与安装器"
+  ],
+  "risks": [
+    "上游接口不稳定且变动频繁",
+    "逆向使用可能违反供应商服务条款"
+  ]
+}

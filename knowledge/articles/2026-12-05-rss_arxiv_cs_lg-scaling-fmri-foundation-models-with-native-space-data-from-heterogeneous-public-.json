@@ -1,0 +1,32 @@
+{
+  "id": "arxiv_cs_lg-20261205-010",
+  "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.04367",
+  "description": "arXiv:2612.04367v1 Announce Type: new \nAbstract: Preparing fMRI for foundation model training usually involves computationally expensive data cleaning and alignment steps, including nonlinear deformation of brains to a shared anatomical template. We test a minimalist approach that preserves brains' ",
+  "summary": "该研究针对fMRI基础模型训练中预处理成本高的问题，提出极简数据策略。传统流程需复杂清理和非线性配准，将个体大脑变形到共享解剖模板，计算开销大且可能损失个体信息。作者直接使用异构公共研究的原生空间fMRI数据，保留大脑原始空间结构，避免模板对齐。该方法降低计算门槛，可利用更大规模、多样化公共数据扩展基础模型训练。研究验证了原生空间数据策略在扩展模型和应对跨研究异质性方面的可行性，为低成本构建大规模神经影像基础模型提供新思路。",
+  "tags": [
+    "fmri",
+    "foundation-model",
+    "neuroai",
+    "medical-imaging"
+  ],
+  "category": "NeuroAI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "免非线性配准，保留原生空间",
+    "利用异构公共研究数据扩展训练",
+    "降低预处理计算成本"
+  ],
+  "risks": [
+    "原生空间不对齐增加跨受试者建模难度",
+    "公共研究数据异质性可能影响模型稳定性"
+  ]
+}

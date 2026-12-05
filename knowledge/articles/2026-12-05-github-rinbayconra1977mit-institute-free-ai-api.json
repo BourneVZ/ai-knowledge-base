@@ -1,0 +1,33 @@
+{
+  "id": "github-20261205-003",
+  "title": "rinbayconra1977/mit-institute-free-ai-api",
+  "source": "github",
+  "source_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+  "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+  "summary": "该项目自称由麻省理工学院 AI 研究所提供，主打免费、永久的 AI API 聚合服务，通过单一的 OpenAI 兼容端点统一访问 Claude、GPT、GLM 等主流大模型。从技术角度看，它相当于一个多模型 API 网关，能降低开发者在不同厂商接口之间切换和适配的成本。但其官方背景、免费永久承诺与顶级商业模型的成本结构明显不符，极可能依赖非官方账号、共享额度或逆向接口实现，存在账号封禁、接口变更、数据泄露和稳定性风险。整体上仅适合个人学习、原型验证或非生产环境测试，不建议用于关键业务。",
+  "tags": [
+    "ai",
+    "llm",
+    "api",
+    "openai-compatible",
+    "gateway"
+  ],
+  "category": "AI API",
+  "status": "draft",
+  "stars": 257,
+  "collected_at": "2026-12-05T00:21:01.441298+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 2,
+  "difficulty_score": 3,
+  "key_points": [
+    "OpenAI 兼容统一端点",
+    "聚合 Claude、GPT、GLM 等主流模型",
+    "宣称免费永久使用"
+  ],
+  "risks": [
+    "冒用 MIT 官方名义，合规与信任风险高",
+    "非官方聚合可能导致账号封禁、数据泄露与接口不稳定"
+  ]
+}

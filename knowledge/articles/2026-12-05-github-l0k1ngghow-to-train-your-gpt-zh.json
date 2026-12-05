@@ -1,0 +1,33 @@
+{
+  "id": "github-20261205-001",
+  "title": "l0K1ngg/how-to-train-your-gpt-zh",
+  "source": "github",
+  "source_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+  "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+  "summary": "项目 l0K1ngg/how-to-train-your-gpt-zh 是《How to Train Your GPT》的中文教学实现，从零手写 GPT 模型，覆盖分词、注意力、训练、推理以及 LoRA/QLoRA/DPO 微调。每行代码均附中文注释，帮助中文开发者深入理解大语言模型底层原理与训练流程。该项目适合希望系统学习 Transformer、预训练与微调技术的初学者和工程师。",
+  "tags": [
+    "llm",
+    "gpt",
+    "transformer",
+    "lora",
+    "pytorch"
+  ],
+  "category": "LLM Training",
+  "status": "draft",
+  "stars": 374,
+  "collected_at": "2026-12-05T00:21:01.441289+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "中文逐行注释降低学习门槛",
+    "覆盖从零实现到微调完整流程",
+    "集成 LoRA/QLoRA/DPO 等主流微调方法"
+  ],
+  "risks": [
+    "教学性质较强，生产性能与工程化程度有限",
+    "代码可能简化实现，不适合直接用于大规模训练"
+  ]
+}

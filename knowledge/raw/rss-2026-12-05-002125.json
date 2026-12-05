@@ -1,0 +1,122 @@
+[
+  {
+    "source": "rss/lobsters_ai",
+    "title": "The Riemann Hypothesis for humans",
+    "url": "https://arxiv.org/html/2612.03144v1",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+    "url": "https://8e9f.github.io/amber_eye/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+    "url": "https://arxiv.org/abs/2612.04365",
+    "description": "arXiv:2612.04365v1 Announce Type: new \nAbstract: Synthetic data now supplies much of the instruction tuning of language models, and it is usually written by another language model with the goal of sounding as natural as possible. We ask whether data at the opposite extreme also helps, a corpus of mu",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+    "url": "https://arxiv.org/abs/2612.04461",
+    "description": "arXiv:2612.04461v1 Announce Type: new \nAbstract: In Natural Language Processing, linguistic variation is frequently treated as noise to be normalised rather than an inherent characteristic of language. This risks collapsing diversity rather than representing it. To instead intentionally include vari",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+    "url": "https://arxiv.org/abs/2612.04520",
+    "description": "arXiv:2612.04520v1 Announce Type: new \nAbstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gr",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+    "url": "https://arxiv.org/abs/2612.04367",
+    "description": "arXiv:2612.04367v1 Announce Type: new \nAbstract: Preparing fMRI for foundation model training usually involves computationally expensive data cleaning and alignment steps, including nonlinear deformation of brains to a shared anatomical template. We test a minimalist approach that preserves brains' ",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
+    "url": "https://arxiv.org/abs/2612.04379",
+    "description": "arXiv:2612.04379v1 Announce Type: new \nAbstract: Sparse dictionary learning has shown advantages over SVD-based compression by providing a more flexible weight representation, yet loss-aware formulations have remained largely confined to low-rank methods. We introduce $\\mathbf{MORS}$, a loss-aware s",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+    "url": "https://arxiv.org/abs/2612.04403",
+    "description": "arXiv:2612.04403v1 Announce Type: new \nAbstract: A previous study found that fine-tuning a small open model for Qiskit-to-CUDA-Q translation ties a 4-shot prompt and that no model translated any of 27 real QED-C kernels. We ask whether an agent harness -- a loop in which the model runs code and chec",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "description": "Here are Google’s latest AI updates from November 2026",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "description": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+    "stars": null,
+    "collected_at": "2026-12-05T00:21:01.441328+00:00"
+  }
+]

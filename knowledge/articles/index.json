@@ -1,5 +1,244 @@
 [
   {
+    "id": "lobsters_ai-20261205-005",
+    "file": "2026-12-05-rss_lobsters_ai-the-riemann-hypothesis-for-humans.json",
+    "title": "The Riemann Hypothesis for humans",
+    "category": "AI for Science",
+    "tags": [
+      "riemann-hypothesis",
+      "math",
+      "ai",
+      "llm",
+      "explainability"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261205-006",
+    "file": "2026-12-05-rss_lobsters_ai-ephyra-a-new-agentic-property-based-testing-library-to-find-the-bugs-you-missed.json",
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "category": "AI Agent",
+    "tags": [
+      "property-based-testing",
+      "ai",
+      "llm",
+      "testing",
+      "agentic"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261205-007",
+    "file": "2026-12-05-rss_arxiv_cs_cl-lead-into-gold-the-surprising-effect-of-symbolically-generated-deduction-data-on.json",
+    "title": "Lead into Gold: The Surprising Effect of Symbolically Generated Deduction Data on LLMs",
+    "category": "LLM Training",
+    "tags": [
+      "synthetic-data",
+      "llm",
+      "deduction",
+      "instruction-tuning",
+      "reasoning"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261205-008",
+    "file": "2026-12-05-rss_arxiv_cs_cl-data-diversity-matters-how-varied-data-mixtures-lead-to-robust-pretrained-langua.json",
+    "title": "Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish",
+    "category": "NLP",
+    "tags": [
+      "nlp",
+      "pretrained-language-models",
+      "luxembourgish",
+      "data-diversity",
+      "low-resource-languages"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261205-009",
+    "file": "2026-12-05-rss_arxiv_cs_cl-compiling-deterministic-and-continuous-programs-into-pretrained-transformer-weig.json",
+    "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+    "category": "Model Editing",
+    "tags": [
+      "moe",
+      "transformer",
+      "weight-compilation",
+      "model-editing",
+      "zero-gradient"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261205-010",
+    "file": "2026-12-05-rss_arxiv_cs_lg-scaling-fmri-foundation-models-with-native-space-data-from-heterogeneous-public-.json",
+    "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+    "category": "NeuroAI",
+    "tags": [
+      "fmri",
+      "foundation-model",
+      "neuroai",
+      "medical-imaging"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261205-011",
+    "file": "2026-12-05-rss_arxiv_cs_lg-mors-metric-orthogonal-sparse-factorization-for-loss-aware-llm-compression.json",
+    "title": "MORS: Metric-ORthogonal Sparse Factorization for Loss-Aware LLM Compression",
+    "category": "Model Compression",
+    "tags": [
+      "llm",
+      "compression",
+      "sparse-factorization",
+      "loss-aware",
+      "dictionary-learning"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261205-012",
+    "file": "2026-12-05-rss_arxiv_cs_lg-harness-or-fine-tuning-execution-verified-agents-for-qiskit-to-cuda-q-porting.json",
+    "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+    "category": "AI Agent",
+    "tags": [
+      "quantum-computing",
+      "code-translation",
+      "ai-agent",
+      "llm",
+      "qiskit"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261205-013",
+    "file": "2026-12-05-rss_huggingface_blog-ash-a-leading-physical-ai-model-built-for-the-edge.json",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "category": "Embodied AI",
+    "tags": [
+      "physical-ai",
+      "edge-computing",
+      "robotics",
+      "embodied-ai",
+      "real-time-inference"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261205-014",
+    "file": "2026-12-05-rss_huggingface_blog-welcome-qwen-4-cutting-edge-intelligence-on-device.json",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "category": "LLM",
+    "tags": [
+      "qwen",
+      "llm",
+      "on-device",
+      "edge-ai",
+      "open-source"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261205-015",
+    "file": "2026-12-05-rss_google_ai_blog-the-latest-ai-news-we-announced-in-november-2026.json",
+    "title": "The latest AI news we announced in November 2026",
+    "category": "AI News",
+    "tags": [
+      "google",
+      "ai",
+      "llm",
+      "multimodal",
+      "agent"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441328+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "github-20261205-004",
+    "file": "2026-12-05-github-forcecarpenterhearthfreellmapi-hub.json",
+    "title": "ForceCarpenterHearth/freellmapi-hub",
+    "category": "AI API Gateway",
+    "tags": [
+      "ai",
+      "llm",
+      "api",
+      "openai-compatible",
+      "free"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441303+00:00",
+    "innovation_score": 4,
+    "stars": 213
+  },
+  {
+    "id": "github-20261205-003",
+    "file": "2026-12-05-github-rinbayconra1977mit-institute-free-ai-api.json",
+    "title": "rinbayconra1977/mit-institute-free-ai-api",
+    "category": "AI API",
+    "tags": [
+      "ai",
+      "llm",
+      "api",
+      "openai-compatible",
+      "gateway"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441298+00:00",
+    "innovation_score": 2,
+    "stars": 257
+  },
+  {
+    "id": "github-20261205-002",
+    "file": "2026-12-05-github-okimesem1983blender-ai-mcp-addon.json",
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "category": "AI Agent",
+    "tags": [
+      "blender",
+      "mcp",
+      "ai-assistant",
+      "llm",
+      "3d-automation"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441296+00:00",
+    "innovation_score": 4,
+    "stars": 260
+  },
+  {
+    "id": "github-20261205-001",
+    "file": "2026-12-05-github-l0k1ngghow-to-train-your-gpt-zh.json",
+    "title": "l0K1ngg/how-to-train-your-gpt-zh",
+    "category": "LLM Training",
+    "tags": [
+      "llm",
+      "gpt",
+      "transformer",
+      "lora",
+      "pytorch"
+    ],
+    "collected_at": "2026-12-05T00:21:01.441289+00:00",
+    "innovation_score": 3,
+    "stars": 374
+  },
+  {
     "id": "hn_ai-20261203-008",
     "file": "2026-12-03-rss_hn_ai-anatomy-of-an-ai-kill-chain.json",
     "title": "Anatomy of an AI Kill Chain",

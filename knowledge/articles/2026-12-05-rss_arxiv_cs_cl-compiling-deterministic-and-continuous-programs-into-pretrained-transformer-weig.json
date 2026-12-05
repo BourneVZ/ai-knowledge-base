@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261205-009",
+  "title": "Compiling Deterministic and Continuous Programs into Pretrained Transformer Weights",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.04520",
+  "description": "arXiv:2612.04520v1 Announce Type: new \nAbstract: Sparse Mixture-of-Experts (MoE) language models leave hundreds of routed experts inactive on calibration prose, creating dormant parameter banks inside pretrained weights. Here we introduce Dominant-Beacon Orthogonal Preemption, a closed-form, zero-gr",
+  "summary": "该工作聚焦稀疏混合专家（MoE）语言模型中路由专家在常规校准文本上大量未激活、形成闲置参数库的现象。作者提出名为 Dominant-Beacon Orthogonal Preemption 的闭式、零梯度方法，尝试将确定性与连续程序直接编译进这些休眠的专家权重中，而无需额外训练或梯度更新。该方法有望复用预训练参数中的冗余容量，在不增加推理开销或模型规模的前提下，为 Transformer 注入可执行程序，拓展模型编辑与权重编译的新路径。摘要因来源截断，更多实现细节与评估结果尚未披露。",
+  "tags": [
+    "moe",
+    "transformer",
+    "weight-compilation",
+    "model-editing",
+    "zero-gradient"
+  ],
+  "category": "Model Editing",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "利用稀疏MoE路由专家闲置参数作为休眠参数库",
+    "提出Dominant-Beacon Orthogonal Preemption闭式零梯度注入方法",
+    "支持将确定性与连续程序直接编译到预训练Transformer权重"
+  ],
+  "risks": [
+    "原摘要截断，完整实验验证与性能表现尚不明确",
+    "闭式注入可能影响被占用专家的原有行为或路由稳定性"
+  ]
+}

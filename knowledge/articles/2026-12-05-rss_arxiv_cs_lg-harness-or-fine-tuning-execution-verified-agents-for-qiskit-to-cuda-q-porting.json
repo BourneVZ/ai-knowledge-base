@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261205-012",
+  "title": "Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.04403",
+  "description": "arXiv:2612.04403v1 Announce Type: new \nAbstract: A previous study found that fine-tuning a small open model for Qiskit-to-CUDA-Q translation ties a 4-shot prompt and that no model translated any of 27 real QED-C kernels. We ask whether an agent harness -- a loop in which the model runs code and chec",
+  "summary": "本文研究Qiskit到CUDA-Q量子程序移植的自动化方法。此前研究发现，对小型开源模型进行微调，其翻译效果仅与4-shot提示相当，并且在27个真实QED-C内核基准上没有任何模型成功完成翻译。为此，本文提出并评估执行验证型智能体框架：该框架让模型在循环中实际运行生成的代码、检查执行结果与错误信息，并据此迭代修正，从而提升翻译正确率。研究系统对比了微调、少样本提示与执行验证智能体等策略，重点考察在真实量子内核上的可用性、可靠性和可扩展性，探索执行反馈能否弥补微调在复杂量子程序移植中的不足。",
+  "tags": [
+    "quantum-computing",
+    "code-translation",
+    "ai-agent",
+    "llm",
+    "qiskit"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-05T00:21:01.441328+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-05-002125.json",
+  "analyzed_at": "2026-12-05T00:39:56.051435+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "执行验证智能体通过运行代码、检查错误并迭代修正翻译结果",
+    "对比微调、少样本提示与智能体框架在Qiskit到CUDA-Q移植中的表现",
+    "基于QED-C真实量子内核基准进行评估"
+  ],
+  "risks": [
+    "执行验证依赖可运行测试环境，量子模拟器或硬件错误可能干扰迭代修正",
+    "结论可能主要适用于Qiskit到CUDA-Q这一特定移植场景"
+  ]
+}
