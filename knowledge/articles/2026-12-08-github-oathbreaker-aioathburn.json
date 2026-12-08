@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-006",
+  "title": "Oathbreaker-AI/oathburn",
+  "source": "github",
+  "source_url": "https://github.com/Oathbreaker-AI/oathburn",
+  "description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+  "summary": "Oathburn 是 Oathbreaker 团队维护的 Heretic 分支，用于对大型语言模型自动执行 abliteration 操作，即定位并移除模型内部的拒绝响应方向，从而消除安全拒答行为。该项目将权重层级的拒绝方向检测、正交化修改和验证流程自动化，用户可批量生成无条件遵从指令的模型。其核心价值在于把原本需要手动干预的模型修改过程工程化，适合研究模型对齐机制和安全审计。但此类工具存在明显伦理与合规风险，可能被用于生成违法或有害内容，并导致模型通用能力退化。",
+  "tags": [
+    "ai",
+    "llm",
+    "abliteration",
+    "alignment",
+    "model-editing"
+  ],
+  "category": "AI Model Editing",
+  "status": "draft",
+  "stars": 359,
+  "collected_at": "2026-12-08T05:52:30.807554+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "自动化定位并移除模型拒绝方向",
+    "维护 Heretic 的工程化分支",
+    "批量生成无拒答模型"
+  ],
+  "risks": [
+    "易被滥用生成有害内容",
+    "模型安全对齐与通用能力受损"
+  ]
+}

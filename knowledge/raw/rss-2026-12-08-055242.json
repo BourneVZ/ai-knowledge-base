@@ -1,0 +1,74 @@
+[
+  {
+    "source": "rss/lobsters_ai",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+    "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+    "description": "Abstract:\n\nTo discover what deep learning is missing, let’s see how far we can go with deep learning missing.\n\n\nWe present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI,\na test of fluid reasoning. AlexNot is a discrete program inductor, inspired by Global ",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+    "url": "https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "description": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "description": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "description": "Here are Google’s latest AI updates from November 2026",
+    "stars": null,
+    "collected_at": "2026-12-08T05:52:30.807576+00:00"
+  }
+]

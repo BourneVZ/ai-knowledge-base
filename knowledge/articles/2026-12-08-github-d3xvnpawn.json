@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-008",
+  "title": "d3xvn/pawn",
+  "source": "github",
+  "source_url": "https://github.com/d3xvn/pawn",
+  "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+  "summary": "d3xvn/pawn 是一个仅 0.94M 参数的国际象棋 transformer 模型，完全不依赖搜索算法，通过直接分析棋盘状态预测最佳着法。它在 DeepMind 的国际象棋谜题基准上取得 74.6% 的准确率，展示了极小参数模型在战术推理上的潜力。项目以轻量高效为核心，适合端侧部署和快速推理。其创新在于将 transformer 直接用于棋类着法决策，避免昂贵的蒙特卡洛树搜索。该成果为低资源棋类 AI 提供了参考，但整体对局能力仍需进一步验证。",
+  "tags": [
+    "chess",
+    "transformer",
+    "small-model",
+    "game-ai",
+    "no-search"
+  ],
+  "category": "Game AI",
+  "status": "draft",
+  "stars": 304,
+  "collected_at": "2026-12-08T05:52:30.807558+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "0.94M参数轻量级棋类transformer",
+    "无搜索直接预测最佳着法",
+    "DeepMind谜题基准74.6%准确率"
+  ],
+  "risks": [
+    "模型仅面向谜题任务，完整对局棋力未验证",
+    "无搜索机制可能难以应对复杂长线战术"
+  ]
+}

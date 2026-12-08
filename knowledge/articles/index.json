@@ -1,5 +1,213 @@
 [
   {
+    "id": "lobsters_ai-20261208-009",
+    "file": "2026-12-08-rss_lobsters_ai-what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm.json",
+    "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+    "category": "AI Math Reasoning",
+    "tags": [
+      "ai",
+      "math",
+      "algorithms",
+      "complexity",
+      "llm"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807576+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261208-010",
+    "file": "2026-12-08-rss_lobsters_ai-understanding-is-compression-problem-solving-is-search-intuition-is-pattern-matc.json",
+    "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+    "category": "Symbolic AI",
+    "tags": [
+      "symbolic-ai",
+      "arc-agi",
+      "program-synthesis",
+      "reasoning",
+      "compression"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807576+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261208-011",
+    "file": "2026-12-08-rss_lobsters_ai-intel-xe3-vs-apple-m2-bfloat16-gap.json",
+    "title": "Intel Xe3 vs Apple M2 bfloat16 gap",
+    "category": "AI Hardware",
+    "tags": [
+      "intel",
+      "apple",
+      "bfloat16",
+      "gpu",
+      "ai-hardware"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807576+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261208-012",
+    "file": "2026-12-08-rss_huggingface_blog-harness-adapters-for-all-now.json",
+    "title": "Harness Adapters for All, Now!",
+    "category": "LLM Evaluation",
+    "tags": [
+      "evaluation",
+      "llm",
+      "adapters",
+      "benchmarking",
+      "inference"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807576+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261208-013",
+    "file": "2026-12-08-rss_google_ai_blog-join-google-and-kaggles-new-ai-evaluation-intensive.json",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "category": "AI Evaluation",
+    "tags": [
+      "ai",
+      "evaluation",
+      "llm",
+      "google",
+      "kaggle"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807576+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "github-20261208-008",
+    "file": "2026-12-08-github-d3xvnpawn.json",
+    "title": "d3xvn/pawn",
+    "category": "Game AI",
+    "tags": [
+      "chess",
+      "transformer",
+      "small-model",
+      "game-ai",
+      "no-search"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807558+00:00",
+    "innovation_score": 4,
+    "stars": 304
+  },
+  {
+    "id": "github-20261208-007",
+    "file": "2026-12-08-github-mrnote-aimrnote.json",
+    "title": "mrnote-ai/MRNote",
+    "category": "AI Workspace",
+    "tags": [
+      "ai",
+      "workspace",
+      "office",
+      "collaboration",
+      "open-source"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807555+00:00",
+    "innovation_score": 4,
+    "stars": 323
+  },
+  {
+    "id": "github-20261208-006",
+    "file": "2026-12-08-github-oathbreaker-aioathburn.json",
+    "title": "Oathbreaker-AI/oathburn",
+    "category": "AI Model Editing",
+    "tags": [
+      "ai",
+      "llm",
+      "abliteration",
+      "alignment",
+      "model-editing"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807554+00:00",
+    "innovation_score": 3,
+    "stars": 359
+  },
+  {
+    "id": "github-20261208-005",
+    "file": "2026-12-08-github-onuncapca1973patchmind-free-api-for-blender.json",
+    "title": "onuncapca1973/patchmind-free-api-for-blender",
+    "category": "AI 3D Tool",
+    "tags": [
+      "blender",
+      "ai",
+      "3d-editing",
+      "texture-generation",
+      "free-api"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807552+00:00",
+    "innovation_score": 4,
+    "stars": 391
+  },
+  {
+    "id": "github-20261208-004",
+    "file": "2026-12-08-github-aporiafoxai-xue.json",
+    "title": "aporiafox/AI-Xue",
+    "category": "AI Education",
+    "tags": [
+      "ai-education",
+      "open-source-textbook",
+      "typst",
+      "high-school-ai",
+      "cc-by-nc-sa"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807550+00:00",
+    "innovation_score": 4,
+    "stars": 519
+  },
+  {
+    "id": "github-20261208-003",
+    "file": "2026-12-08-github-liebridunin1973meshmuse.json",
+    "title": "liebridunin1973/meshmuse",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "blender",
+      "mcp",
+      "3d"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807547+00:00",
+    "innovation_score": 4,
+    "stars": 540
+  },
+  {
+    "id": "github-20261208-002",
+    "file": "2026-12-08-github-el4cteorust-blender-mcp.json",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "category": "AI Agent",
+    "tags": [
+      "mcp",
+      "blender",
+      "rust",
+      "ai",
+      "llm"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807543+00:00",
+    "innovation_score": 4,
+    "stars": 815
+  },
+  {
+    "id": "github-20261208-001",
+    "file": "2026-12-08-github-hkudsgame-anything.json",
+    "title": "HKUDS/Game-Anything",
+    "category": "AI Agent",
+    "tags": [
+      "llm",
+      "vlm",
+      "game-agent",
+      "multimodal",
+      "ai"
+    ],
+    "collected_at": "2026-12-08T05:52:30.807540+00:00",
+    "innovation_score": 4,
+    "stars": 2777
+  },
+  {
     "id": "lobsters_ai-20261205-005",
     "file": "2026-12-05-rss_lobsters_ai-the-riemann-hypothesis-for-humans.json",
     "title": "The Riemann Hypothesis for humans",

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-007",
+  "title": "mrnote-ai/MRNote",
+  "source": "github",
+  "source_url": "https://github.com/mrnote-ai/MRNote",
+  "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+  "summary": "MRNote 是一个下一代 AI 工作空间，将写作、绘图、规划与真实的 Word、Excel、PPT 和 PDF 编辑整合于一体，功能覆盖 Notion、Miro 与 Microsoft Office 等场景。项目基于开源编辑器构建，支持协作且开箱即用，由曾获 5k+ stars 的 MR Office 演进而来。其核心价值在于减少多工具切换，提供统一的内容创作与文档处理入口，并引入 AI 能力增强效率。技术上需解决多格式兼容、实时协作与 AI 集成等复杂问题，整体定位为开放、可协作的智能办公平台。",
+  "tags": [
+    "ai",
+    "workspace",
+    "office",
+    "collaboration",
+    "open-source"
+  ],
+  "category": "AI Workspace",
+  "status": "draft",
+  "stars": 323,
+  "collected_at": "2026-12-08T05:52:30.807555+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "统一写作、绘图、规划与真实 Office 文件编辑",
+    "基于开源编辑器并支持实时协作",
+    "由 MR Office（5k+ stars）演进并集成 AI 能力"
+  ],
+  "risks": [
+    "微软 Office 格式兼容性与保真度风险",
+    "多功能集成可能带来性能与复杂度挑战"
+  ]
+}

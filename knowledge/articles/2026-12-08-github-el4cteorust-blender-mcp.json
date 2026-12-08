@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-002",
+  "title": "EL4CTEO/rust-blender-mcp",
+  "source": "github",
+  "source_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "description": "Blender MCP, in Rust. 20x faster tool calls.",
+  "summary": "ELCTEO/rust-blender-mcp 是一个用 Rust 语言实现的 Blender 模型上下文协议（MCP）服务器，旨在让大语言模型或 AI Agent 直接、高效地调用 Blender 工具。项目宣称其工具调用速度比常见 Python 实现快约 20 倍，显著降低交互延迟。Rust 的内存安全、并发性能和无垃圾回收特性使其在高频工具调用与实时 3D 操作场景中具备优势。该项目面向 AI 辅助建模、场景自动化生成、批量资产处理等应用，通过 MCP 标准化接口将 Blender 接入 AI 工作流。需要关注与 Blender 内置 Python 生态的互操作性和功能覆盖程度。",
+  "tags": [
+    "mcp",
+    "blender",
+    "rust",
+    "ai",
+    "llm"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 815,
+  "collected_at": "2026-12-08T05:52:30.807543+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "Rust 实现，工具调用提速约 20 倍",
+    "支持 AI 通过 MCP 直接操控 Blender",
+    "低延迟高并发特性适合实时建模场景"
+  ],
+  "risks": [
+    "与 Blender Python 插件的兼容性可能受限",
+    "功能覆盖程度取决于 MCP 工具实现完整性"
+  ]
+}

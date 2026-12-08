@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261208-009",
+  "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+  "description": "Comments",
+  "summary": "本文通过“亚 n log n 大整数乘法算法”案例，讨论当前 AI 参与数学研究的真实表现。文章指出，相关算法声称低于被广泛视为最优边界的 O(n log n)，但证明可能依赖模糊假设或混淆计算模型，暴露出 AI 生成数学内容表面专业、易藏隐秘错误。作者认为大语言模型能模仿证明结构、堆砌术语，却难以稳定把握形式化定义与深层逻辑；在高度成熟的整数乘法领域，此类未经严格评审的“突破”容易带来误判。整体来看，AI 更适合作为辅助探索工具，真正严谨的数学创新仍需人类专家逐行验证与形式化检查。",
+  "tags": [
+    "ai",
+    "math",
+    "algorithms",
+    "complexity",
+    "llm"
+  ],
+  "category": "AI Math Reasoning",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-08T05:52:30.807576+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 4,
+  "key_points": [
+    "剖析 AI 生成亚 n log n 乘法证明中的漏洞",
+    "揭示整数乘法复杂度最优边界与计算模型限制",
+    "说明 AI 数学结论仍需人类专家验证"
+  ],
+  "risks": [
+    "AI 生成证明易含隐蔽逻辑错误",
+    "未经同行评审的突破宣称可能误导研究方向"
+  ]
+}

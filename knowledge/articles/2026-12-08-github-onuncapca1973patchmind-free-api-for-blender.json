@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-005",
+  "title": "onuncapca1973/patchmind-free-api-for-blender",
+  "source": "github",
+  "source_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+  "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+  "summary": "该项目是面向 Blender 的免费 AI 编辑插件，通过接入 PatchMind 免费接口，无需用户自行申请 API Key。用户可以在视图中框选区域、拾取特定面或点击对象，仅对选中部分进行 AI 重纹理、风格化、雕刻或部件替换，避免整体重新生成。这种局部编辑方式便于快速概念迭代和精细化修改，也降低了普通用户使用 AI 3D 编辑的门槛。项目主要依赖第三方免费服务完成推理，功能范围与生成质量受后端模型和网络状态影响，适合轻量、快速的创意辅助场景。",
+  "tags": [
+    "blender",
+    "ai",
+    "3d-editing",
+    "texture-generation",
+    "free-api"
+  ],
+  "category": "AI 3D Tool",
+  "status": "draft",
+  "stars": 391,
+  "collected_at": "2026-12-08T05:52:30.807552+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "选区级局部 AI 编辑",
+    "无需 API Key 免费接入",
+    "Blender 内集成重纹理、风格化、雕刻与替换"
+  ],
+  "risks": [
+    "依赖第三方免费 API，稳定性与生成质量受限",
+    "复杂几何或大选区处理精度与性能可能不足"
+  ]
+}

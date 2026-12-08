@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-001",
+  "title": "HKUDS/Game-Anything",
+  "source": "github",
+  "source_url": "https://github.com/HKUDS/Game-Anything",
+  "description": "Game-Anything: Play Games. Learn Anything",
+  "summary": "Game-Anything 是香港大学数据科学实验室（HKUDS）推出的通用游戏智能体框架，核心理念是让 AI 通过游玩各类电子游戏来学习通用知识与可迁移技能。该项目以视觉语言模型为基础，结合屏幕理解、任务规划、动作执行、反思记忆与技能库等模块，使智能体无需针对具体游戏重新训练即可适应不同环境。其将游戏视为通用学习环境，在完成闯关、解谜、建造等任务过程中训练规划、推理、因果理解与操作能力。框架支持自然语言指令，强调跨游戏泛化，为探索通用人工智能提供了新的路径。",
+  "tags": [
+    "llm",
+    "vlm",
+    "game-agent",
+    "multimodal",
+    "ai"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 2777,
+  "collected_at": "2026-12-08T05:52:30.807540+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "统一框架适配任意游戏，无需单独训练",
+    "以视觉语言模型驱动屏幕理解与动作规划",
+    "通过游戏互动学习可迁移的通用技能"
+  ],
+  "risks": [
+    "实时性受限于模型推理速度，难以应对高帧率游戏",
+    "跨游戏泛化依赖基座模型，复杂环境表现可能不稳定"
+  ]
+}

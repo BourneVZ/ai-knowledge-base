@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-003",
+  "title": "liebridunin1973/meshmuse",
+  "source": "github",
+  "source_url": "https://github.com/liebridunin1973/meshmuse",
+  "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+  "summary": "meshmuse 是一个面向 Blender 的 AI 助手与 MCP 桥接工具。它允许用户在 Blender 中直接与本地或云端大模型对话，由模型生成或修改场景中的物体、材质和灯光；同时通过 Model Context Protocol 将 Blender 能力开放给外部 AI 客户端，便于 Claude、GPT 等智能体调用建模、渲染相关操作。该项目融合了对话式交互、程序化生成和开放协议，适合作为 AI 辅助 3D 创作的中枢，也可用于构建更复杂的自动化建模流水线。",
+  "tags": [
+    "ai",
+    "llm",
+    "blender",
+    "mcp",
+    "3d"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 540,
+  "collected_at": "2026-12-08T05:52:30.807547+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "Blender 内对话式建模、材质与灯光生成",
+    "通过 MCP 桥接外部 AI 客户端控制场景",
+    "支持本地与云端模型灵活部署"
+  ],
+  "risks": [
+    "依赖 Blender Python API 与 MCP 协议演进",
+    "外部 AI 控制存在提示注入与误操作风险"
+  ]
+}

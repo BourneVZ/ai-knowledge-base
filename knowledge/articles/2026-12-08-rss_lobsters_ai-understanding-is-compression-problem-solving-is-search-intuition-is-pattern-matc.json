@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261208-010",
+  "title": "Understanding is Compression, Problem-Solving is Search, Intuition is Pattern-Matching",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+  "description": "Abstract:\n\nTo discover what deep learning is missing, let’s see how far we can go with deep learning missing.\n\n\nWe present ALEXNOT: a minimalist experiment in pure-symbolic AI — no neural nets — to tackle ARC-AGI,\na test of fluid reasoning. AlexNot is a discrete program inductor, inspired by Global ",
+  "summary": "该项目介绍 ALEXNOT，一个极简纯符号人工智能实验，完全不使用神经网络，瞄准 ARC-AGI 抽象推理基准。AlexNot 是一个离散程序归纳器，从少量示例中搜索可解释的符号程序，而非学习连续表示。其核心哲学是：理解即压缩，问题解决即搜索，直觉即模式匹配，并受全局归纳偏置启发。作者试图探索在完全去掉深度学习后，仅靠符号推理能够走多远，从而反推当前深度学习缺失的能力。该方法强调组合性、可解释性和离散搜索，在流体推理任务上验证纯符号路线。",
+  "tags": [
+    "symbolic-ai",
+    "arc-agi",
+    "program-synthesis",
+    "reasoning",
+    "compression"
+  ],
+  "category": "Symbolic AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-08T05:52:30.807576+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "纯符号离散程序归纳，不使用神经网络",
+    "以压缩、搜索、模式匹配统一理解与推理",
+    "直接挑战ARC-AGI流体推理基准"
+  ],
+  "risks": [
+    "纯符号方法可能难以泛化到复杂高维输入",
+    "对噪声和模糊感知输入的鲁棒性不足"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261208-004",
+  "title": "aporiafox/AI-Xue",
+  "source": "github",
+  "source_url": "https://github.com/aporiafox/AI-Xue",
+  "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+  "summary": "《AI学》是一套面向普通高中的人工智能通识课程实验教科书，分上、下两册，提供 Typst 源码与高清 PDF，采用 CC BY-NC-SA 4.0 许可。内容涵盖人工智能基础、机器学习、深度学习、大语言模型、AI伦理与社会影响等模块，适合高中教学、社团课程或自学入门。项目以开源方式发布，允许教师和学生自由使用、修改和分发，便于二次开发与本地化适配。采用 Typst 排版保证源码可维护、可版本管理，并能生成高质量 PDF。整体定位是降低 AI 教育门槛，推动中小学人工智能素养普及，但内容权威性和教学适配需进一步验证。",
+  "tags": [
+    "ai-education",
+    "open-source-textbook",
+    "typst",
+    "high-school-ai",
+    "cc-by-nc-sa"
+  ],
+  "category": "AI Education",
+  "status": "draft",
+  "stars": 519,
+  "collected_at": "2026-12-08T05:52:30.807550+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-08-055242.json",
+  "analyzed_at": "2026-12-08T06:10:04.719339+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "开源高中AI通识教材",
+    "Typst源码可自由修改与编译",
+    "覆盖AI基础、大模型与伦理等模块"
+  ],
+  "risks": [
+    "非官方审定教材，学校采用需本地化适配",
+    "内容时效性依赖社区持续维护"
+  ]
+}

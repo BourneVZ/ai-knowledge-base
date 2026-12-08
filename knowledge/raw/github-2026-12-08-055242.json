@@ -1,0 +1,82 @@
+[
+  {
+    "source": "github",
+    "title": "alesha-pro/llm.asm",
+    "url": "https://github.com/alesha-pro/llm.asm",
+    "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+    "stars": 6608,
+    "collected_at": "2026-12-08T05:52:30.807517+00:00"
+  },
+  {
+    "source": "github",
+    "title": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 2777,
+    "collected_at": "2026-12-08T05:52:30.807540+00:00"
+  },
+  {
+    "source": "github",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "stars": 815,
+    "collected_at": "2026-12-08T05:52:30.807543+00:00"
+  },
+  {
+    "source": "github",
+    "title": "l0K1ngg/how-to-train-your-gpt-zh",
+    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "stars": 585,
+    "collected_at": "2026-12-08T05:52:30.807545+00:00"
+  },
+  {
+    "source": "github",
+    "title": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "stars": 540,
+    "collected_at": "2026-12-08T05:52:30.807547+00:00"
+  },
+  {
+    "source": "github",
+    "title": "aporiafox/AI-Xue",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
+    "stars": 519,
+    "collected_at": "2026-12-08T05:52:30.807550+00:00"
+  },
+  {
+    "source": "github",
+    "title": "onuncapca1973/patchmind-free-api-for-blender",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "stars": 391,
+    "collected_at": "2026-12-08T05:52:30.807552+00:00"
+  },
+  {
+    "source": "github",
+    "title": "Oathbreaker-AI/oathburn",
+    "url": "https://github.com/Oathbreaker-AI/oathburn",
+    "description": "Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.",
+    "stars": 359,
+    "collected_at": "2026-12-08T05:52:30.807554+00:00"
+  },
+  {
+    "source": "github",
+    "title": "mrnote-ai/MRNote",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "stars": 323,
+    "collected_at": "2026-12-08T05:52:30.807555+00:00"
+  },
+  {
+    "source": "github",
+    "title": "d3xvn/pawn",
+    "url": "https://github.com/d3xvn/pawn",
+    "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
+    "stars": 304,
+    "collected_at": "2026-12-08T05:52:30.807558+00:00"
+  }
+]
