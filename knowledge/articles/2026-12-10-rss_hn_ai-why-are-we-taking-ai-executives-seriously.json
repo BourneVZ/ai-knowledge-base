@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261210-004",
+  "title": "Why are we taking AI executives seriously?",
+  "source": "rss/hn_ai",
+  "source_url": "https://news.ycombinator.com/item?id=50822944",
+  "description": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regar",
+  "summary": "这篇文章来自 Hacker News，标题为“我们为什么要认真对待 AI 高管？”作者以尖锐口吻批评当前 AI 领域的集体非理性氛围。文章指出，许多人不仅轻信大语言模型已经具备意识、能够发现人类永远无法理解的事物，甚至认为它们能突破物理定律，这种“精神病式”的狂热也延伸到对 AI 高管的盲目追捧。作者质疑社会为何将这些 CEO 和高管视为技术预言家，却忽视其商业动机与言论缺乏验证。整体上，该文是对 AI 炒作文化、技术神化与管理层权威的反思，呼吁更冷静、批判性地看待 AI 领导者的主张。",
+  "tags": [
+    "ai",
+    "hype",
+    "criticism",
+    "llm",
+    "tech-culture"
+  ],
+  "category": "AI Critique",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 2,
+  "key_points": [
+    "质疑AI高管权威",
+    "批判AI领域群体性狂热",
+    "提示大模型能力被神化"
+  ],
+  "risks": [
+    "情绪化批评可能以偏概全",
+    "缺乏实证支持"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261210-009",
+  "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.13755",
+  "description": "arXiv:2612.13755v1 Announce Type: new \nAbstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large language models (LLMs). Existing approaches either require predefined symbolic language specifications or ",
+  "summary": "论文提出Dial2Lang框架，旨在让智能体在无预定义符号语言规范的情况下，借助大语言模型蒸馏语言记忆，从而发展并共享涌现语言，并实现零样本迁移。该方法面向可扩展多智能体系统，解决现有方法依赖预定义符号语言或人工设计通信协议的问题。通过从LLM中蒸馏语言记忆，Dial2Lang试图让智能体形成可复用、可迁移的通信表示，提升跨任务和跨智能体的泛化能力。研究聚焦于LLM背景下多智能体通信的自主演化与迁移，具有较强的探索性。由于摘要信息不完整，具体训练机制与实验效果尚未完全披露，但核心思路是利用LLM内部语言知识作为多智能体涌现语言的先验或记忆，以降低通信学习成本并支持零样本协作。",
+  "tags": [
+    "multi-agent",
+    "emergent-language",
+    "llm",
+    "zero-shot-transfer",
+    "language-distillation"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "提出通过LLM蒸馏语言记忆实现涌现语言",
+    "支持零样本迁移与跨智能体通信",
+    "避免预定义符号语言规范，面向可扩展多智能体系统"
+  ],
+  "risks": [
+    "摘要截断，具体实现和实验验证不充分",
+    "涌现语言可能缺乏稳定性和可解释性"
+  ]
+}

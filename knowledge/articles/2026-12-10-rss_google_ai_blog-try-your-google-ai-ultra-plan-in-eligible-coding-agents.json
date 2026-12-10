@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261210-016",
+  "title": "Try your Google AI Ultra plan in eligible coding agents",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+  "description": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+  "summary": "谷歌宣布 Google AI Ultra 订阅用户现可在多个符合条件的编码智能体中直接使用 Gemini 4 模型，包括 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi。该举措将旗舰级多模态与代码能力引入开发者熟悉的编程代理环境，覆盖代码生成、调试、重构和自动化任务等场景。用户无需额外配置或单独付费，即可在第三方工具中调用高端模型，提升开发效率，并通过统一订阅身份降低使用门槛。这是谷歌扩大 Gemini 生态、增强与开发者工具链整合的重要一步，也体现了订阅权益向多代理工作流延伸的趋势，有望推动更开放的 AI 编码生态。",
+  "tags": [
+    "google",
+    "gemini",
+    "coding-agents",
+    "developer-tools",
+    "ai"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "Google AI Ultra 订阅跨多个编码代理使用 Gemini 4",
+    "覆盖 Amp、fx、Hermes Agent、OpenCode 等主流工具",
+    "开发者无需额外配置即可在熟悉环境中调用旗舰模型"
+  ],
+  "risks": [
+    "第三方代理对 Gemini 4 的支持深度不一",
+    "可用性可能受地区或订阅计划限制"
+  ]
+}

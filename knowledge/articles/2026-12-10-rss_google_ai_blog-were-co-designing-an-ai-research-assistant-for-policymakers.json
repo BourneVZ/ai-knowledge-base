@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261210-017",
+  "title": "We’re co-designing an AI research assistant for policymakers.",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "description": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+  "summary": "谷歌正在与南非政策制定者共同设计一款名为Policy Compass的人工智能研究助手，旨在帮助政策制定者测试和评估政策草案。该项目强调共同设计，让政策制定者参与工具开发，使AI更贴合实际决策需求。Policy Compass有望利用大语言模型和数据分析能力，在政策草案正式发布前模拟潜在影响、查找相关证据、识别风险并提供修订建议，从而提升政策制定的科学性和效率。这也是谷歌在公共部门AI应用方面的一次探索，重点关注技术与本地政策环境的结合，以及用户协作在AI工具开发中的价值。",
+  "tags": [
+    "ai",
+    "policy",
+    "assistant",
+    "co-design",
+    "south-africa"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "与政策制定者共同设计",
+    "支持南非政策草案测试",
+    "AI辅助政策研究与评估"
+  ],
+  "risks": [
+    "政策场景复杂，模型建议可能存在偏差",
+    "本地化数据和政策背景适配难度高"
+  ]
+}

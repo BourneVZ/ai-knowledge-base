@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261210-006",
+  "title": "I am curious about the anti-AI motivations",
+  "source": "rss/hn_ai",
+  "source_url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+  "description": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907\nComments URL: https://news.ycombinator.com/item?id=50812260\nPoints: 498\n# Comments: 1278",
+  "summary": "该条目源自John Carmack在推特上对“反AI动机”表达好奇，随后在Hacker News引发高强度讨论，获得498分和1278条评论。讨论反映出AI社区在技术快速推进背景下，对公众抵触情绪的重视与困惑。参与者从就业替代、安全风险、伦理争议、版权问题、技术权力集中等角度剖析反AI情绪的成因，也涉及技术乐观与公众焦虑之间的沟通鸿沟。该话题并非具体技术项目，而是一次高影响力的舆论互动，其热度本身说明AI发展正面临社会信任和治理挑战。Carmack的发问促使社区反思如何更负责任地推进技术并回应社会关切。",
+  "tags": [
+    "ai",
+    "anti-ai",
+    "sentiment",
+    "discussion",
+    "ethics"
+  ],
+  "category": "AI Ethics",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 2,
+  "difficulty_score": 1,
+  "key_points": [
+    "技术领袖公开探讨反AI情绪",
+    "Hacker News高热讨论反映社区关注",
+    "聚焦AI社会接受度与治理议题"
+  ],
+  "risks": [
+    "缺乏具体可执行结论",
+    "讨论主观且难以量化"
+  ]
+}

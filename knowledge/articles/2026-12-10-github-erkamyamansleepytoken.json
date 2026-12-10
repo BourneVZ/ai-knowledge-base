@@ -1,0 +1,33 @@
+{
+  "id": "github-20261210-003",
+  "title": "erkamyaman/sleepytoken",
+  "source": "github",
+  "source_url": "https://github.com/erkamyaman/sleepytoken",
+  "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+  "summary": "sleepytoken 是一个自动化 AI 代理项目，旨在利用用户闲置的 AI token 额度，在夜间或空闲时段将笔记中的想法自动转化为可执行项目。它通过 LLM 理解笔记内容，进行任务规划、代码生成、文件创建与文档整理，从而将零散灵感落地为原型或完整项目。该项目适合拥有较多 token 配额、希望提升利用率并自动化创意转化的开发者，核心价值在于把被浪费的推理资源转化为生产力。",
+  "tags": [
+    "ai",
+    "llm",
+    "automation",
+    "code-generation",
+    "agent"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 597,
+  "collected_at": "2026-12-10T07:13:46.190475+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "利用闲置 AI token 实现自动化开发",
+    "将笔记想法转化为可执行项目",
+    "夜间无人值守运行提升效率"
+  ],
+  "risks": [
+    "自动生成代码质量与安全隐患",
+    "token 消耗可能失控"
+  ]
+}

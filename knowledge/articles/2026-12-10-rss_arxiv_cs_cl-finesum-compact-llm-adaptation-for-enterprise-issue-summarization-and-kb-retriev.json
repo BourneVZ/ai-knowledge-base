@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261210-007",
+  "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.13750",
+  "description": "arXiv:2612.13750v1 Announce Type: new \nAbstract: Enterprise technical support logs are noisy, multi-authored, and verbose, substantially degrading retrieval and triage systems that depend on clean diagnostic signals. We propose FineSum, a compact 8B-parameter LLM trained via distillation from a LLaM",
+  "summary": "FineSum 是一个面向企业技术支持日志的紧凑型 80 亿参数大语言模型，旨在解决日志噪声大、多作者协作、行文冗长等问题。该方法通过从 LLaMA 系列模型进行蒸馏训练，使小模型具备面向企业场景的日志摘要与知识库检索能力，从而提升检索和工单分诊系统对干净诊断信号的利用效率。相比大模型，FineSum 在保持较低参数规模的同时，聚焦企业领域适配，有望降低推理成本并便于私有化部署。论文提出的蒸馏适配思路为技术支持、运维和客户服务等场景提供了实用方案。",
+  "tags": [
+    "llm",
+    "summarization",
+    "knowledge-retrieval",
+    "distillation",
+    "enterprise-ai"
+  ],
+  "category": "Enterprise AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "8B紧凑模型蒸馏自LLaMA",
+    "面向企业日志摘要与知识库检索",
+    "解决多作者噪声与冗长日志问题"
+  ],
+  "risks": [
+    "教师模型能力可能限制蒸馏效果",
+    "企业领域泛化与隐私合规存在挑战"
+  ]
+}

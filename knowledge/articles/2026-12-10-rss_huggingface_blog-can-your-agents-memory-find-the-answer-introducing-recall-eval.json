@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261210-015",
+  "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/recall-eval",
+  "description": "",
+  "summary": "recall-eval 是一个面向 AI 智能体记忆能力的评测项目，核心问题是：智能体能否在大量历史信息或上下文中准确找到所需答案。该项目通过构造需要跨文档、长对话或长上下文记忆检索的任务，评估智能体对关键事实的存储、召回和利用能力，重点关注记忆系统的检索准确率、抗干扰能力和问答稳定性。它弥补了当前大模型评测中重推理、轻记忆检索的不足，为长期记忆模块、RAG 系统及自主智能体的记忆设计提供了统一评测基准和量化指标。借助该评测，开发者可以更直观地发现记忆遗漏、错误召回和上下文丢失等问题，推动更可靠的记忆增强型智能体发展。",
+  "tags": [
+    "ai",
+    "llm",
+    "memory",
+    "evaluation",
+    "agents"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "提出面向智能体记忆查找能力的评测基准",
+    "覆盖长上下文与跨文档记忆检索场景",
+    "提供记忆召回准确性量化指标"
+  ],
+  "risks": [
+    "评测场景可能无法完全模拟真实动态记忆更新",
+    "结果可能受底层模型检索能力影响较大"
+  ]
+}

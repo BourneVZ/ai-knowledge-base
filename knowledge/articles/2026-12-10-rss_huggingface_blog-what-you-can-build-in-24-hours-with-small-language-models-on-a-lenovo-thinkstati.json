@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261210-013",
+  "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+  "description": "",
+  "summary": "本文介绍一项24小时快速构建挑战，在联想ThinkStation PGX（搭载NVIDIA GB10超级芯片）上利用小型语言模型进行本地开发。该工作站整合Grace CPU与Blackwell GPU，提供统一内存与高能效算力，使开发者无需依赖云端即可运行SLM、完成推理与微调。活动展示可快速搭建检索增强生成、语音助手、代码辅助和领域问答等原型，结合Hugging Face预训练模型与工具链，显著降低模型部署门槛。这一实践验证了边缘AI工作站在快速原型、数据隐私和离线部署方面的可行性，为中小企业与开发者提供了轻量化、低成本的AI解决方案。",
+  "tags": [
+    "small language models",
+    "edge ai",
+    "nvidia gb10",
+    "lenovo thinkstation",
+    "rapid prototyping"
+  ],
+  "category": "Edge AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "24小时本地快速原型开发",
+    "NVIDIA GB10统一内存与高能效算力",
+    "小语言模型降低部署门槛"
+  ],
+  "risks": [
+    "小模型通用能力有限",
+    "依赖特定硬件生态"
+  ]
+}

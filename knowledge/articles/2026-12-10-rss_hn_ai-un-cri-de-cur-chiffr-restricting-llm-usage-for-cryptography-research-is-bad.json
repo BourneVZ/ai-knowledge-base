@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261210-005",
+  "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+  "source": "rss/hn_ai",
+  "source_url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+  "description": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html\nComments URL: https://news.ycombinator.com/item?id=50813672\nPoints: 498\n# Comments: 207",
+  "summary": "本文强烈反对限制大语言模型用于密码学研究，题为“加密的内心呐喊”。作者认为，LLM 能显著提升密码学中的文献综述、代码生成、漏洞分析与教学效率，是当代研究者不应被剥夺的辅助工具。简单禁止或收紧使用，既难以实际执行，也可能延缓关键安全技术的探索与验证，削弱开放科学和学术自由。文章在 Hacker News 上获得 498 分、207 条讨论，反映出社区对该政策议题的高度关注。其核心诉求是在安全合规与科研创新之间取得平衡，让密码学领域能够合理利用 AI 能力。",
+  "tags": [
+    "ai",
+    "llm",
+    "cryptography",
+    "research-policy",
+    "academic-freedom"
+  ],
+  "category": "AI Policy",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "反对限制 LLM 用于密码学研究",
+    "强调 LLM 可加速漏洞分析、代码审计与教学",
+    "呼吁在安全合规前提下保持科研自由"
+  ],
+  "risks": [
+    "可能低估 LLM 在密码学中的滥用与安全风险",
+    "未给出具体可执行的政策替代方案"
+  ]
+}

@@ -1,5 +1,293 @@
 [
   {
+    "id": "hn_ai-20261210-004",
+    "file": "2026-12-10-rss_hn_ai-why-are-we-taking-ai-executives-seriously.json",
+    "title": "Why are we taking AI executives seriously?",
+    "category": "AI Critique",
+    "tags": [
+      "ai",
+      "hype",
+      "criticism",
+      "llm",
+      "tech-culture"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261210-005",
+    "file": "2026-12-10-rss_hn_ai-un-cri-de-cur-chiffr-restricting-llm-usage-for-cryptography-research-is-bad.json",
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "category": "AI Policy",
+    "tags": [
+      "ai",
+      "llm",
+      "cryptography",
+      "research-policy",
+      "academic-freedom"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261210-006",
+    "file": "2026-12-10-rss_hn_ai-i-am-curious-about-the-anti-ai-motivations.json",
+    "title": "I am curious about the anti-AI motivations",
+    "category": "AI Ethics",
+    "tags": [
+      "ai",
+      "anti-ai",
+      "sentiment",
+      "discussion",
+      "ethics"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 2,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261210-007",
+    "file": "2026-12-10-rss_arxiv_cs_cl-finesum-compact-llm-adaptation-for-enterprise-issue-summarization-and-kb-retriev.json",
+    "title": "FineSum: Compact LLM Adaptation for Enterprise Issue Summarization and KB Retrieval",
+    "category": "Enterprise AI",
+    "tags": [
+      "llm",
+      "summarization",
+      "knowledge-retrieval",
+      "distillation",
+      "enterprise-ai"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261210-008",
+    "file": "2026-12-10-rss_arxiv_cs_cl-large-language-models-biased-associations-towards-people-with-hiv.json",
+    "title": "Large language models' biased associations towards people with HIV",
+    "category": "AI Fairness",
+    "tags": [
+      "llm",
+      "bias",
+      "hiv",
+      "health",
+      "fairness"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261210-009",
+    "file": "2026-12-10-rss_arxiv_cs_cl-dial2lang-distilling-linguistic-memory-for-emergent-language-and-zero-shot-trans.json",
+    "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+    "category": "AI Agent",
+    "tags": [
+      "multi-agent",
+      "emergent-language",
+      "llm",
+      "zero-shot-transfer",
+      "language-distillation"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261210-010",
+    "file": "2026-12-10-rss_arxiv_cs_lg-supervised-machine-learning-for-predicting-intimate-partner-violence-from-popula.json",
+    "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+    "category": "AI for Social Good",
+    "tags": [
+      "machine learning",
+      "intimate partner violence",
+      "predictive modeling",
+      "interpretability",
+      "public health"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261210-011",
+    "file": "2026-12-10-rss_arxiv_cs_lg-pika-a-physics-informed-koopman-autoencoder-for-glacier-mass-balance-forecasting.json",
+    "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+    "category": "AI for Science",
+    "tags": [
+      "physics-informed",
+      "koopman-operator",
+      "glacier-modeling",
+      "time-series",
+      "climate-ai"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261210-012",
+    "file": "2026-12-10-rss_arxiv_cs_lg-next-generation-eta-prediction-uncertainty-aware-probabilistic-multi-task-modeli.json",
+    "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+    "category": "Machine Learning",
+    "tags": [
+      "eta-prediction",
+      "uncertainty-aware",
+      "probabilistic-modeling",
+      "multi-task-learning",
+      "on-demand-delivery"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261210-013",
+    "file": "2026-12-10-rss_huggingface_blog-what-you-can-build-in-24-hours-with-small-language-models-on-a-lenovo-thinkstati.json",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "category": "Edge AI",
+    "tags": [
+      "small language models",
+      "edge ai",
+      "nvidia gb10",
+      "lenovo thinkstation",
+      "rapid prototyping"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261210-014",
+    "file": "2026-12-10-rss_huggingface_blog-agents-that-wake-up-how-cuga-listens-acts-and-reports-back.json",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "agent",
+      "automation",
+      "event-driven"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261210-015",
+    "file": "2026-12-10-rss_huggingface_blog-can-your-agents-memory-find-the-answer-introducing-recall-eval.json",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "memory",
+      "evaluation",
+      "agents"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261210-016",
+    "file": "2026-12-10-rss_google_ai_blog-try-your-google-ai-ultra-plan-in-eligible-coding-agents.json",
+    "title": "Try your Google AI Ultra plan in eligible coding agents",
+    "category": "AI Agent",
+    "tags": [
+      "google",
+      "gemini",
+      "coding-agents",
+      "developer-tools",
+      "ai"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261210-017",
+    "file": "2026-12-10-rss_google_ai_blog-were-co-designing-an-ai-research-assistant-for-policymakers.json",
+    "title": "We’re co-designing an AI research assistant for policymakers.",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "policy",
+      "assistant",
+      "co-design",
+      "south-africa"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261210-018",
+    "file": "2026-12-10-rss_google_ai_blog-create-and-edit-images-in-search-with-nano-banana-3-our-best-image-model-yet.json",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "category": "AI Image Generation",
+    "tags": [
+      "ai",
+      "image-generation",
+      "image-editing",
+      "google-search",
+      "nano-banana"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190491+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "github-20261210-003",
+    "file": "2026-12-10-github-erkamyamansleepytoken.json",
+    "title": "erkamyaman/sleepytoken",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "automation",
+      "code-generation",
+      "agent"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190475+00:00",
+    "innovation_score": 4,
+    "stars": 597
+  },
+  {
+    "id": "github-20261210-002",
+    "file": "2026-12-10-github-dominikscholzwalzer.json",
+    "title": "DominikScholz/walzer",
+    "category": "Audio Engine",
+    "tags": [
+      "audio",
+      "javascript",
+      "rust",
+      "wasm",
+      "ai"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190473+00:00",
+    "innovation_score": 4,
+    "stars": 660
+  },
+  {
+    "id": "github-20261210-001",
+    "file": "2026-12-10-github-nvlabsnanolize.json",
+    "title": "NVlabs/nanolize",
+    "category": "AI Code Refactoring",
+    "tags": [
+      "llm",
+      "code-refactoring",
+      "repository-minimization",
+      "developer-tools",
+      "automation"
+    ],
+    "collected_at": "2026-12-10T07:13:46.190469+00:00",
+    "innovation_score": 4,
+    "stars": 732
+  },
+  {
     "id": "lobsters_ai-20261208-009",
     "file": "2026-12-08-rss_lobsters_ai-what-ai-math-is-like-a-look-into-the-sub-n-log-n-multiplication-algorithm.json",
     "title": "What AI math is like: a look into the sub-n-log-n multiplication algorithm",

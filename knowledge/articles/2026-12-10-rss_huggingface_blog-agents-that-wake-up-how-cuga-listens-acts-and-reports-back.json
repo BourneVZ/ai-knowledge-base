@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261210-014",
+  "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+  "description": "",
+  "summary": "CUGA 项目提出一种可被唤醒的智能体架构，使代理从常驻待机状态按需转为主动执行。它持续监听相关事件或上下文，在识别到触发条件后激活，完成感知、行动与结果回报，形成从输入到反馈的闭环。该设计适合长时间运行但不宜持续全速推理的场景，可降低无效计算，提高响应及时性与资源利用效率。架构上将唤醒、任务执行和报告回传解耦，便于与 LLM、外部工具及数据源集成。整体上，CUGA 强调可观测、事件驱动和自主运行，为构建更可靠的 AI Agent 系统提供了新思路。",
+  "tags": [
+    "ai",
+    "llm",
+    "agent",
+    "automation",
+    "event-driven"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "基于监听与唤醒机制，实现按需激活与资源节省",
+    "覆盖感知-行动-回报完整闭环，提高自主性",
+    "可集成外部工具与数据源，增强复杂环境适应力"
+  ],
+  "risks": [
+    "唤醒条件设计不当可能误触发或漏响应",
+    "长时监听与状态一致性带来额外开销"
+  ]
+}

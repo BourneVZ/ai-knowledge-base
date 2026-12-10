@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261210-011",
+  "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.13758",
+  "description": "arXiv:2612.13758v1 Announce Type: new \nAbstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are spar",
+  "summary": "该项目提出PIKA，一种面向冰川物质平衡预测的物理信息Koopman自编码器。针对人为变暖导致全球冰川持续亏损、现场观测稀疏、多年尺度预测困难等问题，PIKA将物理约束引入自编码器，并利用Koopman算子理论在低维潜在空间中将冰川非线性动力学近似为线性演化，从而实现可解释、物理一致且计算高效的长期预报。模型可融合有限冰川观测与气候强迫数据，预测冰川物质平衡变化，为评估季节性融水供应和全球海平面上升提供依据，对水资源管理和气候变化适应具有重要意义。",
+  "tags": [
+    "physics-informed",
+    "koopman-operator",
+    "glacier-modeling",
+    "time-series",
+    "climate-ai"
+  ],
+  "category": "AI for Science",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "物理约束与Koopman算子融合",
+    "潜在空间线性演化建模",
+    "面向稀疏观测的多年冰川预报"
+  ],
+  "risks": [
+    "数据稀疏和观测噪声可能限制模型外推能力",
+    "线性演化假设可能难以捕捉冰川崩塌等强非线性事件"
+  ]
+}

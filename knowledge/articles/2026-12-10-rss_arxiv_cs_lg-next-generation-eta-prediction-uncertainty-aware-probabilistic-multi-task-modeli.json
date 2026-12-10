@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261210-012",
+  "title": "Next-Generation ETA Prediction: Uncertainty-Aware Probabilistic Multi-Task Modeling for On-Demand Delivery",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.13759",
+  "description": "arXiv:2612.13759v1 Announce Type: new \nAbstract: Accurate estimated time of arrival (ETA) prediction is central to on-demand delivery platforms, yet it must operate under rapid distribution shifts, heterogeneous geographies, merchant partners, and consumers, as well as long-tailed operational edge c",
+  "summary": "该项目提出面向按需配送的下一代ETA预测模型，核心是不确定性感知的概率多任务建模。针对即时配送中快速分布漂移、地理与商户/消费者高度异质、以及长尾运营极端场景等挑战，模型不再仅输出单一到达时间点，而是估计到达时间分布并量化预测不确定性，为调度、派单和用户沟通提供更可靠的决策依据。多任务学习结构可共享跨区域、跨商户和跨场景的表征，提升模型在复杂运营环境下的泛化与鲁棒性。整体上，该方法有望改善配送平台在动态和长尾条件下的预测质量与运营效率。",
+  "tags": [
+    "eta-prediction",
+    "uncertainty-aware",
+    "probabilistic-modeling",
+    "multi-task-learning",
+    "on-demand-delivery"
+  ],
+  "category": "Machine Learning",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "不确定性感知的概率ETA预测",
+    "多任务建模适应异构地理与商户",
+    "面向长尾运营与分布漂移的鲁棒设计"
+  ],
+  "risks": [
+    "长尾场景数据稀疏可能导致概率校准困难",
+    "多任务联合训练增加线上推理与运维复杂度"
+  ]
+}

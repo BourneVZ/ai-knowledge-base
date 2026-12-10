@@ -1,0 +1,82 @@
+[
+  {
+    "source": "github",
+    "title": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 5228,
+    "collected_at": "2026-12-10T07:13:46.190440+00:00"
+  },
+  {
+    "source": "github",
+    "title": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "stars": 1419,
+    "collected_at": "2026-12-10T07:13:46.190458+00:00"
+  },
+  {
+    "source": "github",
+    "title": "mrnote-ai/MRNote",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "stars": 1201,
+    "collected_at": "2026-12-10T07:13:46.190460+00:00"
+  },
+  {
+    "source": "github",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "stars": 1167,
+    "collected_at": "2026-12-10T07:13:46.190463+00:00"
+  },
+  {
+    "source": "github",
+    "title": "aporiafox/AI-Xue",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+    "stars": 786,
+    "collected_at": "2026-12-10T07:13:46.190467+00:00"
+  },
+  {
+    "source": "github",
+    "title": "NVlabs/nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+    "stars": 732,
+    "collected_at": "2026-12-10T07:13:46.190469+00:00"
+  },
+  {
+    "source": "github",
+    "title": "onuncapca1973/patchmind-free-api-for-blender",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "stars": 714,
+    "collected_at": "2026-12-10T07:13:46.190470+00:00"
+  },
+  {
+    "source": "github",
+    "title": "l0K1ngg/how-to-train-your-gpt-zh",
+    "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+    "description": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
+    "stars": 672,
+    "collected_at": "2026-12-10T07:13:46.190472+00:00"
+  },
+  {
+    "source": "github",
+    "title": "DominikScholz/walzer",
+    "url": "https://github.com/DominikScholz/walzer",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "stars": 660,
+    "collected_at": "2026-12-10T07:13:46.190473+00:00"
+  },
+  {
+    "source": "github",
+    "title": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "stars": 597,
+    "collected_at": "2026-12-10T07:13:46.190475+00:00"
+  }
+]

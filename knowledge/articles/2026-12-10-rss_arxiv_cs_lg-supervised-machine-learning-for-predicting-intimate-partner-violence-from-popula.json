@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261210-010",
+  "title": "Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.13757",
+  "description": "arXiv:2612.13757v1 Announce Type: new \nAbstract: Intimate partner violence (IPV) is one of the most pervasive forms of gender-based violence, posing significant threats to women's health, safety, and well-being across societies, including Ghana. This study develops a robust and interpretable machine",
+  "summary": "该研究提出基于监督机器学习的预测模型，利用加纳等地区的人口调查数据评估亲密伴侣暴力风险。IPV是性别暴力中最普遍的形式之一，严重威胁女性健康、安全与福祉。研究重点在于构建稳健且可解释的模型，识别高风险人群及关键影响因素，为公共卫生和性别暴力干预提供数据驱动依据。方法上结合人口健康调查变量，有望提升风险筛查效率并辅助政策制定。",
+  "tags": [
+    "machine learning",
+    "intimate partner violence",
+    "predictive modeling",
+    "interpretability",
+    "public health"
+  ],
+  "category": "AI for Social Good",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "利用人口调查数据预测亲密伴侣暴力风险",
+    "强调模型可解释性与稳健性",
+    "面向加纳等地区支持公共卫生干预"
+  ],
+  "risks": [
+    "敏感数据隐私与污名化风险",
+    "预测结果可能被误用或导致歧视"
+  ]
+}

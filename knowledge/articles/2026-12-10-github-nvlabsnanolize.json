@@ -1,0 +1,33 @@
+{
+  "id": "github-20261210-001",
+  "title": "NVlabs/nanolize",
+  "source": "github",
+  "source_url": "https://github.com/NVlabs/nanolize",
+  "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+  "summary": "Nanolize 是 NVIDIA Labs 开源的一款仓库“纳米化”工具，利用大语言模型对代码仓库进行自动化精简，目标是将代码量减少约一半，同时保留用户选定的行为。它通过解析仓库结构与语义，识别并裁剪无关模块、死代码、多余分支和依赖，生成体量更小、聚焦核心逻辑的代码库。项目强调“保留所选行为”而非完整等价，因此更适用于需要提取关键实现、构建最小复现样例或降低代码阅读负担的场景。该工具面向开发者与研究用途，并提供 Discord 社区交流支持。其核心价值在于把代码库瘦身与 LLM 语义理解结合，显著降低大型项目的维护与审计成本。",
+  "tags": [
+    "llm",
+    "code-refactoring",
+    "repository-minimization",
+    "developer-tools",
+    "automation"
+  ],
+  "category": "AI Code Refactoring",
+  "status": "draft",
+  "stars": 732,
+  "collected_at": "2026-12-10T07:13:46.190469+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "LLM 驱动的仓库级代码精简",
+    "在保留指定行为的前提下削减约一半代码",
+    "自动裁剪无关模块与依赖"
+  ],
+  "risks": [
+    "可能误删隐式依赖或罕见路径",
+    "需人工验证行为一致性"
+  ]
+}

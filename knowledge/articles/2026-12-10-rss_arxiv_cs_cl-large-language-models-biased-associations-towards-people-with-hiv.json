@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261210-008",
+  "title": "Large language models' biased associations towards people with HIV",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.13754",
+  "description": "arXiv:2612.13754v1 Announce Type: new \nAbstract: As large language models (LLMs) are being explored for various health applications, it is important to know whether their responses contain bias toward people with HIV. We examined four LLMs in two evaluations. First, we evaluated their responses to t",
+  "summary": "该研究关注大语言模型在健康应用中的公平性问题，重点考察其对HIV感染者的潜在偏见。研究者选取四个LLM，设计了两项评估：第一项评估模型在HIV相关语境下的回应倾向，以识别是否存在负面联想、刻板印象或歧视性语言。研究旨在通过偏见审计，揭示LLM在处理涉及HIV感染者问题时是否产生系统性偏差，为健康应用中部署LLM提供风险提示。该工作属于AI伦理与公平性研究，对推动大语言模型在敏感健康场景中的负责任应用具有参考价值。",
+  "tags": [
+    "llm",
+    "bias",
+    "hiv",
+    "health",
+    "fairness"
+  ],
+  "category": "AI Fairness",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 2,
+  "key_points": [
+    "系统评估四个LLM对HIV感染者的偏见",
+    "结合健康场景设计双重评估",
+    "为健康应用中的LLM部署提供公平性审计"
+  ],
+  "risks": [
+    "仅评估四个模型且摘要信息截断，普适性有限",
+    "未涉及偏见缓解或干预策略"
+  ]
+}

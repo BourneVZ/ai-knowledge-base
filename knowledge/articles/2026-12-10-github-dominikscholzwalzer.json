@@ -1,0 +1,33 @@
+{
+  "id": "github-20261210-002",
+  "title": "DominikScholz/walzer",
+  "source": "github",
+  "source_url": "https://github.com/DominikScholz/walzer",
+  "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+  "summary": "walzer 是一个开源音频引擎，定位为“音频界的 three.js”。它提供实时编辑器，开发者仅需编写少量 JavaScript 即可创作歌曲，并通过 Rust 编译为 WASM 的小型引擎在任意应用或网页中播放。项目采用 MIT 许可证，将前端易用性与底层高性能结合，大幅降低音频编程与音乐生成门槛。其 API 强调 AI-first，适合大语言模型生成和实时交互，可应用于生成式音乐、游戏音效、交互式音频艺术和创意编程等场景。整体设计兼顾轻量、跨平台与可嵌入性，有望成为音频创作的基础组件。",
+  "tags": [
+    "audio",
+    "javascript",
+    "rust",
+    "wasm",
+    "ai"
+  ],
+  "category": "Audio Engine",
+  "status": "draft",
+  "stars": 660,
+  "collected_at": "2026-12-10T07:13:46.190473+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "几行 JavaScript 即可作曲，类比 three.js 降低音频创作门槛",
+    "Rust/WASM 轻量引擎，支持任意应用或网页播放",
+    "AI-first API 设计，便于 LLM 生成音频内容"
+  ],
+  "risks": [
+    "较新项目生态与社区尚未成熟，API 可能变动",
+    "实时音频性能与多浏览器兼容性仍需验证"
+  ]
+}

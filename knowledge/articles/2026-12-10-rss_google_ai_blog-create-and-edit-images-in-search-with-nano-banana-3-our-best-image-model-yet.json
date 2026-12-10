@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261210-018",
+  "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+  "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+  "summary": "谷歌推出新一代图像生成与编辑模型 Nano Banana 3，并集成进 Google Search，用户可直接在搜索界面创建与编辑图片。该模型强调精确的逐步编辑能力，支持生成透明背景，适合海报、产品图、贴纸等创意场景。官方称其为目前最好的图像模型，旨在降低专业图像编辑门槛，让普通用户通过自然语言即可迭代修改图像。相比传统图像生成工具，Nano Banana 3 更注重与搜索场景的结合，用户在查找信息时即可快速生成视觉内容。不过，自动化图像生成在版权归属、内容真实性及安全过滤方面仍需持续应对挑战。",
+  "tags": [
+    "ai",
+    "image-generation",
+    "image-editing",
+    "google-search",
+    "nano-banana"
+  ],
+  "category": "AI Image Generation",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-10T07:13:46.190491+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-10-071402.json",
+  "analyzed_at": "2026-12-10T07:34:09.237128+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "集成Google Search，支持搜索内直接生成与编辑图像",
+    "精确逐步编辑与透明背景生成",
+    "官方称为目前最佳图像模型 Nano Banana 3"
+  ],
+  "risks": [
+    "生成图像可能引发版权与真实性争议",
+    "搜索结果中的AI生成内容可能误导用户"
+  ]
+}
