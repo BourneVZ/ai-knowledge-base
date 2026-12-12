@@ -1,0 +1,74 @@
+[
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+    "url": "https://research.google/pubs/why-agentic-coding-feels-more-draining-than-manual-coding/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "The Open Data Behind Nemotron Models",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "stars": null,
+    "collected_at": "2026-12-12T08:59:16.126673+00:00"
+  }
+]

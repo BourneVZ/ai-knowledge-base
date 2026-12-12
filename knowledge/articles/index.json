@@ -1,5 +1,165 @@
 [
   {
+    "id": "lobsters_ai-20261212-002",
+    "file": "2026-12-12-rss_lobsters_ai-why-agentic-coding-feels-more-draining-than-manual-coding.json",
+    "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
+    "category": "AI Agent",
+    "tags": [
+      "agentic coding",
+      "ai coding",
+      "developer experience",
+      "cognitive load",
+      "llm"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261212-003",
+    "file": "2026-12-12-rss_lobsters_ai-evolution-strategies-at-scale-llm-fine-tuning-beyond-reinforcement-learning.json",
+    "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+    "category": "AI Model Training",
+    "tags": [
+      "evolution-strategies",
+      "llm",
+      "fine-tuning",
+      "reinforcement-learning",
+      "scalability"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261212-004",
+    "file": "2026-12-12-rss_lobsters_ai-a-statement-from-cryptography-researchers.json",
+    "title": "A Statement from Cryptography Researchers",
+    "category": "AI Safety",
+    "tags": [
+      "cryptography",
+      "ai-safety",
+      "privacy",
+      "encryption",
+      "research-ethics"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261212-005",
+    "file": "2026-12-12-rss_huggingface_blog-swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk.json",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "category": "AI Agent",
+    "tags": [
+      "multi-agent",
+      "swarm",
+      "llm",
+      "collaboration",
+      "messageboard"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261212-006",
+    "file": "2026-12-12-rss_huggingface_blog-petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face-buckets.json",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "category": "AI Infrastructure",
+    "tags": [
+      "ai-infrastructure",
+      "amazon-s3",
+      "huggingface",
+      "streaming",
+      "dataset-migration"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261212-007",
+    "file": "2026-12-12-rss_huggingface_blog-the-open-data-behind-nemotron-models.json",
+    "title": "The Open Data Behind Nemotron Models",
+    "category": "AI Dataset",
+    "tags": [
+      "nemotron",
+      "open-data",
+      "llm",
+      "dataset",
+      "data-pipeline"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261212-008",
+    "file": "2026-12-12-rss_google_ai_blog-new-updates-to-synthid-detector.json",
+    "title": "New updates to SynthID Detector",
+    "category": "AI Safety",
+    "tags": [
+      "ai",
+      "synthid",
+      "c2pa",
+      "content-authenticity",
+      "deepmind"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261212-009",
+    "file": "2026-12-12-rss_google_ai_blog-playground-is-expanding-to-more-countries-and-languages-around-the-world.json",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "category": "生成式AI应用",
+    "tags": [
+      "ai",
+      "no-code",
+      "game-development",
+      "multilingual",
+      "generative-ai"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261212-010",
+    "file": "2026-12-12-rss_google_ai_blog-search-live-adds-new-visual-responses-for-your-voice-conversations.json",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "category": "AI Agent",
+    "tags": [
+      "google",
+      "search",
+      "multimodal",
+      "voice",
+      "ai"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126673+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "github-20261212-001",
+    "file": "2026-12-12-github-51bodilaall-uncensored-ai.json",
+    "title": "51bodila/all-uncensored-ai",
+    "category": "AI Tool",
+    "tags": [
+      "uncensored-ai",
+      "ollama",
+      "local-llm",
+      "offline",
+      "privacy"
+    ],
+    "collected_at": "2026-12-12T08:59:16.126648+00:00",
+    "innovation_score": 3,
+    "stars": 5342
+  },
+  {
     "id": "hn_ai-20261210-004",
     "file": "2026-12-10-rss_hn_ai-why-are-we-taking-ai-executives-seriously.json",
     "title": "Why are we taking AI executives seriously?",

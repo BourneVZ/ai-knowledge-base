@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261212-007",
+  "title": "The Open Data Behind Nemotron Models",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+  "description": "",
+  "summary": "该项目介绍了支撑 Nemotron 系列模型训练的开放数据集合及处理管线。NVIDIA 公开了大规模、多语言、多领域的预训练语料，覆盖网页文本、代码、数学推理和指令数据，并采用严格去重、质量过滤、合成数据增强等手段提升数据质量。项目提供数据卡片、样本和下载渠道，使研究者能够了解 Nemotron 模型的数据构成，并部分复现其训练过程。该举措提高了大模型训练数据的透明度，降低高质量语料获取门槛，有助于开源社区进行模型预训练、微调和数据治理研究，也为行业提供了可扩展的数据工程实践参考。",
+  "tags": [
+    "nemotron",
+    "open-data",
+    "llm",
+    "dataset",
+    "data-pipeline"
+  ],
+  "category": "AI Dataset",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-12T08:59:16.126673+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-12-085931.json",
+  "analyzed_at": "2026-12-12T09:15:45.062603+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "开源支撑Nemotron的大规模训练语料",
+    "多语言多领域覆盖与质量过滤",
+    "提供可复现的数据处理流程"
+  ],
+  "risks": [
+    "数据来源版权与合规风险",
+    "数据偏见与低资源语言覆盖不足"
+  ]
+}

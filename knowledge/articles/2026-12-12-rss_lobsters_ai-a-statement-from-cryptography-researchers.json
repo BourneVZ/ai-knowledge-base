@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261212-004",
+  "title": "A Statement from Cryptography Researchers",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://cryptography-letter.ai/",
+  "description": "Comments",
+  "summary": "该声明由密码学研究者联合发布，聚焦人工智能对密码学、隐私与系统安全带来的新挑战。声明指出，AI 在数据训练、推理服务和自动决策中大量依赖敏感数据，若底层加密、密钥管理与访问控制不当，可能扩大安全风险。研究者呼吁将端到端加密、安全多方计算和零知识证明等密码学原语深度融入 AI 生命周期，并反对以安全为由削弱加密或植入后门。声明还建议建立跨学科协作机制，在模型开发早期引入安全审计与密码学评估，从而在不牺牲隐私和完整性的前提下推动 AI 发展。",
+  "tags": [
+    "cryptography",
+    "ai-safety",
+    "privacy",
+    "encryption",
+    "research-ethics"
+  ],
+  "category": "AI Safety",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-12T08:59:16.126673+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-12-085931.json",
+  "analyzed_at": "2026-12-12T09:15:45.062603+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 3,
+  "key_points": [
+    "强调密码学与AI安全协同",
+    "呼吁端到端加密不可削弱",
+    "倡导AI开发早期安全审计"
+  ],
+  "risks": [
+    "声明偏原则性，缺少具体技术实现方案",
+    "影响力依赖社区共识与政策推动"
+  ]
+}

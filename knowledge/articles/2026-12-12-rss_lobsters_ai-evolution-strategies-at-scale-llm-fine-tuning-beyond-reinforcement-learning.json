@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261212-003",
+  "title": "Evolution Strategies at Scale: LLM Fine-Tuning Beyond Reinforcement Learning",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://arxiv.org/abs/2509.24372",
+  "description": "Comments",
+  "summary": "该项目探索将进化策略应用于大规模语言模型微调，以替代或超越传统强化学习范式。进化策略是一种黑盒优化方法，无需计算梯度或维护价值网络，仅通过对模型参数施加随机扰动并评估适应度来估计更新方向。该方法具有天然并行性，可在数千台设备上分布式扩展，降低显存与通信开销。相比强化学习，其超参数更少、训练过程更稳定，可避免策略退化与奖励黑客等问题。该技术有望用于LLM偏好对齐、指令微调和任务适应等场景，为大规模模型训练提供一条更简洁、可扩展的优化路径。",
+  "tags": [
+    "evolution-strategies",
+    "llm",
+    "fine-tuning",
+    "reinforcement-learning",
+    "scalability"
+  ],
+  "category": "AI Model Training",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-12T08:59:16.126673+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-12-085931.json",
+  "analyzed_at": "2026-12-12T09:15:45.062603+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "使用进化策略替代强化学习进行LLM微调",
+    "无梯度黑盒优化，天然支持大规模并行",
+    "降低训练不稳定性和超参数调优复杂度"
+  ],
+  "risks": [
+    "进化策略高维空间样本效率较低",
+    "适应度评估噪声可能影响收敛精度"
+  ]
+}

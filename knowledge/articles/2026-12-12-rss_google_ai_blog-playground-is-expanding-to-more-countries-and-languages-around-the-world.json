@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261212-009",
+  "title": "Playground is expanding to more countries and languages around the world.",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+  "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+  "summary": "Google Playground 宣布扩展至 30 多个新国家和 40 多种语言，使全球更多用户能够无需编写代码即可构建和分享浏览器游戏。该平台利用生成式 AI 降低游戏创作门槛，用户可通过自然语言或可视化方式生成可玩内容并快速分享。本次更新重点提升多语言界面与生成能力，改善非英语用户的可访问性和创作体验，并发布了一些新功能。此举有助于扩大创作者社区、获取多语言反馈，并推动无代码 AI 游戏创作普及。不过，游戏复杂度、生成质量以及本地化一致性仍是后续需要持续优化的方向。",
+  "tags": [
+    "ai",
+    "no-code",
+    "game-development",
+    "multilingual",
+    "generative-ai"
+  ],
+  "category": "生成式AI应用",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-12T08:59:16.126673+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-12-085931.json",
+  "analyzed_at": "2026-12-12T09:15:45.062603+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "覆盖30多个新国家和40多种语言",
+    "无需编程即可构建和分享浏览器游戏",
+    "提升多语言界面与生成体验"
+  ],
+  "risks": [
+    "游戏复杂度和生成质量受限",
+    "多语言本地化一致性与文化适配挑战"
+  ]
+}

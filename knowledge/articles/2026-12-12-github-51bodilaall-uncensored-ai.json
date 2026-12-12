@@ -1,0 +1,33 @@
+{
+  "id": "github-20261212-001",
+  "title": "51bodila/all-uncensored-ai",
+  "source": "github",
+  "source_url": "https://github.com/51bodila/all-uncensored-ai",
+  "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+  "summary": "该项目提供一键式在个人电脑或手机本地部署无审查 AI 的解决方案。用户只需运行一条命令，脚本会自动检测设备的硬件配置，从预设排名列表中挑选综合表现最佳的模型，并通过 Ollama 完成安装、调优和启动。整个过程免费、离线运行，不需要将对话数据上传云端，强调隐私保护。项目将本地大语言模型的部署门槛降到很低，适合希望拥有不受内容过滤限制、可离线使用的 AI 助手用户。其核心价值在于自动匹配硬件与模型、开箱即用。不过，由于模型本身未经过滤，可能产生有害或违规内容；实际效果也受限于设备算力、存储空间以及 Ollama 生态对模型的支持程度。",
+  "tags": [
+    "uncensored-ai",
+    "ollama",
+    "local-llm",
+    "offline",
+    "privacy"
+  ],
+  "category": "AI Tool",
+  "status": "draft",
+  "stars": 5342,
+  "collected_at": "2026-12-12T08:59:16.126648+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-12-085931.json",
+  "analyzed_at": "2026-12-12T09:15:45.062603+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 2,
+  "key_points": [
+    "一键检测硬件并自动匹配最佳排名模型",
+    "基于 Ollama 离线安装与本地推理",
+    "免费免登录，数据不出设备"
+  ],
+  "risks": [
+    "未审查内容可能带来合规与安全风险",
+    "低配设备可能无法流畅运行大模型"
+  ]
+}

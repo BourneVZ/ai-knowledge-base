@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261212-008",
+  "title": "New updates to SynthID Detector",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+  "summary": "谷歌更新SynthID Detector，新增对C2PA内容凭证的检测能力，并正式推出Verify AI API。该工具面向内容平台与开发者，可在图像等媒体中验证AI生成痕迹及来源信息。通过整合C2PA开放标准，SynthID能够读取和校验嵌入在内容中的来源凭证，提升对AI生成或篡改内容的识别透明度。Verify AI API提供可编程接口，便于规模化集成到新闻、社交平台与事实核查流程中。此次更新标志着谷歌在AI内容溯源与可信媒体生态建设上进一步落地，帮助应对深度伪造与虚假信息传播风险。",
+  "tags": [
+    "ai",
+    "synthid",
+    "c2pa",
+    "content-authenticity",
+    "deepmind"
+  ],
+  "category": "AI Safety",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-12T08:59:16.126673+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-12-085931.json",
+  "analyzed_at": "2026-12-12T09:15:45.062603+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "新增C2PA内容凭证检测",
+    "推出Verify AI API",
+    "强化AI生成内容溯源与透明度"
+  ],
+  "risks": [
+    "C2PA凭证可能被剥离或伪造",
+    "API误判与覆盖范围有限"
+  ]
+}

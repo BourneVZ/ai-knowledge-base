@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261212-006",
+  "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/hf-s3ream",
+  "description": "",
+  "summary": "该项目介绍了一种从 Amazon S3 到 Hugging Face Buckets 的 PB 级流式复制方案，用于将大规模 AI 数据集高效迁移至 Hugging Face Hub。其核心思路是采用流式传输，不在本地缓存完整对象，从而显著降低中间存储成本和迁移延迟；同时结合分片上传、并发复制与断点续传机制，能够应对海量对象和超大文件，并通过端到端校验保障数据一致性。该方案面向 AI 社区的数据发布与共享场景，简化跨云迁移流程，提升 Hugging Face 上数据集存储、版本管理和分发效率。",
+  "tags": [
+    "ai-infrastructure",
+    "amazon-s3",
+    "huggingface",
+    "streaming",
+    "dataset-migration"
+  ],
+  "category": "AI Infrastructure",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-12T08:59:16.126673+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-12-085931.json",
+  "analyzed_at": "2026-12-12T09:15:45.062603+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "PB级流式复制，避免本地落盘",
+    "分片上传与断点续传适应大规模迁移",
+    "端到端完整性校验保障数据一致"
+  ],
+  "risks": [
+    "跨云数据出站流量成本较高",
+    "大规模并发下可能遇到速率限制与一致性处理复杂"
+  ]
+}
