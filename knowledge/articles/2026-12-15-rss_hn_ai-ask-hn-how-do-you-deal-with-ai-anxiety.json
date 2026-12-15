@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261215-004",
+  "title": "Ask HN: How do you deal with AI anxiety?",
+  "source": "rss/hn_ai",
+  "source_url": "https://news.ycombinator.com/item?id=50890747",
+  "description": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interaction",
+  "summary": "该帖来自 HN 的 Ask HN 讨论，主题是如何应对 AI 焦虑。发帖者称过去几年因 AI 热潮身心俱疲，一方面试图说服自己大量 AI 炒作是人为制造，包括虚假草根营销、选择性隐瞒事实；另一方面认为相关投资体量过大、难以失败，各方有强烈动机制造互动。帖子核心是对 AI 信息环境、资本驱动及公众情绪的反思，强调正视技术进步与舆论泡沫并存的现实。",
+  "tags": [
+    "ai",
+    "anxiety",
+    "hype",
+    "ethics",
+    "society"
+  ],
+  "category": "AI Ethics & Society",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 2,
+  "difficulty_score": 1,
+  "key_points": [
+    "揭示 AI 热潮中虚假草根营销与选择性隐瞒",
+    "反映 AI 信息环境引发的从业者焦虑",
+    "质疑资本驱动下泡沫难以纠偏"
+  ],
+  "risks": [
+    "多为个人感受，缺少实证数据支撑",
+    "可能忽略 AI 技术的真实进展"
+  ]
+}

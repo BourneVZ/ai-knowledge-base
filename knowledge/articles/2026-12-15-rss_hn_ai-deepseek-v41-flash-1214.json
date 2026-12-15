@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261215-005",
+  "title": "DeepSeek-v4.1-Flash-1214",
+  "source": "rss/hn_ai",
+  "source_url": "https://api-docs.deepseek.com/zh-cn/updates/",
+  "description": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/\nComments URL: https://news.ycombinator.com/item?id=50889013\nPoints: 2241\n# Comments: 943",
+  "summary": "DeepSeek-v4.1-Flash-1214 是 DeepSeek 推出的一款快速推理模型更新，通过官方 API 文档更新页发布。该版本属于 Flash 系列，主要面向低延迟、高吞吐和成本敏感型应用场景，适合实时对话、批量处理及生产环境部署。在 Hacker News 上该发布获得 2241 点、943 条评论，显示出开发者社区对其性能、定价和 API 可用性的高度关注。目前公开信息主要来自官方更新页和社区讨论，具体架构、参数规模及基准测试结果尚未完全披露。整体来看，这是 DeepSeek v4.1 系列的一次迭代，延续了快速响应路线，有望为开发者提供更具性价比的选择，但实际推理质量与复杂任务表现仍需进一步验证。",
+  "tags": [
+    "deepseek",
+    "llm",
+    "flash",
+    "api",
+    "model"
+  ],
+  "category": "LLM",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "发布 DeepSeek-v4.1-Flash 快速推理模型更新",
+    "HN 热度高达 2241 点、943 条评论",
+    "面向低延迟、高吞吐与成本敏感场景"
+  ],
+  "risks": [
+    "公开技术细节较少，实际性能与稳定性待验证",
+    "Flash 版本可能在复杂推理任务上存在能力折衷"
+  ]
+}

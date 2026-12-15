@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261215-013",
+  "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.19091",
+  "description": "arXiv:2612.19091v1 Announce Type: new \nAbstract: Context length remains a fundamental bottleneck for vision foundation models operating on high-resolution imagery. Current architectures rarely exceed 1M tokens, forcing practitioners to downsample inputs at the cost of fine-grained spatial informatio",
+  "summary": "Surya 2.0 是一个面向太阳物理全分辨率影像的多模态基础模型，其核心突破是将上下文长度扩展至超过300万token，远超当前主流视觉架构通常不超过100万token的限制。现有方法常对高分辨率图像降采样以适配模型上下文，导致细粒度空间信息损失。该模型可直接处理全分辨率日球层物理数据，保留精细结构，有望提升空间天气监测、太阳活动分析和遥感科学建模的准确性。研究来自arXiv:2612.19091，属于机器学习与科学计算交叉方向。",
+  "tags": [
+    "multimodal",
+    "long-context",
+    "heliophysics",
+    "foundation-model",
+    "remote-sensing"
+  ],
+  "category": "Multimodal Foundation Model",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "上下文长度突破300万token，缓解高分辨率输入降采样损失",
+    "面向全分辨率太阳物理影像的多模态基础模型",
+    "保留细粒度空间信息，提升空间天气与太阳活动分析精度"
+  ],
+  "risks": [
+    "论文摘要不完整，缺乏具体架构与实验验证细节",
+    "超长上下文可能带来训练与推理资源消耗显著增加"
+  ]
+}

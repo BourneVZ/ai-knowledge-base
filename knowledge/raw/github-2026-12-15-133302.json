@@ -1,0 +1,82 @@
+[
+  {
+    "source": "github",
+    "title": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 7625,
+    "collected_at": "2026-12-15T13:32:51.648701+00:00"
+  },
+  {
+    "source": "github",
+    "title": "51bodila/all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "stars": 6875,
+    "collected_at": "2026-12-15T13:32:51.648720+00:00"
+  },
+  {
+    "source": "github",
+    "title": "mrnote-ai/MRNote",
+    "url": "https://github.com/mrnote-ai/MRNote",
+    "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+    "stars": 3091,
+    "collected_at": "2026-12-15T13:32:51.648723+00:00"
+  },
+  {
+    "source": "github",
+    "title": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 2416,
+    "collected_at": "2026-12-15T13:32:51.648726+00:00"
+  },
+  {
+    "source": "github",
+    "title": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "stars": 1698,
+    "collected_at": "2026-12-15T13:32:51.648728+00:00"
+  },
+  {
+    "source": "github",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "stars": 1503,
+    "collected_at": "2026-12-15T13:32:51.648730+00:00"
+  },
+  {
+    "source": "github",
+    "title": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+    "stars": 1459,
+    "collected_at": "2026-12-15T13:32:51.648732+00:00"
+  },
+  {
+    "source": "github",
+    "title": "NVlabs/nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
+    "stars": 1327,
+    "collected_at": "2026-12-15T13:32:51.648734+00:00"
+  },
+  {
+    "source": "github",
+    "title": "51bodila/awesome-chatgpt-trading",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "stars": 1098,
+    "collected_at": "2026-12-15T13:32:51.648736+00:00"
+  },
+  {
+    "source": "github",
+    "title": "aporiafox/AI-Xue",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+    "stars": 931,
+    "collected_at": "2026-12-15T13:32:51.648738+00:00"
+  }
+]

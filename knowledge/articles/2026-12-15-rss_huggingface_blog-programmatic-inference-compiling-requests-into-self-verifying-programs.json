@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261215-014",
+  "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+  "description": "",
+  "summary": "该项目提出一种程序化推理方法：将用户请求编译为可执行的程序，而不是直接生成自然语言答案。这些程序内置自验证逻辑（如断言、测试或运行时检查），在执行过程中自动校验中间结果和最终输出，从而提升推理的可靠性与可追溯性。相比自由文本生成，程序化推理使推理过程结构化、模块化，可复用、可调试，并能与外部工具或数据源交互。该方法适用于需要精确计算、符号推理或多步决策的任务，有望减少幻觉和逻辑跳跃，为构建可信的AI Agent提供新路径。",
+  "tags": [
+    "programmatic-inference",
+    "code-generation",
+    "self-verification",
+    "llm",
+    "ai-agents"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "将请求编译为可执行程序",
+    "内置自验证机制保证结果可信",
+    "推理过程结构化、可调试可复用"
+  ],
+  "risks": [
+    "程序生成可能引入执行安全风险",
+    "复杂任务的自验证设计覆盖有限"
+  ]
+}

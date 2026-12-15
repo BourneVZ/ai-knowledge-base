@@ -1,0 +1,33 @@
+{
+  "id": "github-20261215-002",
+  "title": "51bodila/awesome-chatgpt-trading",
+  "source": "github",
+  "source_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+  "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+  "summary": "该项目融合量化交易学习与AI代理实盘交易，提供从零基础入门到自动化交易的双路径。核心特色是采用多AI交易代理（Vibe-Trading、TradingAgents、OpenAI Agents SDK）并由GPT-6.3 Astra作为决策大脑，构建牛熊委员会进行多空辩论，辅助交易决策。项目支持历史回测、Alpaca纸面交易与实盘交易，并兼容ChatGPT与Codex，适合学习者和实践者。整体定位为AI驱动量化交易的实验性开源框架，强调低门槛上手与多代理协作，但实盘交易需谨慎评估风险。",
+  "tags": [
+    "ai",
+    "quant-trading",
+    "llm",
+    "ai-agents",
+    "alpaca"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 1098,
+  "collected_at": "2026-12-15T13:32:51.648736+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "从零到一量化交易学习路径",
+    "多AI代理交易团队与牛熊委员会决策",
+    "支持Alpaca回测/纸面/实盘交易"
+  ],
+  "risks": [
+    "实盘交易存在资金损失风险",
+    "依赖GPT-6.3 Astra及第三方API稳定性不确定"
+  ]
+}

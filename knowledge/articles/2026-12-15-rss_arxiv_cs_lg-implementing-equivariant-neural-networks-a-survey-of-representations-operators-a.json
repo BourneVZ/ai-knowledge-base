@@ -1,0 +1,32 @@
+{
+  "id": "arxiv_cs_lg-20261215-011",
+  "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.19084",
+  "description": "arXiv:2612.19084v1 Announce Type: new \nAbstract: Equivariant neural networks encode how predictions must change when an input is transformed. Their implementations nevertheless differ in a more consequential respect: which geometric information they store, which interactions they permit, and which o",
+  "summary": "本文综述等变神经网络的实现方法，系统梳理表示、算子与读出三个关键组件。等变网络通过编码输入变换下预测应如何变化来利用对称性，但不同实现在存储的几何信息、允许的交互类型及读出方式上存在重要差异。该综述比较这些设计选择，帮助研究者理解架构差异并为具体任务选择合适的等变方案。内容涵盖实现对对称性的表达能力、计算效率与泛化影响，面向几何深度学习与科学计算等应用背景。",
+  "tags": [
+    "equivariance",
+    "geometric-deep-learning",
+    "neural-networks",
+    "symmetry",
+    "representation-learning"
+  ],
+  "category": "Geometric Deep Learning",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 4,
+  "key_points": [
+    "系统梳理等变网络中的表示、算子与读出设计",
+    "比较不同实现的几何信息存储与交互差异",
+    "为根据对称性选择架构提供参考指南"
+  ],
+  "risks": [
+    "综述以现有方法归纳为主，缺少新架构或理论突破"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261215-010",
+  "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.19050",
+  "description": "arXiv:2612.19050v1 Announce Type: new \nAbstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separately. Using a causa",
+  "summary": "本研究针对流式外国口音转换中的未来上下文需求展开。现有系统通常预设前瞻预算并仅报告单一端到端延迟，缺乏对该预算的密集扫描，也未区分算法延迟与计算延迟。作者采用因果音素翻译框架进行受控实验，密集扫描不同前瞻预算，分别测量算法延迟和计算延迟，以揭示所需最小未来上下文量与延迟构成。该工作填补了评估空白，有助于理解流式语音转换的延迟瓶颈，为系统设计提供更细粒度依据。",
+  "tags": [
+    "streaming",
+    "accent conversion",
+    "causal phoneme translation",
+    "latency",
+    "speech processing"
+  ],
+  "category": "Speech Processing",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "密集扫描前瞻预算，量化未来上下文需求",
+    "分离算法延迟与计算延迟进行报告",
+    "基于因果音素翻译的受控研究框架"
+  ],
+  "risks": [
+    "研究可能局限于音素级转换，未覆盖端到端模型",
+    "计算延迟测量可能依赖具体实现与硬件"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261215-009",
+  "title": "HOJO-ASR Technical Report",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.19049",
+  "description": "arXiv:2612.19049v1 Announce Type: new \nAbstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recognition models compri",
+  "summary": "Hojo-ASR是一个面向真实场景的语音识别模型家族，旨在解决多语言与多方言识别中的复杂声学条件、频繁语码转换和非标准发音等挑战。该系列模型通过多语言联合建模、鲁棒声学特征与语码转换感知训练，提升跨语言、跨方言场景下的识别准确率。论文介绍了模型架构、训练策略与多基准评测，展示在噪声环境、混合语言及口音场景中相较现有方法的性能优势。",
+  "tags": [
+    "asr",
+    "multilingual",
+    "speech-recognition",
+    "code-switching",
+    "dialect"
+  ],
+  "category": "Speech Recognition",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "多语言多方言联合建模",
+    "语码转换与非标准发音鲁棒识别",
+    "面向真实复杂声学场景的模型家族"
+  ],
+  "risks": [
+    "摘要未提供具体架构与实验细节",
+    "多方言数据覆盖和评估可能存在局限"
+  ]
+}

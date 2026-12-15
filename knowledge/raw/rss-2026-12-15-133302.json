@@ -1,0 +1,146 @@
+[
+  {
+    "source": "rss/hn_ai",
+    "title": "Gemini Agent",
+    "url": "https://gemini.google/overview/agent/",
+    "description": "Article URL: https://gemini.google/overview/agent/\nComments URL: https://news.ycombinator.com/item?id=50893169\nPoints: 575\n# Comments: 274",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/hn_ai",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "description": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interaction",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/hn_ai",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+    "description": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/\nComments URL: https://news.ycombinator.com/item?id=50889013\nPoints: 2241\n# Comments: 943",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "MNT Research: AI Policy",
+    "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "horb of the mivvel",
+    "url": "https://dn42.burble.com/additional/horb/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "A Language For Nobody",
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+    "url": "https://arxiv.org/abs/2612.19047",
+    "description": "arXiv:2612.19047v1 Announce Type: new \nAbstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-m",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "HOJO-ASR Technical Report",
+    "url": "https://arxiv.org/abs/2612.19049",
+    "description": "arXiv:2612.19049v1 Announce Type: new \nAbstract: Multilingual and multi-dialect speech recognition in real-world scenarios remain challenging due to complex acoustic conditions, frequent code-switching, and non-standard pronunciation. We present Hojo-ASR, a family of speech recognition models compri",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+    "url": "https://arxiv.org/abs/2612.19050",
+    "description": "arXiv:2612.19050v1 Announce Type: new \nAbstract: Streaming foreign accent conversion systems choose a lookahead budget and report a single end-to-end latency, but to our knowledge no prior work densely sweeps that budget while reporting algorithmic and computational latency separately. Using a causa",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+    "url": "https://arxiv.org/abs/2612.19084",
+    "description": "arXiv:2612.19084v1 Announce Type: new \nAbstract: Equivariant neural networks encode how predictions must change when an input is transformed. Their implementations nevertheless differ in a more consequential respect: which geometric information they store, which interactions they permit, and which o",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+    "url": "https://arxiv.org/abs/2612.19087",
+    "description": "arXiv:2612.19087v1 Announce Type: new \nAbstract: We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fe",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+    "url": "https://arxiv.org/abs/2612.19091",
+    "description": "arXiv:2612.19091v1 Announce Type: new \nAbstract: Context length remains a fundamental bottleneck for vision foundation models operating on high-resolution imagery. Current architectures rarely exceed 1M tokens, forcing practitioners to downsample inputs at the cost of fine-grained spatial informatio",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "description": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "description": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "description": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+    "stars": null,
+    "collected_at": "2026-12-15T13:32:51.648761+00:00"
+  }
+]

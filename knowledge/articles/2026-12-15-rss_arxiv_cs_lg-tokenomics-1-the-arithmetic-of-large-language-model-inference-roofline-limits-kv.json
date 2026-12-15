@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261215-012",
+  "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.19087",
+  "description": "arXiv:2612.19087v1 Announce Type: new \nAbstract: We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fe",
+  "summary": "该研究从第一性原理出发，建立大语言模型推理服务成本与速度的分析框架，采用roofline模型将解码过程分解为权重读取、KV缓存访问等关键环节，量化硬件带宽与计算瓶颈对token经济学的影响。进一步反向利用公开API定价信息，推断闭源模型的规模与架构特征。工作连接了推理算术、硬件限制与商业定价，为评估模型部署成本和理解闭源模型提供新的分析视角。",
+  "tags": [
+    "llm",
+    "inference",
+    "roofline",
+    "kv-cache",
+    "tokenomics"
+  ],
+  "category": "AI Infrastructure",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "从第一性原理构建LLM推理成本与速度框架",
+    "用roofline模型分解权重读取与KV缓存瓶颈",
+    "通过API价格反向推断闭源模型规模"
+  ],
+  "risks": [
+    "API定价受商业策略干扰，可能影响模型规模推断可靠性",
+    "摘要未展示完整实证验证细节"
+  ]
+}

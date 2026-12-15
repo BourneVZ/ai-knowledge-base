@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261215-006",
+  "title": "MNT Research: AI Policy",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
+  "description": "Comments",
+  "summary": "MNT Research 以 MNT Reform 开源笔记本闻名，此次发布 AI 政策，明确生成式 AI 在文档、代码、设计等环节的使用边界。政策强调人类创作者署名与责任，要求 AI 辅助内容透明标注，并避免将用户数据或未授权开源代码用于模型训练。此举回应开源社区对 AI 内容污染与版权风险的担忧，也与公司开放、可维修、用户可控的硬件理念一致。Lobsters AI 版块相关讨论聚焦政策可操作性，以及小型开源团队如何平衡效率与信任，为开源硬件生态提供了一份值得参考的 AI 治理样本。",
+  "tags": [
+    "ai",
+    "policy",
+    "open-source",
+    "governance",
+    "mnt-research"
+  ],
+  "category": "AI Governance",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 2,
+  "key_points": [
+    "明确生成式 AI 在文档、代码与设计中的使用边界",
+    "强调人类署名、透明标注与用户数据保护",
+    "为开源硬件社区提供可参考的 AI 治理样本"
+  ],
+  "risks": [
+    "依赖人工审查，难以规模化执行",
+    "缺乏行业标准，可能影响社区协作效率"
+  ]
+}

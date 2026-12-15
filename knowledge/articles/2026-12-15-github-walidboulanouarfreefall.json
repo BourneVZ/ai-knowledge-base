@@ -1,0 +1,33 @@
+{
+  "id": "github-20261215-001",
+  "title": "walidboulanouar/freefall",
+  "source": "github",
+  "source_url": "https://github.com/walidboulanouar/freefall",
+  "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+  "summary": "Freefall 是一款面向 macOS 的开源语音与屏幕智能代理，定位为 OpenAI Skydive 的替代方案。用户通过自然语言发出指令，系统即可理解屏幕内容并自动执行点击、输入等操作，实现“说话即点击”。它支持接入任意大模型或视觉语言模型，用户可灵活选择本地或云端服务，降低供应商锁定风险。项目将语音识别、屏幕解析、任务规划与操作执行整合到统一工作流中，适用于桌面自动化、无障碍辅助和重复任务处理。由于完全开源，社区可审计代码、扩展后端并改进交互。技术上依赖 macOS 辅助功能权限、屏幕捕获和输入注入，并受模型视觉理解与推理能力影响。整体上，该项目降低了语音驱动桌面代理的构建和使用门槛，但权限安全和操作稳定性仍需关注。",
+  "tags": [
+    "voice-agent",
+    "screen-agent",
+    "macos",
+    "open-source",
+    "computer-use"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 2416,
+  "collected_at": "2026-12-15T13:32:51.648726+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "语音指令驱动屏幕点击与输入",
+    "兼容任意模型后端，避免供应商锁定",
+    "开源替代 OpenAI Skydive"
+  ],
+  "risks": [
+    "依赖 macOS 辅助功能权限，存在安全与隐私风险",
+    "屏幕理解准确性和操作稳定性受模型能力制约"
+  ]
+}

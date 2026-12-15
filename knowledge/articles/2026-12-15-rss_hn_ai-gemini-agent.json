@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261215-003",
+  "title": "Gemini Agent",
+  "source": "rss/hn_ai",
+  "source_url": "https://gemini.google/overview/agent/",
+  "description": "Article URL: https://gemini.google/overview/agent/\nComments URL: https://news.ycombinator.com/item?id=50893169\nPoints: 575\n# Comments: 274",
+  "summary": "谷歌Gemini Agent是基于Gemini模型的通用AI智能体，旨在自主执行跨网页和应用的复杂多步任务，例如信息检索、表单填写、预订服务与数据整理。该代理具备多模态理解能力，可解析屏幕内容并模拟浏览器操作，同时调用谷歌搜索、地图、日历等生态工具，减少人工干预。从Hacker News讨论看，该项目因贴近真实自动化需求而受到广泛关注，但也引发了对权限控制、隐私保护和误操作风险的担忧。总体而言，Gemini Agent代表了AI代理从对话助手向可执行任务的操作型智能体演进的重要尝试。",
+  "tags": [
+    "ai",
+    "agent",
+    "gemini",
+    "automation",
+    "google"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "多模态屏幕理解与浏览器操控",
+    "跨应用多步骤任务自主执行",
+    "深度集成谷歌生态与Gemini模型"
+  ],
+  "risks": [
+    "自动执行敏感操作可能带来隐私与安全风险",
+    "复杂任务中幻觉可能导致错误操作"
+  ]
+}

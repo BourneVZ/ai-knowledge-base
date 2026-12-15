@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261215-008",
+  "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.19047",
+  "description": "arXiv:2612.19047v1 Announce Type: new \nAbstract: Standard approaches to benchmark redundancy rely on Spearman correlation, which implicitly treats dependence as uniform across the performance spectrum. Using copula-based dependence modeling on 4,497 models (779 deduplicated models; 714 unique base-m",
+  "summary": "该论文研究大模型基准冗余评估中的“相关性幻景”问题。传统方法依赖Spearman相关系数判断基准冗余，隐含假设不同性能区段的依赖强度一致。作者采用copula依赖建模，对4497个模型（去重后779个，唯一基座模型714个）进行大规模实证分析，发现表现最好的LLM群体中，基准之间的依赖关系显著减弱甚至崩溃，全局相关掩盖了高能力区间的尾部差异。这表明常用相关指标可能高估顶级模型的基准冗余，影响模型评估与选择。研究主张评估基准关系时应关注尾部依赖和分层结构，而非仅看全局相关系数，对构建更可靠的LLM评测体系具有启示意义。",
+  "tags": [
+    "llm",
+    "benchmark",
+    "evaluation",
+    "copula",
+    "correlation"
+  ],
+  "category": "LLM Evaluation",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-15T13:32:51.648761+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-15-133302.json",
+  "analyzed_at": "2026-12-15T13:58:37.702061+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "揭示顶级LLM基准间依赖关系弱化或崩溃",
+    "提出用copula建模替代全局Spearman相关",
+    "基于4497个模型的大规模实证分析"
+  ],
+  "risks": [
+    "结论可能受现有基准覆盖范围限制",
+    "copula方法解释门槛较高，推广应用有难度"
+  ]
+}

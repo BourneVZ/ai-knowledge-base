@@ -1,5 +1,229 @@
 [
   {
+    "id": "hn_ai-20261215-003",
+    "file": "2026-12-15-rss_hn_ai-gemini-agent.json",
+    "title": "Gemini Agent",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "agent",
+      "gemini",
+      "automation",
+      "google"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261215-004",
+    "file": "2026-12-15-rss_hn_ai-ask-hn-how-do-you-deal-with-ai-anxiety.json",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "category": "AI Ethics & Society",
+    "tags": [
+      "ai",
+      "anxiety",
+      "hype",
+      "ethics",
+      "society"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 2,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261215-005",
+    "file": "2026-12-15-rss_hn_ai-deepseek-v41-flash-1214.json",
+    "title": "DeepSeek-v4.1-Flash-1214",
+    "category": "LLM",
+    "tags": [
+      "deepseek",
+      "llm",
+      "flash",
+      "api",
+      "model"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261215-006",
+    "file": "2026-12-15-rss_lobsters_ai-mnt-research-ai-policy.json",
+    "title": "MNT Research: AI Policy",
+    "category": "AI Governance",
+    "tags": [
+      "ai",
+      "policy",
+      "open-source",
+      "governance",
+      "mnt-research"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261215-007",
+    "file": "2026-12-15-rss_lobsters_ai-a-language-for-nobody.json",
+    "title": "A Language For Nobody",
+    "category": "AI Programming",
+    "tags": [
+      "programming-language",
+      "language-design",
+      "experimental",
+      "ai",
+      "esolang"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261215-008",
+    "file": "2026-12-15-rss_arxiv_cs_cl-the-correlation-mirage-benchmark-dependence-collapses-for-top-performing-llms.json",
+    "title": "The Correlation Mirage: Benchmark Dependence Collapses for Top-Performing LLMs",
+    "category": "LLM Evaluation",
+    "tags": [
+      "llm",
+      "benchmark",
+      "evaluation",
+      "copula",
+      "correlation"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261215-009",
+    "file": "2026-12-15-rss_arxiv_cs_cl-hojo-asr-technical-report.json",
+    "title": "HOJO-ASR Technical Report",
+    "category": "Speech Recognition",
+    "tags": [
+      "asr",
+      "multilingual",
+      "speech-recognition",
+      "code-switching",
+      "dialect"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261215-010",
+    "file": "2026-12-15-rss_arxiv_cs_cl-future-context-requirements-for-streaming-accent-conversion-a-controlled-study-u.json",
+    "title": "Future-Context Requirements for Streaming Accent Conversion: A Controlled Study Using Causal Phone Translation",
+    "category": "Speech Processing",
+    "tags": [
+      "streaming",
+      "accent conversion",
+      "causal phoneme translation",
+      "latency",
+      "speech processing"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261215-011",
+    "file": "2026-12-15-rss_arxiv_cs_lg-implementing-equivariant-neural-networks-a-survey-of-representations-operators-a.json",
+    "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
+    "category": "Geometric Deep Learning",
+    "tags": [
+      "equivariance",
+      "geometric-deep-learning",
+      "neural-networks",
+      "symmetry",
+      "representation-learning"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261215-012",
+    "file": "2026-12-15-rss_arxiv_cs_lg-tokenomics-1-the-arithmetic-of-large-language-model-inference-roofline-limits-kv.json",
+    "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
+    "category": "AI Infrastructure",
+    "tags": [
+      "llm",
+      "inference",
+      "roofline",
+      "kv-cache",
+      "tokenomics"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261215-013",
+    "file": "2026-12-15-rss_arxiv_cs_lg-surya-20-beyond-3-million-tokens-a-multimodal-foundation-model-for-full-resoluti.json",
+    "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+    "category": "Multimodal Foundation Model",
+    "tags": [
+      "multimodal",
+      "long-context",
+      "heliophysics",
+      "foundation-model",
+      "remote-sensing"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261215-014",
+    "file": "2026-12-15-rss_huggingface_blog-programmatic-inference-compiling-requests-into-self-verifying-programs.json",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "category": "AI Agent",
+    "tags": [
+      "programmatic-inference",
+      "code-generation",
+      "self-verification",
+      "llm",
+      "ai-agents"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648761+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "github-20261215-002",
+    "file": "2026-12-15-github-51bodilaawesome-chatgpt-trading.json",
+    "title": "51bodila/awesome-chatgpt-trading",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "quant-trading",
+      "llm",
+      "ai-agents",
+      "alpaca"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648736+00:00",
+    "innovation_score": 4,
+    "stars": 1098
+  },
+  {
+    "id": "github-20261215-001",
+    "file": "2026-12-15-github-walidboulanouarfreefall.json",
+    "title": "walidboulanouar/freefall",
+    "category": "AI Agent",
+    "tags": [
+      "voice-agent",
+      "screen-agent",
+      "macos",
+      "open-source",
+      "computer-use"
+    ],
+    "collected_at": "2026-12-15T13:32:51.648726+00:00",
+    "innovation_score": 4,
+    "stars": 2416
+  },
+  {
     "id": "lobsters_ai-20261212-002",
     "file": "2026-12-12-rss_lobsters_ai-why-agentic-coding-feels-more-draining-than-manual-coding.json",
     "title": "Why Agentic Coding Feels More Draining Than Manual Coding",
