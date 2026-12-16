@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261216-014",
+  "title": "A more helpful creative agent in Google Flow",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+  "description": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+  "summary": "谷歌 Flow 智能体进入 AI Ultra 实验预览阶段，可在单一工作空间内将简短创意简报转化为完整的多镜头视频。该代理自动处理脚本理解、镜头规划、视频生成与拼接等环节，减少多工具切换和手动编辑成本，让创作者更专注于叙事与创意方向。它展示了生成式视频能力与代理式任务编排的结合，降低高质量多镜头视频制作门槛，适用于广告、社媒和概念验证等场景。目前功能仍处于实验预览，多镜头一致性、生成质量与内容可控性有待进一步验证，但已初步展现创意工作流整合的潜力。",
+  "tags": [
+    "ai",
+    "video-generation",
+    "creative-agent",
+    "multi-shot",
+    "google-flow"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "简报一键转化为多镜头视频",
+    "单一工作空间集成创作流程",
+    "面向 AI Ultra 的实验预览代理"
+  ],
+  "risks": [
+    "多镜头一致性与生成质量不稳定",
+    "创意控制粒度有限与潜在版权风险"
+  ]
+}

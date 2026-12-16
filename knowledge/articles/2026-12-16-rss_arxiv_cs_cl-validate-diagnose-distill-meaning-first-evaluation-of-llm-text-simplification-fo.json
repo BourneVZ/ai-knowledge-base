@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261216-007",
+  "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.23275",
+  "description": "arXiv:2612.23275v1 Announce Type: new \nAbstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenar",
+  "summary": "该项目关注认知或语言障碍读者在文本心理社会咨询中面临的德语复杂性问题。研究团队在移动咨询应用中利用大语言模型将咨询师消息按需转换为简化语言，并提出“验证、诊断、蒸馏”三阶段意义优先评估框架：先验证语义保持，再诊断理解障碍或简化不足，最后蒸馏关键信息。其目标是确保简化文本不仅降低语言难度，还能保留治疗意图和情感支持等核心含义，从而提升心理社会咨询服务的可及性。",
+  "tags": [
+    "text-simplification",
+    "llm",
+    "accessibility",
+    "psychosocial-counselling",
+    "german-nlp"
+  ],
+  "category": "NLP",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "提出验证-诊断-蒸馏的意义优先评估框架",
+    "面向德语心理咨询文本的按需简化",
+    "关注认知/语言障碍用户的可访问性"
+  ],
+  "risks": [
+    "评估依赖LLM意义判断，可能缺少临床人工验证",
+    "德语简化资源有限，跨语言泛化能力待验证"
+  ]
+}

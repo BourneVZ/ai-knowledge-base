@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261216-006",
+  "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.23090",
+  "description": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration n",
+  "summary": "论文提出PACE，一种面向LLM智能体强化学习的进度感知课程方法。针对强化学习训练中轨迹采集需反复模型生成与环境交互、成本高的问题，该方法利用历史执行反馈中出错前的上下文构造部分轨迹，避免重复生成前缀，将探索集中于关键错误区域；同时根据执行进度动态调整课程难度，提升样本效率。该方法有望降低LLM智能体强化学习训练开销。",
+  "tags": [
+    "ai",
+    "llm",
+    "reinforcement-learning",
+    "agent",
+    "curriculum-learning"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "利用历史执行反馈中出错前上下文生成部分轨迹，减少前缀重复生成开销",
+    "提出进度感知课程，按任务执行进度动态组织训练样本",
+    "提升智能体强化学习样本效率与探索集中度"
+  ],
+  "risks": [
+    "依赖有效执行反馈，错误上下文不足时可能影响课程构建",
+    "部分轨迹复用可能降低探索多样性"
+  ]
+}

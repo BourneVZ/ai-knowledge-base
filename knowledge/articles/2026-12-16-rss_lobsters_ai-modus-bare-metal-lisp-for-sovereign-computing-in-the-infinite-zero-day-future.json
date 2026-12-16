@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261216-003",
+  "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://modus-lisp.github.io/",
+  "description": "A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) ",
+  "summary": "modus 是一个自托管的 Common Lisp 环境，可直接在裸机或 QEMU 上启动并进入带网络、SSH 与加密能力的 Lisp REPL，无需底层操作系统；同时也能作为 SBCL 兼容的 modus 命令运行于 Linux、Windows 和 macOS 之上。其编译器面向可移植虚拟机 MVM，试图融合系统级编程与 Lisp 交互式开发。项目定位“无限零日未来中的主权计算”，强调用户对软硬件栈的控制，减少传统 OS 带来的攻击面。该设计兼顾裸机自举与跨平台托管，但生态成熟度和硬件兼容性仍是主要挑战。",
+  "tags": [
+    "common-lisp",
+    "bare-metal",
+    "self-hosting",
+    "operating-system",
+    "security"
+  ],
+  "category": "Systems Programming",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 5,
+  "key_points": [
+    "裸机启动到 Lisp REPL，无 OS 依赖",
+    "内置网络、SSH 与加密，面向主权计算",
+    "跨平台 SBCL 兼容与可移植虚拟机 MVM"
+  ],
+  "risks": [
+    "硬件驱动与生态支持有限",
+    "用户门槛高，生产可用性未经大规模验证"
+  ]
+}

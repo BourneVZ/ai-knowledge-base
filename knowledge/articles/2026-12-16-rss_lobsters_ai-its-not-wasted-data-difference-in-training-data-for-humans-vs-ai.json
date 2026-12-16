@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261216-004",
+  "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://www.namtao.com/it-s-not-wasted-data",
+  "description": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c\nComments",
+  "summary": "本文/视频探讨人类与AI训练数据需求的根本差异。人类学习依赖少量高质量、情境化数据即可泛化，而大模型需要海量文本捕捉统计规律。作者强调，那些看似冗余、无直接用途的人类生成数据并非浪费：它们在预训练中共同塑造模型的世界知识、常识与语言结构，使模型获得广泛泛化能力。文章还讨论了将人类学习模式套用于AI的常见误区，以及对数据多样性、噪声和记忆影响的思考。整体为AI训练数据价值与认知差异的分析，适合关注LLM训练哲学和数据策略的读者。",
+  "tags": [
+    "ai",
+    "training-data",
+    "human-learning",
+    "llm",
+    "data"
+  ],
+  "category": "AI Training",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 2,
+  "key_points": [
+    "人类与AI对训练数据的需求存在本质差异",
+    "冗余人类数据对AI世界知识构建并非浪费",
+    "不应简单套用人类学习模式解释机器学习"
+  ],
+  "risks": [
+    "偏哲学分析，缺少量化实验支撑",
+    "未深入讨论数据版权与隐私风险"
+  ]
+}

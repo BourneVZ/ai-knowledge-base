@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261216-012",
+  "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/tokenizers-v1-release",
+  "description": "",
+  "summary": "Hugging Face 发布 tokenizers v1.0.0，标志着该高性能分词库进入稳定阶段。项目采用 Rust 实现核心逻辑，支持 BPE、WordPiece、SentencePiece 等主流分词算法，并提供 Python、Node.js 等绑定。v1.0.0 以“更快、更正确、无处不在”为目标，优化训练与编码速度，强化边界场景正确性，可运行于服务器、浏览器/WASM 及边缘设备。该版本稳定 API，改善与 Transformers 生态协同，为 LLM 数据处理和推理提供统一可靠的分词基础。",
+  "tags": [
+    "nlp",
+    "tokenization",
+    "huggingface",
+    "rust",
+    "llm"
+  ],
+  "category": "AI Infrastructure",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "Rust 实现高性能分词",
+    "支持 BPE/WordPiece/SentencePiece 等主流算法",
+    "跨服务器、浏览器与边缘环境运行"
+  ],
+  "risks": [
+    "高度定制分词器仍需深入理解底层",
+    "生态与 Hugging Face 绑定较深"
+  ]
+}

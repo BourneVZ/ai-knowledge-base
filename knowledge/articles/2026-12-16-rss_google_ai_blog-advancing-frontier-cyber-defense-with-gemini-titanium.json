@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261216-013",
+  "title": "Advancing frontier cyber defense with Gemini Titanium",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+  "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+  "summary": "谷歌推出 Gemini Titanium，这是其前沿网络安全模型，专门面向网络防御任务，具备当前最先进的性能表现。该模型结合大规模预训练与安全领域微调，可应用于威胁检测、漏洞分析、安全运营自动化、恶意代码研判等场景，帮助安全团队快速识别和响应复杂攻击。Gemini Titanium 有望提升对新型威胁、高级持续性威胁及攻击链的发现能力，缩短防御响应时间，减少人工分析负担。作为谷歌在网络安全领域的旗舰模型，它体现了人工智能与网络防御的深度融合，旨在为企业和机构提供更为智能、高效的安全防护能力。",
+  "tags": [
+    "cybersecurity",
+    "ai",
+    "llm",
+    "threat-detection",
+    "defense"
+  ],
+  "category": "AI Security",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "专用网络安全前沿模型",
+    "顶尖威胁检测与防御性能",
+    "面向自动化安全运营与情报分析"
+  ],
+  "risks": [
+    "对抗性攻击可能导致模型误判",
+    "真实网络环境泛化能力待验证"
+  ]
+}

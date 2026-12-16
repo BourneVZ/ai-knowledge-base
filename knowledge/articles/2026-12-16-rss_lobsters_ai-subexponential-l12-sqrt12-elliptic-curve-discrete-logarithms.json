@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261216-002",
+  "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://hexagonmath.org/pdf/2612.02490v1",
+  "description": "The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation ",
+  "summary": "该研究提出了椭圆曲线离散对数问题（ECDLP）的一种亚指数时间算法，复杂度为 L[1/2, sqrt(12)]。与以往仅勉强算作亚指数、几乎无实际优势的结果不同，该算法首次真正达到 L[1/2] 级别的亚指数复杂度，具有理论突破意义。但算法仍存在星系级常数，导致其实际运行成本极高，短期内难以威胁现有椭圆曲线密码体系。此外，该算法被声称是确定性的，未来或可通过智能随机化策略进一步优化性能。总体而言，这是一项重要的理论进展，但其实际影响受限于巨大的常数因子。",
+  "tags": [
+    "cryptography",
+    "elliptic-curve",
+    "discrete-logarithm",
+    "subexponential",
+    "algorithm"
+  ],
+  "category": "Cryptography",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 5,
+  "key_points": [
+    "首次实现椭圆曲线离散对数问题的 L[1/2] 亚指数算法",
+    "算法为确定性，随机化可能带来进一步加速",
+    "常数巨大，理论突破但实际应用受限"
+  ],
+  "risks": [
+    "星系级常数导致实际不可用",
+    "确定性算法可能限制并行化加速"
+  ]
+}

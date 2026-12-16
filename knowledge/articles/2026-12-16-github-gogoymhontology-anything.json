@@ -1,0 +1,33 @@
+{
+  "id": "github-20261216-001",
+  "title": "gogoymh/ontology-anything",
+  "source": "github",
+  "source_url": "https://github.com/gogoymh/ontology-anything",
+  "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+  "summary": "该项目是一个无状态的 Rust 引擎，提供 CLI、HTTP 与 gRPC 接口，将文本、PDF、Office、HWP、图片、音频和视频等任意数据转换为经过验证、以模式为基础的本体，并保留数据来源。它面向非结构化数据的语义结构化需求，结合多模态解析、本体映射与校验流程，使输出可追溯、可验证且符合既定 schema。整体定位偏底层工具/服务，适合集成到知识图谱、RAG 或企业数据治理流水线。",
+  "tags": [
+    "ontology",
+    "rust",
+    "llm",
+    "knowledge-graph",
+    "data-extraction"
+  ],
+  "category": "Knowledge Graph",
+  "status": "draft",
+  "stars": 1082,
+  "collected_at": "2026-12-16T23:38:03.986784+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "多格式多模态数据统一本体化",
+    "schema-grounded 验证与 provenance 溯源",
+    "无状态 Rust 引擎，支持 CLI/HTTP/gRPC"
+  ],
+  "risks": [
+    "任意数据到本体的语义准确性依赖模型与解析质量",
+    "复杂领域 schema 对齐与跨模态验证成本较高"
+  ]
+}

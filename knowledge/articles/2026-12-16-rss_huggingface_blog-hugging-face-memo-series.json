@@ -1,0 +1,33 @@
+{
+  "id": "huggingface_blog-20261216-011",
+  "title": "Hugging Face Memo Series",
+  "source": "rss/huggingface_blog",
+  "source_url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+  "description": "",
+  "summary": "Hugging Face Memo Series 是 Hugging Face 官方推出的技术备忘系列，以短小精悍的文章形式，系统梳理大语言模型与 AI 智能体的关键进展，重点涵盖记忆机制、上下文工程、检索增强生成、推理优化等方向。该系列注重与 Hugging Face 开源生态结合，提供可复现示例、工程建议和实验结果讨论，帮助开发者快速理解复杂技术并应用于实际项目。内容兼具研究深度与落地价值，信息密度高、时效性强，适合关注前沿 AI 技术的研究者与工程师参考。",
+  "tags": [
+    "ai",
+    "llm",
+    "memory",
+    "huggingface",
+    "context-engineering"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "系统性梳理记忆与上下文技术",
+    "结合Hugging Face生态提供可复现示例",
+    "兼顾研究前沿与工程落地"
+  ],
+  "risks": [
+    "内容偏综述，缺少统一代码实现",
+    "时效性强，结论可能随技术迭代过时"
+  ]
+}

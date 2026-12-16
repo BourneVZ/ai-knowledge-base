@@ -1,0 +1,82 @@
+[
+  {
+    "source": "github",
+    "title": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 18104,
+    "collected_at": "2026-12-16T23:38:03.986765+00:00"
+  },
+  {
+    "source": "github",
+    "title": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 8028,
+    "collected_at": "2026-12-16T23:38:03.986775+00:00"
+  },
+  {
+    "source": "github",
+    "title": "51bodila/all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "stars": 7159,
+    "collected_at": "2026-12-16T23:38:03.986778+00:00"
+  },
+  {
+    "source": "github",
+    "title": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "stars": 2030,
+    "collected_at": "2026-12-16T23:38:03.986779+00:00"
+  },
+  {
+    "source": "github",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "description": "Blender MCP, in Rust. 20x faster tool calls.",
+    "stars": 1550,
+    "collected_at": "2026-12-16T23:38:03.986780+00:00"
+  },
+  {
+    "source": "github",
+    "title": "NVlabs/nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "description": "Rewrite any repo into a nano one. https://discord.com/invite/dfVuTAB4GD",
+    "stars": 1388,
+    "collected_at": "2026-12-16T23:38:03.986781+00:00"
+  },
+  {
+    "source": "github",
+    "title": "51bodila/awesome-chatgpt-trading",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "stars": 1150,
+    "collected_at": "2026-12-16T23:38:03.986782+00:00"
+  },
+  {
+    "source": "github",
+    "title": "gogoymh/ontology-anything",
+    "url": "https://github.com/gogoymh/ontology-anything",
+    "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+    "stars": 1082,
+    "collected_at": "2026-12-16T23:38:03.986784+00:00"
+  },
+  {
+    "source": "github",
+    "title": "aporiafox/AI-Xue",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+    "stars": 942,
+    "collected_at": "2026-12-16T23:38:03.986785+00:00"
+  },
+  {
+    "source": "github",
+    "title": "DominikScholz/walzer",
+    "url": "https://github.com/DominikScholz/walzer",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "stars": 811,
+    "collected_at": "2026-12-16T23:38:03.986786+00:00"
+  }
+]

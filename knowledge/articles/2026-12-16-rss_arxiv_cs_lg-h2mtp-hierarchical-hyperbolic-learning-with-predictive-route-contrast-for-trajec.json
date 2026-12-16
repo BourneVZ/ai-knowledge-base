@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261216-009",
+  "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.23073",
+  "description": "arXiv:2612.23073v1 Announce Type: new \nAbstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas ",
+  "summary": "H2MTP提出了一种分层双曲学习框架用于GPS轨迹预测，服务于智能路由、车队调度和交通控制等任务。该研究针对真实城市移动观测在空间上分布高度不均衡的问题，利用双曲空间对道路网络的层次结构进行建模，并引入预测性路线对比学习，以更好地捕捉主干道与稀疏区域之间的差异，从而提升未来轨迹预测的准确性和泛化能力。该方法有望改善稀疏采样场景下的预测表现，为城市交通管理提供更可靠的轨迹预测支持。",
+  "tags": [
+    "trajectory-prediction",
+    "hyperbolic-learning",
+    "contrastive-learning",
+    "urban-mobility",
+    "gps-traces"
+  ],
+  "category": "Spatio-Temporal Prediction",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "分层双曲空间建模道路网络层次结构",
+    "预测性路线对比学习应对空间采样不均衡",
+    "提升稀疏区域轨迹预测泛化能力"
+  ],
+  "risks": [
+    "双曲空间训练优化复杂度较高",
+    "仅依赖GPS轨迹，可能缺乏多源语义信息"
+  ]
+}

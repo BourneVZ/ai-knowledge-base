@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261216-008",
+  "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.23039",
+  "description": "arXiv:2612.23039v1 Announce Type: new \nAbstract: Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the absence of broadly accepted experimental protocols, the use of ",
+  "summary": "该项目提出 MPMMine Leaderboard 平台，用于系统评估数学规划（MP）模型挖掘算法。现有约束获取与从领域知识工件中挖掘 MP 模型的研究因缺乏公认实验协议、统一数据集和可复现流程而难以比较和复现。该平台通过标准化评估基准、协议和指标，支持不同算法在相同条件下公平比较，促进结果可重复、可复现，并推动模型挖掘领域的系统化发展。平台核心贡献包括公开排行榜、规范评估流程以及领域知识工件数据集，为后续研究提供统一参考。",
+  "tags": [
+    "benchmark",
+    "mathematical-programming",
+    "model-mining",
+    "constraint-acquisition",
+    "evaluation"
+  ],
+  "category": "Benchmark",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "提供标准化评估协议和指标",
+    "构建公开排行榜促进算法对比",
+    "支持可重复和可复现研究"
+  ],
+  "risks": [
+    "领域知识工件覆盖范围可能有限",
+    "平台生态建设和社区采纳仍需验证"
+  ]
+}

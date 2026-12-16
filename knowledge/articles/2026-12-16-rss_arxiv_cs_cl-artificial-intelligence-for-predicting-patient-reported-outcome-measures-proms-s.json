@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261216-005",
+  "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.23052",
+  "description": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities to predict PROM scores from free-text patient narrativ",
+  "summary": "该项目是一项概念验证研究，旨在利用人工智能和Transformer模型，从患者自由文本叙述中预测患者报告结局测量（PROMs）评分，并以EuroQol-5D-3L量表作为标准化验证工具。传统PROM问卷结构固定，可能无法充分捕捉个体健康体验；而自由文本中蕴含丰富信息，自然语言处理提供了从中提取标准化评分的可能。研究尝试将非结构化临床叙述映射为标准化健康效用评分，有望减轻患者填写问卷的负担，并更全面地反映患者主观感受。作为概念验证，重点在于验证该技术路径的可行性、模型预测性能以及后续临床应用的潜在价值。",
+  "tags": [
+    "nlp",
+    "transformer",
+    "healthcare-ai",
+    "proms",
+    "free-text"
+  ],
+  "category": "Healthcare AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "利用Transformer模型从自由文本预测PROM评分",
+    "以EuroQol-5D-3L作为标准化结局指标进行验证",
+    "有望降低患者问卷负担并捕捉个体健康体验"
+  ],
+  "risks": [
+    "自由文本质量与主观性可能影响模型稳定性",
+    "概念验证样本有限，模型泛化能力有待验证"
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "url": "https://hexagonmath.org/pdf/2612.02490v1",
+    "description": "The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation ",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "url": "https://modus-lisp.github.io/",
+    "description": "A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) ",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "url": "https://www.namtao.com/it-s-not-wasted-data",
+    "description": "Also available in video/audio form: https://www.youtube.com/watch?v=pqiZhn0zp0c\nComments",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+    "url": "https://arxiv.org/abs/2612.23052",
+    "description": "arXiv:2612.23052v1 Announce Type: new \nAbstract: Background: Patient-reported outcome measures (PROMs) typically use standardized questionnaires that may not capture individual health experiences. Natural language processing offers opportunities to predict PROM scores from free-text patient narrativ",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+    "url": "https://arxiv.org/abs/2612.23090",
+    "description": "arXiv:2612.23090v1 Announce Type: new \nAbstract: Reinforcement learning for LLM agents is costly because trajectory collection requires repeated model generation and environment interaction. Partial rollouts from historical pre-error contexts avoid regenerating prefixes and concentrate exploration n",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+    "url": "https://arxiv.org/abs/2612.23275",
+    "description": "arXiv:2612.23275v1 Announce Type: new \nAbstract: For readers with cognitive or language impairments, text-based psychosocial counselling is often written in inaccessibly complex German. Our mobile counselling app therefore translates counsellor messages into simplified language on demand. The scenar",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+    "url": "https://arxiv.org/abs/2612.23039",
+    "description": "arXiv:2612.23039v1 Announce Type: new \nAbstract: Constraint Acquisition and Mathematical Programming (MP) model mining from domain knowledge artifacts have been reported in ways that are hard to compare and reproduce. This is due to the absence of broadly accepted experimental protocols, the use of ",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+    "url": "https://arxiv.org/abs/2612.23073",
+    "description": "arXiv:2612.23073v1 Announce Type: new \nAbstract: Predicting future trajectories from GPS traces underpins intelligent routing, fleet dispatch, and traffic control. Real-world urban mobility observations, however, are highly unevenly distributed in space: major arterials are densely sampled, whereas ",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Deep Latent State Propagation for Autoregressive Transformers",
+    "url": "https://arxiv.org/abs/2612.23076",
+    "description": "arXiv:2612.23076v1 Announce Type: new \nAbstract: We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attent",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+    "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "description": "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace.",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "description": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+    "stars": null,
+    "collected_at": "2026-12-16T23:38:03.986802+00:00"
+  }
+]

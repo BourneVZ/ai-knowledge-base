@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261216-015",
+  "title": "How Gemini 4 is helping scientists accelerate their research",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+  "description": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+  "summary": "该项目展示了 Google Gemini 4 与 Antigravity 平台如何加速量子物理、蛋白质生物学和科学模拟研究。Gemini 4 利用长上下文与多模态推理能力，辅助科学家进行文献分析、实验设计和代码生成；Antigravity 则提供可扩展的科学计算与模拟环境，支持大规模并行实验和数据处理。两者结合可快速探索假设空间、优化蛋白质结构预测、验证量子系统并加速高精度仿真，缩短从理论到实验的周期。其目标是提升跨学科研究的效率与可复现性，但仍需解决模型输出可靠性、领域精度验证和高性能计算成本等问题。",
+  "tags": [
+    "gemini",
+    "scientific-ai",
+    "quantum-physics",
+    "protein-biology",
+    "simulation"
+  ],
+  "category": "AI for Science",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "多模态科学推理与文献解析",
+    "Antigravity 集成大规模并行仿真",
+    "跨领域快速假设验证与实验设计"
+  ],
+  "risks": [
+    "模型幻觉可能影响科研结论可靠性",
+    "高精度科学计算资源门槛较高"
+  ]
+}

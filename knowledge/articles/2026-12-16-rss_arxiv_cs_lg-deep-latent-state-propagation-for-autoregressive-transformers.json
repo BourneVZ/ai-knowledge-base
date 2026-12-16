@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261216-010",
+  "title": "Deep Latent State Propagation for Autoregressive Transformers",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.23076",
+  "description": "arXiv:2612.23076v1 Announce Type: new \nAbstract: We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attent",
+  "summary": "Deep Latent State Propagation（DLSP）是一种双倍宽度的 Prelude-Core-Coda 自回归 Transformer 架构，核心机制是在相邻 token 之间直接传播连续潜在状态：从上一 token 输出附近传递至下一 token 输入附近，并与因果自注意力并行工作。该设计使模型在自注意力之外显式维护循环式潜在动态，有助于增强长程依赖建模、改善上下文压缩与复用能力，并可能提升自回归生成质量与推断效率。相比传统 Transformer 仅依赖注意力缓存，DLSP 提供了一条更连续、可传播的状态通路，适用于语言建模等序列生成任务。",
+  "tags": [
+    "transformer",
+    "latent-state",
+    "autoregressive",
+    "sequence-modeling",
+    "deep-learning"
+  ],
+  "category": "LLM",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-16T23:38:03.986802+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-16-233815.json",
+  "analyzed_at": "2026-12-16T23:54:06.777437+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "双宽度Prelude-Core-Coda架构",
+    "连续潜在状态跨token直接传递",
+    "与因果自注意力并行增强长程建模"
+  ],
+  "risks": [
+    "潜在状态设计可能增加计算与显存开销",
+    "训练稳定性与超参数调节存在挑战"
+  ]
+}

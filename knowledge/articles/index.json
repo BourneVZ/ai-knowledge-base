@@ -1,5 +1,245 @@
 [
   {
+    "id": "lobsters_ai-20261216-002",
+    "file": "2026-12-16-rss_lobsters_ai-subexponential-l12-sqrt12-elliptic-curve-discrete-logarithms.json",
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "category": "Cryptography",
+    "tags": [
+      "cryptography",
+      "elliptic-curve",
+      "discrete-logarithm",
+      "subexponential",
+      "algorithm"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261216-003",
+    "file": "2026-12-16-rss_lobsters_ai-modus-bare-metal-lisp-for-sovereign-computing-in-the-infinite-zero-day-future.json",
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "category": "Systems Programming",
+    "tags": [
+      "common-lisp",
+      "bare-metal",
+      "self-hosting",
+      "operating-system",
+      "security"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261216-004",
+    "file": "2026-12-16-rss_lobsters_ai-its-not-wasted-data-difference-in-training-data-for-humans-vs-ai.json",
+    "title": "It's Not Wasted Data: Difference in Training Data for Humans vs. AI",
+    "category": "AI Training",
+    "tags": [
+      "ai",
+      "training-data",
+      "human-learning",
+      "llm",
+      "data"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261216-005",
+    "file": "2026-12-16-rss_arxiv_cs_cl-artificial-intelligence-for-predicting-patient-reported-outcome-measures-proms-s.json",
+    "title": "Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models",
+    "category": "Healthcare AI",
+    "tags": [
+      "nlp",
+      "transformer",
+      "healthcare-ai",
+      "proms",
+      "free-text"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261216-006",
+    "file": "2026-12-16-rss_arxiv_cs_cl-pace-progress-aware-curriculum-from-execution-feedback-for-agentic-reinforcement.json",
+    "title": "PACE: Progress-Aware Curriculum from Execution Feedback for Agentic Reinforcement Learning",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "reinforcement-learning",
+      "agent",
+      "curriculum-learning"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261216-007",
+    "file": "2026-12-16-rss_arxiv_cs_cl-validate-diagnose-distill-meaning-first-evaluation-of-llm-text-simplification-fo.json",
+    "title": "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
+    "category": "NLP",
+    "tags": [
+      "text-simplification",
+      "llm",
+      "accessibility",
+      "psychosocial-counselling",
+      "german-nlp"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261216-008",
+    "file": "2026-12-16-rss_arxiv_cs_lg-mpmmine-leaderboard-a-platform-for-systematic-evaluation-of-mathematical-program.json",
+    "title": "MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms",
+    "category": "Benchmark",
+    "tags": [
+      "benchmark",
+      "mathematical-programming",
+      "model-mining",
+      "constraint-acquisition",
+      "evaluation"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261216-009",
+    "file": "2026-12-16-rss_arxiv_cs_lg-h2mtp-hierarchical-hyperbolic-learning-with-predictive-route-contrast-for-trajec.json",
+    "title": "H2MTP: Hierarchical Hyperbolic Learning with Predictive Route Contrast for Trajectory Prediction",
+    "category": "Spatio-Temporal Prediction",
+    "tags": [
+      "trajectory-prediction",
+      "hyperbolic-learning",
+      "contrastive-learning",
+      "urban-mobility",
+      "gps-traces"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261216-010",
+    "file": "2026-12-16-rss_arxiv_cs_lg-deep-latent-state-propagation-for-autoregressive-transformers.json",
+    "title": "Deep Latent State Propagation for Autoregressive Transformers",
+    "category": "LLM",
+    "tags": [
+      "transformer",
+      "latent-state",
+      "autoregressive",
+      "sequence-modeling",
+      "deep-learning"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261216-011",
+    "file": "2026-12-16-rss_huggingface_blog-hugging-face-memo-series.json",
+    "title": "Hugging Face Memo Series",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "memory",
+      "huggingface",
+      "context-engineering"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261216-012",
+    "file": "2026-12-16-rss_huggingface_blog-tokenizers-v100-faster-correct-everywhere.json",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "category": "AI Infrastructure",
+    "tags": [
+      "nlp",
+      "tokenization",
+      "huggingface",
+      "rust",
+      "llm"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261216-013",
+    "file": "2026-12-16-rss_google_ai_blog-advancing-frontier-cyber-defense-with-gemini-titanium.json",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "category": "AI Security",
+    "tags": [
+      "cybersecurity",
+      "ai",
+      "llm",
+      "threat-detection",
+      "defense"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261216-014",
+    "file": "2026-12-16-rss_google_ai_blog-a-more-helpful-creative-agent-in-google-flow.json",
+    "title": "A more helpful creative agent in Google Flow",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "video-generation",
+      "creative-agent",
+      "multi-shot",
+      "google-flow"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261216-015",
+    "file": "2026-12-16-rss_google_ai_blog-how-gemini-4-is-helping-scientists-accelerate-their-research.json",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "category": "AI for Science",
+    "tags": [
+      "gemini",
+      "scientific-ai",
+      "quantum-physics",
+      "protein-biology",
+      "simulation"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986802+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "github-20261216-001",
+    "file": "2026-12-16-github-gogoymhontology-anything.json",
+    "title": "gogoymh/ontology-anything",
+    "category": "Knowledge Graph",
+    "tags": [
+      "ontology",
+      "rust",
+      "llm",
+      "knowledge-graph",
+      "data-extraction"
+    ],
+    "collected_at": "2026-12-16T23:38:03.986784+00:00",
+    "innovation_score": 4,
+    "stars": 1082
+  },
+  {
     "id": "hn_ai-20261215-003",
     "file": "2026-12-15-rss_hn_ai-gemini-agent.json",
     "title": "Gemini Agent",
