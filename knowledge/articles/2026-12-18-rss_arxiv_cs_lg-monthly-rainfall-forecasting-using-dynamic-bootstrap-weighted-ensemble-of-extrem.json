@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261218-009",
+  "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.27266",
+  "description": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, princ",
+  "summary": "本文针对月降雨量序列的非线性和非平稳性，提出一种动态Bootstrap加权集成极限学习机（DBW-ELM）模型。该模型首先利用均生函数重构月降雨序列特征，并通过主成分分析进行降维，提取主要预报因子；随后以极限学习机为基学习器，采用动态Bootstrap加权策略对多个ELM进行集成，根据不同时段预测表现动态调整权重，提升模型对复杂降雨序列的拟合与泛化能力。整体方法将时序特征提取、数据降维与集成学习相结合，用于提升月降雨量预测精度。",
+  "tags": [
+    "rainfall forecasting",
+    "extreme learning machine",
+    "ensemble learning",
+    "bootstrap",
+    "principal component analysis"
+  ],
+  "category": "Time Series Forecasting",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "动态Bootstrap加权集成策略",
+    "均生函数重构与PCA特征提取",
+    "面向非平稳月降雨序列的预测框架"
+  ],
+  "risks": [
+    "极端降雨事件预测效果可能有限",
+    "模型复杂度较高，业务化部署有成本"
+  ]
+}

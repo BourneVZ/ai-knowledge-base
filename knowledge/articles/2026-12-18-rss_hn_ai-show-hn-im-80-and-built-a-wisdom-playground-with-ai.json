@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261218-004",
+  "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+  "source": "rss/hn_ai",
+  "source_url": "https://wisdomtable.ai/",
+  "description": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.The idea ",
+  "summary": "一位80岁老人并非程序员，利用数月时间在iPad上通过自然语言与AI助手Claude协作，独立构建了一个“智慧游乐场”项目。他拥有丰富人生经历，包括裁缝、共创田纳西州The Farm社区与图书出版公司，以及六十年禅修背景。项目以对话式AI为核心，尝试将人生智慧、禅修感悟与互动体验结合，让用户通过对话获取启发。该案例展示了生成式AI降低开发门槛，使非技术背景的个人也能将自身经验转化为可交互的数字产品，体现了无代码/低代码AI辅助创作的潜力。",
+  "tags": [
+    "ai",
+    "no-code",
+    "wisdom",
+    "claude",
+    "chatbot"
+  ],
+  "category": "AI Chatbot",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 2,
+  "key_points": [
+    "80岁非程序员借助AI对话独立开发",
+    "融合禅修与人生智慧内容",
+    "iPad无代码构建模式"
+  ],
+  "risks": [
+    "AI生成内容深度与真实性难以验证",
+    "项目可持续性依赖个人精力"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hn_ai-20261218-003",
+  "title": "Lies, Damned Lies, and AI Benchmarks",
+  "source": "rss/hn_ai",
+  "source_url": "https://hamel.dev/blog/posts/benchmarks/",
+  "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/\nComments URL: https://news.ycombinator.com/item?id=50948647\nPoints: 420\n# Comments: 162",
+  "summary": "本文对当前大语言模型基准测试的可靠性提出尖锐批评。作者指出，许多榜单因训练数据污染、针对性优化和评分标准不一而被“游戏化”，分数高低难以反映模型真实能力。文中通过实例说明，模型可能在公开基准上表现优异，但在实际任务中表现平庸，甚至出现能力倒退。作者建议放弃对单一数字排名的迷信，转而采用更贴近真实场景的评估方式，如人工评审、领域任务测试和持续监控，并根据组织自身需求定制评测体系。文章强调，评估的目的不是选拔“最强模型”，而是发现模型在具体应用中的局限与风险，为AI落地提供真正有用的决策依据。",
+  "tags": [
+    "ai",
+    "llm",
+    "benchmark",
+    "evaluation",
+    "critique"
+  ],
+  "category": "AI Evaluation",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "揭示基准测试被操纵与数据污染问题",
+    "主张以真实任务和人工评审替代排行榜",
+    "强调评估应服务具体应用而非追求分数"
+  ],
+  "risks": [
+    "可能使团队对基准测试丧失信心",
+    "缺少可落地的统一评估框架"
+  ]
+}

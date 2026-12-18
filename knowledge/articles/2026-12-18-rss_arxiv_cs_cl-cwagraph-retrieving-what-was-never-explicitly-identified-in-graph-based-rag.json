@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261218-006",
+  "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.27273",
+  "description": "arXiv:2612.27273v1 Announce Type: new \nAbstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically r",
+  "summary": "该工作提出 CWAGraph 方法，针对现有基于图的检索增强生成（Graph RAG）通常仅依赖显式实体与关系进行检索的局限，尝试检索图谱中从未被显式标识的隐式信息。不同于仅从文本块检索的 chunk-based RAG，CWAGraph 利用实体-关系图中的结构与语义线索，扩展检索范围，以捕获隐含关联和未明确标注的知识，从而提升回答复杂问题的覆盖率和准确性。摘要未披露具体算法，但核心目标在于弥补显式图结构的不足，增强图 RAG 的推理与检索能力。",
+  "tags": [
+    "graph-rag",
+    "knowledge-graph",
+    "retrieval",
+    "llm",
+    "implicit-knowledge"
+  ],
+  "category": "Graph RAG",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "检索未显式标识的隐式图信息",
+    "扩展图RAG检索范围",
+    "增强复杂问题推理与回答"
+  ],
+  "risks": [
+    "技术细节和效果未充分披露",
+    "可能增加图查询与推理的计算开销"
+  ]
+}

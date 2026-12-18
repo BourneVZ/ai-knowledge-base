@@ -1,5 +1,277 @@
 [
   {
+    "id": "hn_ai-20261218-003",
+    "file": "2026-12-18-rss_hn_ai-lies-damned-lies-and-ai-benchmarks.json",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "category": "AI Evaluation",
+    "tags": [
+      "ai",
+      "llm",
+      "benchmark",
+      "evaluation",
+      "critique"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "hn_ai-20261218-004",
+    "file": "2026-12-18-rss_hn_ai-show-hn-im-80-and-built-a-wisdom-playground-with-ai.json",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "category": "AI Chatbot",
+    "tags": [
+      "ai",
+      "no-code",
+      "wisdom",
+      "claude",
+      "chatbot"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "lobsters_ai-20261218-005",
+    "file": "2026-12-18-rss_lobsters_ai-what-are-the-countermeasures.json",
+    "title": "What are the Countermeasures?",
+    "category": "AI Safety",
+    "tags": [
+      "ai",
+      "llm",
+      "security",
+      "safety",
+      "governance"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261218-006",
+    "file": "2026-12-18-rss_arxiv_cs_cl-cwagraph-retrieving-what-was-never-explicitly-identified-in-graph-based-rag.json",
+    "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+    "category": "Graph RAG",
+    "tags": [
+      "graph-rag",
+      "knowledge-graph",
+      "retrieval",
+      "llm",
+      "implicit-knowledge"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261218-007",
+    "file": "2026-12-18-rss_arxiv_cs_cl-minervae-training-an-open-source-multilingual-moe-with-two-pivot-languages.json",
+    "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+    "category": "LLM",
+    "tags": [
+      "multilingual",
+      "moe",
+      "open-source",
+      "llm",
+      "reproducibility"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_cl-20261218-008",
+    "file": "2026-12-18-rss_arxiv_cs_cl-toward-living-surveys-a-typed-relation-graph-for-generating-and-updating-literat.json",
+    "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+    "category": "NLP/Knowledge Graph",
+    "tags": [
+      "survey generation",
+      "typed relation graph",
+      "literature review",
+      "knowledge graph",
+      "incremental update"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261218-009",
+    "file": "2026-12-18-rss_arxiv_cs_lg-monthly-rainfall-forecasting-using-dynamic-bootstrap-weighted-ensemble-of-extrem.json",
+    "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+    "category": "Time Series Forecasting",
+    "tags": [
+      "rainfall forecasting",
+      "extreme learning machine",
+      "ensemble learning",
+      "bootstrap",
+      "principal component analysis"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261218-010",
+    "file": "2026-12-18-rss_arxiv_cs_lg-gated-multi-view-prototype-learning-with-an-implicit-graph-representation-for-se.json",
+    "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
+    "category": "Healthcare AI",
+    "tags": [
+      "eeg",
+      "seizure-localization",
+      "multi-view-learning",
+      "prototype-learning",
+      "implicit-graph"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "arxiv_cs_lg-20261218-011",
+    "file": "2026-12-18-rss_arxiv_cs_lg-leshell-planning-on-the-gaussian-shell-of-leworldmodel.json",
+    "title": "LeShell: Planning on the Gaussian Shell of LeWorldModel",
+    "category": "World Models",
+    "tags": [
+      "world-model",
+      "planning",
+      "latent-space",
+      "gaussian-shell",
+      "model-based-rl"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261218-012",
+    "file": "2026-12-18-rss_huggingface_blog-arabic-asr-with-nvidia-nemotron-35-transcribe-why-the-prompt-language-matters.json",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "category": "Speech Recognition",
+    "tags": [
+      "asr",
+      "arabic",
+      "nvidia-nemotron",
+      "prompt-engineering",
+      "multilingual"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261218-013",
+    "file": "2026-12-18-rss_huggingface_blog-the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-agentic-co.json",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "lora",
+      "agentic-coding",
+      "qwen"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "huggingface_blog-20261218-014",
+    "file": "2026-12-18-rss_huggingface_blog-adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3.json",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "category": "AI Infrastructure",
+    "tags": [
+      "vllm",
+      "molmo",
+      "multimodal",
+      "segmentation",
+      "pointing"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 3,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261218-015",
+    "file": "2026-12-18-rss_google_ai_blog-googles-2026-year-in-review-research-breakthroughs-for-the-agentic-era.json",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "category": "AI Agent",
+    "tags": [
+      "google",
+      "ai-agent",
+      "research-breakthrough",
+      "multimodal",
+      "llm"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 5,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261218-016",
+    "file": "2026-12-18-rss_google_ai_blog-introducing-embeddinggemma-for-biomedicine.json",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "category": "Biomedical AI",
+    "tags": [
+      "embedding",
+      "gemma",
+      "biomedicine",
+      "multimodal",
+      "single-cell"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "google_ai_blog-20261218-017",
+    "file": "2026-12-18-rss_google_ai_blog-try-the-new-google-finance-app-on-ios-for-real-time-market-data-and-instant-insi.json",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "category": "AI Finance",
+    "tags": [
+      "google finance",
+      "ios",
+      "real-time data",
+      "ai insights",
+      "fintech"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378420+00:00",
+    "innovation_score": 4,
+    "stars": null
+  },
+  {
+    "id": "github-20261218-002",
+    "file": "2026-12-18-github-xuliang2024lowb.json",
+    "title": "xuliang2024/lowb",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "price-monitor",
+      "web-scraping",
+      "api-gateway",
+      "subscription"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378400+00:00",
+    "innovation_score": 4,
+    "stars": 516
+  },
+  {
+    "id": "github-20261218-001",
+    "file": "2026-12-18-github-mirabasemirabase.json",
+    "title": "mirabase/mirabase",
+    "category": "AI Agent",
+    "tags": [
+      "ai",
+      "llm",
+      "agents",
+      "context-management",
+      "versioning"
+    ],
+    "collected_at": "2026-12-18T21:24:44.378398+00:00",
+    "innovation_score": 4,
+    "stars": 672
+  },
+  {
     "id": "lobsters_ai-20261216-002",
     "file": "2026-12-16-rss_lobsters_ai-subexponential-l12-sqrt12-elliptic-curve-discrete-logarithms.json",
     "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",

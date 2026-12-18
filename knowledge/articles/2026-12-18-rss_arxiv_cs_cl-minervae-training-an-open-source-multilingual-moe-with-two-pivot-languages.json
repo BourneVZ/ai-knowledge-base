@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261218-007",
+  "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.27322",
+  "description": "arXiv:2612.27322v1 Announce Type: new \nAbstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the s",
+  "summary": "MinervaE是一个开源多语言混合专家（MoE）模型项目，旨在提升大语言模型训练数据与过程的透明度。针对现有开源工作多集中于英语、忽视多语言需求的问题，该项目引入两种枢轴语言组织训练，降低单一英语中心化偏差，并通过MoE架构在扩大模型容量的同时控制推理计算成本。项目公开数据和训练流程，增强可复现性，为多语言社区提供可研究、可评估的基础模型。该方法探索以有限枢轴语言桥接更广泛语言，兼顾多语言覆盖与训练效率。",
+  "tags": [
+    "multilingual",
+    "moe",
+    "open-source",
+    "llm",
+    "reproducibility"
+  ],
+  "category": "LLM",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "以双枢轴语言降低英语中心偏差",
+    "开源MoE架构提升多语言扩展效率",
+    "公开数据与训练细节增强可复现性"
+  ],
+  "risks": [
+    "双枢轴语言对低资源语言覆盖可能有限",
+    "多语言MoE训练与工程复杂度较高"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261218-011",
+  "title": "LeShell: Planning on the Gaussian Shell of LeWorldModel",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.27309",
+  "description": "arXiv:2612.27309v1 Announce Type: new \nAbstract: LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, embeddings concentrate on a thin Gaussian shell of radius $\\sqrt{d_z}$. Distant states are nearly or",
+  "summary": "LeShell 是一种基于 LeWorldModel 的规划方法，来自 arXiv:2612.27309v1（cs.LG）。LeWorldModel 通过 SIGReg 将视觉嵌入正则化到标准各向同性高斯，使潜在状态在高维空间中集中于半径 sqrt(d_z) 的薄高斯壳上；远距离状态在高维壳上近似正交，导致传统欧氏线性插值难以反映真实过渡。LeShell 直接在 Gaussian shell 几何上定义规划过程，利用薄壳结构约束潜在轨迹搜索，避免低概率区域并提升长期规划的稳定性与合理性。整体上，该方法将世界模型潜在空间的高维概率几何显式引入规划，属于世界模型与基于模型的强化学习交叉方向。摘要存在截断，具体实现与实验效果尚需原文进一步确认。",
+  "tags": [
+    "world-model",
+    "planning",
+    "latent-space",
+    "gaussian-shell",
+    "model-based-rl"
+  ],
+  "category": "World Models",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "在高斯薄壳几何上定义规划，避免低概率区域",
+    "利用高维嵌入的近似正交特性改进距离度量",
+    "与SIGReg正则化协同，增强潜在动态稳定性"
+  ],
+  "risks": [
+    "摘要截断，完整算法与实验验证不明",
+    "依赖SIGReg正则强度，可能对复杂视觉场景敏感"
+  ]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "source": "github",
+    "title": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "stars": 30248,
+    "collected_at": "2026-12-18T21:24:44.378368+00:00"
+  },
+  {
+    "source": "github",
+    "title": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "description": "Game-Anything: Play Games. Learn Anything",
+    "stars": 8373,
+    "collected_at": "2026-12-18T21:24:44.378385+00:00"
+  },
+  {
+    "source": "github",
+    "title": "51bodila/all-uncensored-ai",
+    "url": "https://github.com/51bodila/all-uncensored-ai",
+    "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+    "stars": 7914,
+    "collected_at": "2026-12-18T21:24:44.378388+00:00"
+  },
+  {
+    "source": "github",
+    "title": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "stars": 2212,
+    "collected_at": "2026-12-18T21:24:44.378390+00:00"
+  },
+  {
+    "source": "github",
+    "title": "gogoymh/ontology-anything",
+    "url": "https://github.com/gogoymh/ontology-anything",
+    "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+    "stars": 1243,
+    "collected_at": "2026-12-18T21:24:44.378392+00:00"
+  },
+  {
+    "source": "github",
+    "title": "51bodila/awesome-chatgpt-trading",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "stars": 1181,
+    "collected_at": "2026-12-18T21:24:44.378394+00:00"
+  },
+  {
+    "source": "github",
+    "title": "DominikScholz/walzer",
+    "url": "https://github.com/DominikScholz/walzer",
+    "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+    "stars": 920,
+    "collected_at": "2026-12-18T21:24:44.378395+00:00"
+  },
+  {
+    "source": "github",
+    "title": "onuncapca1973/patchmind-free-api-for-blender",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+    "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+    "stars": 717,
+    "collected_at": "2026-12-18T21:24:44.378397+00:00"
+  },
+  {
+    "source": "github",
+    "title": "mirabase/mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+    "stars": 672,
+    "collected_at": "2026-12-18T21:24:44.378398+00:00"
+  },
+  {
+    "source": "github",
+    "title": "xuliang2024/lowb",
+    "url": "https://github.com/xuliang2024/lowb",
+    "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+    "stars": 516,
+    "collected_at": "2026-12-18T21:24:44.378400+00:00"
+  }
+]

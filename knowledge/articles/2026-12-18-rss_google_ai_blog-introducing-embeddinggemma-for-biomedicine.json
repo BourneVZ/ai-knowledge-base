@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261218-016",
+  "title": "Introducing EmbeddingGemma for Biomedicine",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+  "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+  "summary": "EmbeddingGemma for Biomedicine 是谷歌推出的面向生物医学领域的多模态嵌入模型，基于 Gemma 架构构建。它能够将文本、图像和单细胞数据映射到统一嵌入空间，从而支持跨模态的私有搜索与分类任务。该模型强调隐私保护，可在本地或私有环境中部署，避免敏感生物医学数据外泄。其核心优势在于打通不同模态间的语义鸿沟，使研究人员能够高效检索和整合多源生物医学信息，用于文献挖掘、病理图像分析、单细胞组学分类等场景。通过统一表示学习，EmbeddingGemma 有望提升生物医学数据利用效率，加速研究探索与临床决策支持。该工作为生物医学多模态检索和分类提供了新的基础模型选择，尤其适合对数据安全要求严格的医疗机构和科研单位。",
+  "tags": [
+    "embedding",
+    "gemma",
+    "biomedicine",
+    "multimodal",
+    "single-cell"
+  ],
+  "category": "Biomedical AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "统一文本、图像与单细胞数据的多模态嵌入空间",
+    "支持私有化部署与本地检索分类",
+    "面向生物医学场景优化跨模态搜索与分类"
+  ],
+  "risks": [
+    "跨模态语义对齐在生物医学场景难度大，可能影响检索精度",
+    "私有部署对算力与工程化要求较高"
+  ]
+}

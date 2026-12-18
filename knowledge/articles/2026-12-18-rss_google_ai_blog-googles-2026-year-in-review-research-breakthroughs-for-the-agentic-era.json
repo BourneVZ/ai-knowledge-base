@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261218-015",
+  "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+  "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+  "summary": "谷歌发布2026年度回顾，系统梳理了智能体时代的关键研究突破。过去一年，谷歌在多模态理解、长程推理、规划与工具调用等方面取得显著进展，使AI智能体从被动问答转向主动执行复杂任务，深刻改变了用户的工作、创作与问题解决方式。同时，谷歌强调负责任的智能体开发，推动安全、透明与可协作的AI系统落地。这些成果标志着通用智能体从实验室走向真实场景，为产业自动化与个人生产力带来新范式。",
+  "tags": [
+    "google",
+    "ai-agent",
+    "research-breakthrough",
+    "multimodal",
+    "llm"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 5,
+  "difficulty_score": 4,
+  "key_points": [
+    "多模态智能体推理与规划能力增强",
+    "工具调用与跨应用任务自动化",
+    "负责任AI与安全协作框架推进"
+  ],
+  "risks": [
+    "智能体自主性可能带来安全与滥用风险",
+    "过度依赖自动化或导致人类技能退化"
+  ]
+}

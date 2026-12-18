@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_cl-20261218-008",
+  "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+  "source": "rss/arxiv_cs_cl",
+  "source_url": "https://arxiv.org/abs/2612.27329",
+  "description": "arXiv:2612.27329v1 Announce Type: new \nAbstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scratch whenever the lit",
+  "summary": "该项目针对自动综述生成常被简化为多文档摘要、论文间关系未被表示、文献更新需从头重生成的问题，提出面向“活综述”的类型化关系图方法。该方法先构建论文间类型化关系图，显式建模引用、扩展、对比、继承等语义关系，使综述依据结构化关系组织内容，而非简单拼接单篇摘要；当新文献加入时，可在图基础上定位受影响部分并增量更新，避免全量重写，形成随文献演化的“活综述”。整体将综述生成从一次性摘要任务转变为基于关系图的可维护知识整合任务。",
+  "tags": [
+    "survey generation",
+    "typed relation graph",
+    "literature review",
+    "knowledge graph",
+    "incremental update"
+  ],
+  "category": "NLP/Knowledge Graph",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "构建类型化关系图显式表示论文间语义关系",
+    "支持新文献驱动的增量更新形成活综述",
+    "突破多文档摘要范式，提升综述结构与可维护性"
+  ],
+  "risks": [
+    "关系类型抽取与图构建的自动化准确性可能不足",
+    "增量更新可能导致错误累积，需校验机制"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "github-20261218-002",
+  "title": "xuliang2024/lowb",
+  "source": "github",
+  "source_url": "https://github.com/xuliang2024/lowb",
+  "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+  "summary": "项目聚合 1,400+ 卡网/发卡站和 39,500+ 商品报价，提供 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 等 AI 订阅服务实时最低价、90 天价格历史对比，并监控 170+ API 中转站可用率。内置 AI Agent 采购 CLI，支持自动化查价与采购。平台为 AI 订阅和 API 中转生态提供价格情报与稳定性监控，降低人工比价成本。主要优势是覆盖广泛、数据维度多、自动化程度高；但数据源多为非官方渠道，需关注合规、反爬与数据稳定性风险。",
+  "tags": [
+    "ai",
+    "price-monitor",
+    "web-scraping",
+    "api-gateway",
+    "subscription"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 516,
+  "collected_at": "2026-12-18T21:24:44.378400+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "聚合 1,400+ 卡网与 39,500+ 商品报价",
+    "覆盖主流 AI 订阅与 170+ API 中转站可用率监控",
+    "内置 AI Agent 采购 CLI 自动化查价与采购"
+  ],
+  "risks": [
+    "数据源多为非官方渠道，存在合规与封禁风险",
+    "反爬与商品下架导致数据稳定性难保证"
+  ]
+}

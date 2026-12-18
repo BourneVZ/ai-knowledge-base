@@ -1,0 +1,33 @@
+{
+  "id": "google_ai_blog-20261218-017",
+  "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+  "source": "rss/google_ai_blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+  "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+  "summary": "Google Finance推出iOS新版应用，提供实时市场数据与即时AI洞察。用户可跟踪投资组合，获取股票、指数等资产的实时价格变动，并结合AI生成个性化摘要与市场动态解读。该应用整合Google AI能力，帮助投资者快速掌握市场脉搏，降低信息筛选成本。功能包括投资组合实时估值、自选列表同步、新闻与财报关键信息提炼、价格预警等。整体定位面向个人投资者，强调移动端便捷体验与智能辅助决策。目前通过Google AI博客发布，尚处推广阶段，需关注数据源授权、实时性保障及AI生成内容的准确性与合规性。",
+  "tags": [
+    "google finance",
+    "ios",
+    "real-time data",
+    "ai insights",
+    "fintech"
+  ],
+  "category": "AI Finance",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 3,
+  "key_points": [
+    "实时市场数据与投资组合跟踪",
+    "AI即时洞察与智能摘要",
+    "iOS原生移动体验"
+  ],
+  "risks": [
+    "AI生成内容可能存在准确性与合规风险",
+    "实时数据依赖第三方数据源，延迟或中断影响体验"
+  ]
+}

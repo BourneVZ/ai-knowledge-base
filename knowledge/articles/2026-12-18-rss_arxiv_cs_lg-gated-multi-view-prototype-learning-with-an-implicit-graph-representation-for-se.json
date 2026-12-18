@@ -1,0 +1,33 @@
+{
+  "id": "arxiv_cs_lg-20261218-010",
+  "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
+  "source": "rss/arxiv_cs_lg",
+  "source_url": "https://arxiv.org/abs/2612.27307",
+  "description": "arXiv:2612.27307v1 Announce Type: new \nAbstract: Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone localization. We present SMANet, a model that combines raw waveforms and Morlet time-frequency featu",
+  "summary": "该项目针对颅内脑电信号因患者和记录位点差异大、难以识别致痫灶相关信号模式的问题，提出SMANet模型。方法融合原始波形与Morlet时频特征，构建多视图输入以捕捉互补判别信息；引入门控机制与原型学习，动态选择关键特征并形成原型表示，增强对癫痫发作起始区的定位能力；同时利用隐式图表示建模电极或脑区间潜在关系，提升对空间结构的利用。整体面向癫痫术前评估中的发作起始区定位任务，有望改善患者特异性建模效果。",
+  "tags": [
+    "eeg",
+    "seizure-localization",
+    "multi-view-learning",
+    "prototype-learning",
+    "implicit-graph"
+  ],
+  "category": "Healthcare AI",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "门控多视图融合原始波形与时频特征",
+    "原型学习增强判别性模式表示",
+    "隐式图表示建模电极间潜在关系"
+  ],
+  "risks": [
+    "临床验证规模与跨患者泛化性尚不明确",
+    "多视图与图学习可能增加计算复杂度"
+  ]
+}

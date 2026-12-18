@@ -1,0 +1,33 @@
+{
+  "id": "github-20261218-001",
+  "title": "mirabase/mirabase",
+  "source": "github",
+  "source_url": "https://github.com/mirabase/mirabase",
+  "description": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+  "summary": "Mirabase 是一个面向 AI Agent 与团队的开源上下文系统，定位为“带记忆的 Agentic Dropbox”。它允许人和智能体像使用网盘一样共享版本化文件与知识资产，并在此基础上为每个智能体的具体任务自动提供带引用来源的上下文。系统将文件版本管理、团队协作与 AI 检索记忆结合，减少智能体因上下文缺失或来源不明而产生的幻觉与偏差。该项目适合需要多人/多智能体协作、知识持续积累和可追溯引用的场景，可作为 AI 工作流中的上下文基础层。",
+  "tags": [
+    "ai",
+    "llm",
+    "agents",
+    "context-management",
+    "versioning"
+  ],
+  "category": "AI Agent",
+  "status": "draft",
+  "stars": 672,
+  "collected_at": "2026-12-18T21:24:44.378398+00:00",
+  "raw_path": "knowledge/raw/github-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 4,
+  "difficulty_score": 4,
+  "key_points": [
+    "文件与知识的版本化共享协作",
+    "为智能体任务提供带引用的追溯上下文",
+    "类 Dropbox 的 Agentic 记忆层"
+  ],
+  "risks": [
+    "上下文质量依赖文件组织与检索策略",
+    "作为开源项目生态和集成成熟度仍需验证"
+  ]
+}

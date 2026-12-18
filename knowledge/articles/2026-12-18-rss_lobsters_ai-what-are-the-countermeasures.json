@@ -1,0 +1,33 @@
+{
+  "id": "lobsters_ai-20261218-005",
+  "title": "What are the Countermeasures?",
+  "source": "rss/lobsters_ai",
+  "source_url": "https://www.massicotte.org/blog/countermeasures/",
+  "description": "Comments",
+  "summary": "该项目源自 Lobsters AI 技术社区，标题为《What are the Countermeasures?》，核心内容围绕人工智能系统特别是大语言模型带来的安全、滥用与失控风险，讨论可行对策。由于元数据较为有限，推测文章聚合了社区对 AI 对策的评论，涉及红队测试、对齐训练、输出过滤、监控审计、访问控制、事件响应、合规标准与透明度等层面。整体关注如何在保持创新的同时降低 AI 风险，偏向 AI 安全治理与防御性技术梳理，适合关注 AI 可信、安全工程和政策的读者。",
+  "tags": [
+    "ai",
+    "llm",
+    "security",
+    "safety",
+    "governance"
+  ],
+  "category": "AI Safety",
+  "status": "draft",
+  "stars": null,
+  "collected_at": "2026-12-18T21:24:44.378420+00:00",
+  "raw_path": "knowledge/raw/rss-2026-12-18-212454.json",
+  "analyzed_at": "2026-12-18T21:36:44.964402+00:00",
+  "published_at": null,
+  "innovation_score": 3,
+  "difficulty_score": 4,
+  "key_points": [
+    "梳理AI安全风险与滥用场景",
+    "提出技术、流程与政策多层对策",
+    "汇总社区对AI治理的评论与争议"
+  ],
+  "risks": [
+    "元数据仅含评论摘要，具体方案与证据有限",
+    "对策可能停留在讨论层面，缺乏落地验证"
+  ]
+}

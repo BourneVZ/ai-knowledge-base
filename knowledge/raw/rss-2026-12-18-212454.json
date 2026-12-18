@@ -1,0 +1,138 @@
+[
+  {
+    "source": "rss/hn_ai",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "description": "Article URL: https://hamel.dev/blog/posts/benchmarks/\nComments URL: https://news.ycombinator.com/item?id=50948647\nPoints: 420\n# Comments: 162",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/hn_ai",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai/",
+    "description": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.The idea ",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "What are the Countermeasures?",
+    "url": "https://www.massicotte.org/blog/countermeasures/",
+    "description": "Comments",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "Subexponential L[1/2, sqrt(12)] Elliptic Curve Discrete Logarithms",
+    "url": "https://hexagonmath.org/pdf/2612.02490v1",
+    "description": "The algorithm still has galactic constants, but unlike the previous \"subexponential\" ECDL which was ever so barely sub-exponential, this finding is an actual L[1/2] subexponential algorithm. However the algorithm is claimed to be deterministic, so speedups could be possible with smart randomisation ",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/lobsters_ai",
+    "title": "modus: bare metal lisp for sovereign computing in the infinite zero-day future",
+    "url": "https://modus-lisp.github.io/",
+    "description": "A self-hosting Common Lisp that boots on bare metal — directly on hardware or in QEMU, into a Lisp REPL with networking, SSH and cryptography and no OS underneath — and runs hosted on Linux, Windows and macOS as an SBCL-compatible modus command. Its compiler targets a portable virtual machine (MVM) ",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+    "url": "https://arxiv.org/abs/2612.27273",
+    "description": "arXiv:2612.27273v1 Announce Type: new \nAbstract: Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically r",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+    "url": "https://arxiv.org/abs/2612.27322",
+    "description": "arXiv:2612.27322v1 Announce Type: new \nAbstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the s",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_cl",
+    "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
+    "url": "https://arxiv.org/abs/2612.27329",
+    "description": "arXiv:2612.27329v1 Announce Type: new \nAbstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations between papers are never represented, and the survey must be regenerated from scratch whenever the lit",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis",
+    "url": "https://arxiv.org/abs/2612.27266",
+    "description": "arXiv:2612.27266v1 Announce Type: new \nAbstract: Monthly rainfall series are strongly nonlinear and nonstationary. We propose a Dynamic Bootstrap-Weighted Ensemble Extreme Learning Machine (DBW-ELM) for monthly rainfall forecasting. The model integrates mean generating function reconstruction, princ",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
+    "url": "https://arxiv.org/abs/2612.27307",
+    "description": "arXiv:2612.27307v1 Announce Type: new \nAbstract: Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone localization. We present SMANet, a model that combines raw waveforms and Morlet time-frequency featu",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/arxiv_cs_lg",
+    "title": "LeShell: Planning on the Gaussian Shell of LeWorldModel",
+    "url": "https://arxiv.org/abs/2612.27309",
+    "description": "arXiv:2612.27309v1 Announce Type: new \nAbstract: LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, embeddings concentrate on a thin Gaussian shell of radius $\\sqrt{d_z}$. Distant states are nearly or",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/huggingface_blog",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "description": "",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "description": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "description": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  },
+  {
+    "source": "rss/google_ai_blog",
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "description": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+    "stars": null,
+    "collected_at": "2026-12-18T21:24:44.378420+00:00"
+  }
+]
